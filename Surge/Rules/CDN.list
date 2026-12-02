@@ -1,5 +1,5 @@
 # 规则名称: CDN
-# 规则统计: 4798
+# 规则统计: 4800
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,cdn-msp.18comic.org
@@ -90,13 +90,13 @@ DOMAIN-WILDCARD,vip-videoprem*-thumbnail?.fc2.com
 
 #
 # $content-hash-v1$:7O-oDzY9NChfBe2YFy0xRDd5z6Xg4PRnGKIqGyz5d-Y$
-# $content-hash-v1$:JtE6SyQAWqQYbIPRMWpbraKVACmFjDisyIDYPB2W-M4$
+# $content-hash-v1$:lXtBEOA45zhzizTcqu4mXnm-kuj9qZpjCRXWOYTrAvQ$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
 # Last Updated: 2026-11-30T09:44:05.913Z
-# Last Updated: 2026-11-30T09:44:06.120Z
+# Last Updated: 2026-12-02T05:29:19.412Z
 # License: AGPL 3.0
-# Size: 4697
+# Size: 4699
 # Size: 86
 # Sukka's Ruleset - CDN Domains
 # This file contains object storage and static assets CDN domains.
@@ -2781,6 +2781,7 @@ featureflags.netlify.com
 fesdk.nexon.com
 fiddle.fastly.dev
 fiddle.jshell.net
+file-paa.zoom.us
 file.ahu.moe
 file.izanm.org
 file.zoom.us
@@ -3176,6 +3177,7 @@ img.atom.com
 img.atwiki.jp
 img.badgesize.io
 img.biguz.net
+img.cf.47news.jp
 img.clerk.com
 img.community.ui.com
 img.connatix.com
