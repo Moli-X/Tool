@@ -1,5 +1,5 @@
 # 规则名称: ChinaDomain
-# 规则统计: 887
+# 规则统计: 890
 
 DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,acg.tv
@@ -9,6 +9,7 @@ DOMAIN,assets1.xboxlive.cn
 DOMAIN,assets2.xboxlive.cn
 DOMAIN,b23.tv
 DOMAIN,cdnstatic.tencentcs.com
+DOMAIN,challenges.cloudflare-cn.com
 DOMAIN,cn.download.nvidia.com
 DOMAIN,comet.jianguoyun.com
 DOMAIN,config.ubnt.com
@@ -387,6 +388,7 @@ DOMAIN-SUFFIX,gitee.com
 DOMAIN-SUFFIX,gitee.io
 DOMAIN-SUFFIX,godic.net
 DOMAIN-SUFFIX,goofish.com
+DOMAIN-SUFFIX,goproxy.cn
 DOMAIN-SUFFIX,gorouter.info
 DOMAIN-SUFFIX,gotokeep.com
 DOMAIN-SUFFIX,gov.cn
@@ -688,6 +690,7 @@ DOMAIN-SUFFIX,sankuai.com
 DOMAIN-SUFFIX,saxyit.com
 DOMAIN-SUFFIX,segmentfault.com
 DOMAIN-SUFFIX,sevencdn.com
+DOMAIN-SUFFIX,shangri-la.com
 DOMAIN-SUFFIX,sharepoint.cn
 DOMAIN-SUFFIX,shifen.com
 DOMAIN-SUFFIX,shyhhema.com
@@ -878,12 +881,12 @@ USER-AGENT,%E4%BC%98%E9%85%B7*
 USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*
 USER-AGENT,TeslaMap
 #
-# $content-hash-v1$:ZLykE6Hjpu7zGfZCQzo25eWkRFvvPX-niwvZcjqoJk0$
+# $content-hash-v1$:feGRvqvZ0-7pZqWIATsZBfEnK17qvzSWJxO6jLMruRw$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
-# Last Updated: 2026-11-30T09:44:05.969Z
+# Last Updated: 2026-12-03T09:04:02.344Z
 # License: AGPL 3.0
-# Size: 876
+# Size: 879
 # Sukka's Ruleset - Domestic Domains
 # This file contains known addresses that are avaliable in the Mainland China.
 ################## EOF ##################
