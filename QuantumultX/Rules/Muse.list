@@ -1,0 +1,44 @@
+# 规则名称: Muse
+# 规则统计: 41
+
+HOST,hatch.ecto1.ai,Muse
+HOST,meta-ohttp-config-prod.fastly-edge.com,Muse
+HOST,meta-ohttp-relay-prod.fastly-edge.com,Muse
+HOST,meta.hpke-keys.privacy-gateway.cloudflare.com,Muse
+HOST,meta.privacy-gateway.cloudflare.com,Muse
+HOST,node.hatch.one,Muse
+HOST-SUFFIX,atmeta.com,Muse
+HOST-SUFFIX,cdninstagram.com,Muse
+HOST-SUFFIX,ecto1usercontent.com,Muse
+HOST-SUFFIX,facebook.com,Muse
+HOST-SUFFIX,facebook.net,Muse
+HOST-SUFFIX,fb.com,Muse
+HOST-SUFFIX,fbcdn.net,Muse
+HOST-SUFFIX,fbpigeon.com,Muse
+HOST-SUFFIX,fbsbx.com,Muse
+HOST-SUFFIX,instagram.com,Muse
+HOST-SUFFIX,llama.com,Muse
+HOST-SUFFIX,llamameta.net,Muse
+HOST-SUFFIX,meta.ai,Muse
+HOST-SUFFIX,meta.com,Muse
+HOST-SUFFIX,metaaiusercontent.com,Muse
+HOST-SUFFIX,metaaivm.com,Muse
+HOST-SUFFIX,muse.ai,Muse
+HOST-SUFFIX,museai.com,Muse
+HOST-SUFFIX,threads.com,Muse
+HOST-SUFFIX,threads.net,Muse
+HOST-SUFFIX,vibes.ai,Muse
+HOST-SUFFIX,whatsapp.com,Muse
+HOST-SUFFIX,whatsapp.net,Muse
+
+#
+# - VPSDance/ai-proxy-rules (rules/loon/meta-ai.list)
+# - juner922/muse-loon-rules (MuseAI.list)
+# - 手动补充: threads.com, threads.net
+# === DOMAIN (精确域名, 未被上方后缀覆盖) ===
+# === DOMAIN-SUFFIX ===
+# Muse AI (Meta) - 合并分流规则集 (自动生成, 每日更新)
+# 来源:
+# 此时是出口 IP 问题 —— 需要美区原生/家宽 IP (机房 IP、广播 IP 会被排队)。
+# 生成日期: 2026-12-29
+# 重要: Muse 有地区限制。域名全走代理仍可能提示"尚未在你的国家或地区开放",

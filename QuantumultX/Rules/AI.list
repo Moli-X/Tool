@@ -1,7 +1,6 @@
 # 规则名称: AI
 # 规则统计: 72
 
-HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,AI
 HOST,ai.google.dev,AI
 HOST,aicode.googleapis.com,AI
 HOST,aida.googleapis.com,AI
@@ -17,6 +16,7 @@ HOST,cloud.zed.dev,AI
 HOST,daily-cloudcode-pa.googleapis.com,AI
 HOST,daily-cloudcode-pa.sandbox.googleapis.com,AI
 HOST,gateway.ai.cloudflare.com,AI
+HOST,geminiweb-pa.clients6.google.com,AI
 HOST,jules.google.com,AI
 HOST,openrouter.ai,AI
 HOST,robinfrontend-pa.googleapis.com,AI
@@ -63,10 +63,10 @@ HOST-KEYWORD,alkalimakersuite-pa.clients6.google.com,AI
 HOST-KEYWORD,openai,AI
 URL-REGEX,https://www\.google\.com/.*continue=https://gemini\.google\.com.+,AI
 #
-# $content-hash-v1$:mlASt2M64Fm0FnXsUziktXyyP2S5pp270dEw5kfQ7gM$
+# $content-hash-v1$:7EJMO6uRIU-3-aG2ibcPsR3pN2UtFycSaEPg9DZ2E70$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
-# Last Updated: 2026-11-30T09:44:05.908Z
+# Last Updated: 2026-12-23T11:20:44.882Z
 # License: AGPL 3.0
 # Size: 61
 # Sukka's Ruleset - AIGC Domains

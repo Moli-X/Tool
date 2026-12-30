@@ -1,0 +1,21 @@
+# 规则名称: MicroStore
+# 规则统计: 18
+
+  - DOMAIN,apps.microsoft.com,MicroStore
+  - DOMAIN,img-prod-cms-rt-microsoft-com.akamaized.net,MicroStore
+  - DOMAIN,licensing.mp.microsoft.com,MicroStore
+  - DOMAIN,livetileedge.dsx.mp.microsoft.com,MicroStore
+  - DOMAIN,manage.devcenter.microsoft.com,MicroStore
+  - DOMAIN,purchase.md.mp.microsoft.com,MicroStore
+  - DOMAIN,store-images.microsoft.com,MicroStore
+  - DOMAIN,store.microsoft.com,MicroStore
+  - DOMAIN,storecatalogrevocation.storequality.microsoft.com,MicroStore
+  - DOMAIN,storecorefulfillment.download.prss.microsoft.com,MicroStore
+  - DOMAIN,storeedge.microsoft.com,MicroStore
+  - DOMAIN-SUFFIX,displaycatalog.mp.microsoft.com,MicroStore
+  - DOMAIN-SUFFIX,microsoftstore.com,MicroStore
+  - DOMAIN-SUFFIX,microsoftstore.com.cn,MicroStore
+  - DOMAIN-SUFFIX,microsoftstore.com.hk,MicroStore
+  - DOMAIN-SUFFIX,onestore.ms,MicroStore
+  - DOMAIN-SUFFIX,storeedgefd.dsx.mp.microsoft.com,MicroStore
+payload:,MicroStore

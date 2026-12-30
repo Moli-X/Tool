@@ -11,10 +11,13 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 开屏广告
 request if ${url} ~= /^https:\/\/pan-api\.bitqiu\.com\/activity\/getPromoteGuide$/i then reject_dict(200)
 
+# 我的页面 - 横幅推广
 request if ${url} ~= /^http:\/\/pan-api\.bitqiu\.com\/activity\/getUrlList$/i then reject_dict(200)
 
+# 上传 - 横幅推广
 request if ${url} ~= /^https:\/\/pan-api\.bitqiu\.com\/activity\/guides$/i then reject_dict(200)
 
 [MitM]

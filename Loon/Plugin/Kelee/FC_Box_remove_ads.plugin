@@ -11,19 +11,26 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 首页 - 各类服务推广
 request if ${url} ~= /^https:\/\/consumer\.fcbox\.com\/fcboxactivityweb\/api\/v\d\/clientPage\/modulesAggregated\?/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/consumer\.fcbox\.com\/fcboxactivityweb\/api\/v\d\/clientPage\/jinGangFirst\?/i then reject_dict(200)
 
+# 首页 - 丰巢商城
 request if ${url} ~= /^https:\/\/consumer\.fcbox\.com\/v2\/home\/mallInfo$/i then reject_dict(200)
 
+# 广告配置及横幅推广
 request if ${url} ~= /^https:\/\/dsp\.fcbox\.com\/adSearch\//i then reject_dict(200)
 
+# 生活服务
 request if ${url} ~= /^https:\/\/consumer\.fcbox\.com\/hs-portal\/app\/config\/page\/home\/v2\?/i then reject_dict(200)
 
+# 订单页面 - 邀请开通会员横幅
 request if ${url} ~= /^https:\/\/consumer\.fcbox\.com\/post\/suggestion\/query$/i then reject_dict(200)
 
+# 底栏配置
 response if ${url} ~= /^https:\/\/consumer\.fcbox\.com\/v1\/dynamicConfig\/findTabbarConfig\/mainPage$/i then response.json.delete(["data.lifeService", "data.mall", "data.wash"])
 
+# 弹窗配置
 request if ${url} ~= /^https:\/\/consumer\.fcbox\.com\/fcboxactivityweb\/marketingEntrance\/retentionPopup$/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/consumer\.fcbox\.com\/fcboxactivityweb\/api\/clientPopup\/v\d\/queryPopupWithPriority$/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/consumer\.fcbox\.com\/fcboxactivityweb\/api\/guidePopup\/popup$/i then reject_dict(200)

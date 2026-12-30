@@ -11,16 +11,22 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 开屏广告
 request if ${url} ~= /^https:\/\/www\.gaoding\.com\/api\/v\d\/oc\/v\d\/delivery-pits\/ios-splash\/modules$/i then reject_dict(200)
 
+# 模板中心弹窗
 request if ${url} ~= /^https:\/\/www\.gaoding\.com\/api\/v\d\/oc\/delivery-pits\/(template|mine|home)-page-dialog\/modules$/i then reject_dict(200)
 
+# 搜索栏填充词
 request if ${url} ~= /^https:\/\/www\.gaoding\.com\/api\/v\d\/cp\/search-words\/v2\/placeholder/i then reject_dict(200)
 
+# 移除首页轮播图
 response if ${url} ~= /^https:\/\/www\.gaoding\.com\/api\/v\d\/oc\/exhibitions\/template\/resources$/i then response.json.jq(".pits |= map(select(.module_type != \"BANNER\"))")
 
+# 我的页面轮播图
 response if ${url} ~= /^https:\/\/www\.gaoding\.com\/api\/v\d\/oc\/exhibitions\/app_mine\/resources$/i then response.json.jq(".pits |= map(select(.module_type != \"BANNER\"))")
 
+# 移除功能入口角标
 response if ${url} ~= /^https:\/\/www\.gaoding\.com\/api\/v\d\/oc\/exhibitions\/(templates|all_editor_tools)\/resources$/i then response.json.jq("walk(if type == \"object\" and .badge_img_url? then .badge_img_url=\"\" else . end)")
 
 [MitM]

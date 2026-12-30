@@ -11,6 +11,7 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# DIY社区 - 关注 - 大家都在关注
 request if ${url} ~= /^http:\/\/api\.ring\.kugou\.com\/user\/notice\/recommend$/i then reject_dict(200)
 
 [MitM]

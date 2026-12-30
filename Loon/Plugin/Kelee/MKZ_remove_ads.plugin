@@ -11,15 +11,19 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 阅读页面视频广告
 request if ${url} ~= /^https:\/\/base\.mkzcdn\.com\/advert\/app\/read\/v\d/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/base\.mkzcdn\.com\/advert\/app\/story\/read\/v\d/i then reject_dict(200)
 
+# 任务激励视频
 request if ${url} ~= /^https:\/\/base\.mkzcdn\.com\/advert\/app\/task\/motivate\/v\d/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/base\.mkzcdn\.com\/advert\/app\/task\/motivate\/v\d/i then reject_dict(200)
 
+# 我的页面 - 邀请好友、客栈魔法屋
 request if ${url} ~= /^https:\/\/base\.mkzcdn\.com\/advert\/app\/user\/slide\d\/v\d\//i then reject_dict(200)
 
 [Script]
+# 配置修改
 response if ${url} ~= /^https:\/\/base\.mkzcdn\.com\/app\/config\//i then script("https://github.com/Moli-X/Tool/raw/X/Loon/Plugin/Kelee/Script/MKZ_remove_ads.js") with tag="配置修改", requires_body=true
 
 [MitM]

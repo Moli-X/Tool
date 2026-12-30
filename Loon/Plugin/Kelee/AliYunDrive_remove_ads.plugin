@@ -14,7 +14,9 @@
 IP-CIDR, 203.107.1.1/24, REJECT, no-resolve
 
 [Rewrite]
+# 首页活动日历
 request if ${url} ~= /^https:\/\/member\.alipan\.com\/v2\/activity\/sign_in_luckyBottle/i then reject_dict(200)
+# 首页板块入口
 request if ${url} ~= /^https:\/\/api\.alipan\.com\/adrive\/v1\/file\/getTopFolders/i then reject_dict(200)
 
 

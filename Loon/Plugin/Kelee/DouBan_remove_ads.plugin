@@ -11,15 +11,20 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 开屏广告
 request if ${url} ~= /^https:\/\/api\.douban\.com\/v\d\/app_ads\/splash/i then reject_dict(200)
 
+# 信息流广告
 request if ${url} ~= /^https:\/\/frodo\.douban\.com\/api\/v\d\/erebor\/feed_ad/i then reject_dict(200)
 
+# 电影板块广告
 request if ${url} ~= /^https:\/\/m\.douban\.com\/rexxar\/api\/v\d\/market\/products\//i then reject_dict(200)
 request if ${url} ~= /^https:\/\/frodo\.douban\.com\/api\/v\d\/movie\/ad/i then reject_dict(200)
 
+# 首页横幅
 request if ${url} ~= /^https:\/\/frodo\.douban\.com\/api\/v\d\/home_banner/i then reject_dict(200)
 
+# 搜索填充词
 request if ${url} ~= /^https:\/\/frodo\.douban\.com\/api\/v\d\/search\/found_words/i then reject_dict(200)
 
 [MitM]

@@ -13,12 +13,16 @@
 [Rewrite]
 request if ${url} ~= /^https:\/\/api\.ys7\.com\/api\/ads/i then reject(404)
 request if ${url} ~= /^https:\/\/i\.ys7\.com\/api\/user\/tabList/i then reject_dict(200)
+# 我的页面 - 轮播图推广
 request if ${url} ~= /^https:\/\/api\.ys7\.com\/v3\/config\/service\/entrance\/bannerInfo/i then reject_dict(200)
+# 智能 - 玩法 - 精选专题
 request if ${url} ~= /^https:\/\/api\.ys7\.com\/v3\/intelligent-app\/apps\/linkage/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/api\.ys7\.com\/v3\/configurations\/gray\/info\?grayTypes=185/i then reject_dict(200)
+# 天气视频
 request if ${url} ~= /^https:\/\/api\.ys7\.com\/v3\/videoclips\/square\/video\/query/i then reject_dict(200)
 
 [Script]
+# http-response ^https:\/\/api\.ys7\.com\/v3\/valueadded\/operation\/config\/master\/station script-path=https://github.com/Moli-X/Tool/raw/X/Loon/Plugin/Kelee/Script/VideoGo_remove_ads.js, requires-body=true, tag=我的页面去广告
 
 [MitM]
 hostname=api.ys7.com, i.ys7.com

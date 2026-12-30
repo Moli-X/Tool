@@ -11,10 +11,13 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 一刻核心经常变更的配置
 request if ${url} ~= /^https:\/\/pan\.baidu\.com\/act\/api\/conf\?.*conf_key=youa_core_config_ios/i then reject_dict(200)
 
+# 弹窗推广
 request if ${url} ~= /^https:\/\/pan\.baidu\.com\/youai\/material\/v1\/getbynavid\?.*nav_id=1/i then reject_dict(200)
 
+# 其他配置
 response if ${url} ~= /^https:\/\/mbd\.baidu\.com\/ccs\/v1\/start\/confsync\?/i then response.json.delete(["data.service.config.advertisement", "data.service.config.youa.pm_config_ad"]) 
 
 [MitM]

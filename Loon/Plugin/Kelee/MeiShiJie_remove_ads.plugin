@@ -11,6 +11,7 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 推荐 - 信息流广告
 response if ${url} ~= /^https:\/\/newapi\.meishi\.cc\/indexnew\/home_feeds/i then response.json.jq("if .data.items then .data.items |= map(select(.type | . != \"101\" and . != \"12\")) else . end")
 
 [MitM]

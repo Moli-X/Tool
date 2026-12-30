@@ -13,6 +13,8 @@
 [Rewrite]
 request if ${url} ~= /^https:\/\/j1\.pupuapi\.com\/client\/account\/discount\/order/i then reject(404)
 request if ${url} ~= /^https:\/\/j1\.pupuapi\.com\/client\/marketing\/banner\/v7\?position_types=100/i then reject(404)
+# 旧版应用的主页实惠卡
+# ^https:\/\/j1\.pupuapi\.com\/client\/member_card\/index\/my reject
 
 [Script]
 response if ${url} ~= /^https:\/\/j1\.pupuapi\.com\/client\/marketing\/banner\/v7/i then script("https://github.com/Moli-X/Tool/raw/X/Loon/Plugin/Kelee/Script/PuPuMall_remove_ads.js") with tag="移除朴朴超市广告", requires_body=true

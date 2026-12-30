@@ -11,8 +11,12 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# https://app-site.ecoliving168.com/domain_v5.json
 
+# 广告配置
+# ^https:\/\/(app-v1\.ecoliving168\.com|852b95d36\.xwlpk\.cn)\/api\/v1\/advert\/config reject-dict
 
+# 移除横幅广告
 response if ${url} ~= /^https:\/\/(app-v1\.ecoliving168\.com|852b95d36\.xwlpk\.cn)\/api\/v1\/movie\/index_recommend\?/i then response.json.jq(".data[].list |= map(select(.type != 3)) | .data |= map(select(.layout != \"advert_self\"))")
 
 [MitM]

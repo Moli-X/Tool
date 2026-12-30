@@ -11,11 +11,14 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 首页 - 轮播图
 request if ${url} ~= /^https:\/\/m\.riskbird\.com\/prod-qbb-api\/user\/getBannerList/i then reject_dict(200)
 
+# 首页 - 热门企业
 request if ${url} ~= /^https:\/\/m\.riskbird\.com\/prod-qbb-api\/searchHotEnt/i then reject_dict(200)
 
 [Script]
+# 查老板 - 推荐老板
 response if ${url} ~= /^https:\/\/m\.riskbird\.com\/prod-qbb-api\/query\/person\/personRecommend/i then script("https://github.com/Moli-X/Tool/raw/X/Loon/Plugin/Kelee/Script/RiskBird_remove_ads.js") with tag="移除推荐老板", requires_body=true
 
 [MitM]

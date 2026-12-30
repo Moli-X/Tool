@@ -11,13 +11,17 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 首页推广
 request if ${url} ~= /^https:\/\/app\.chengfenmiao\.com\/Listing\/LiveHots\?/i then reject_dict(200)
 
+# 产品页面App推广
 request if ${url} ~= /^https:\/\/app\.chengfenmiao\.com\/helper\/VersionCheck\?/i then reject_dict(200)
 
+# 商品购买连接
 request if ${url} ~= /^https:\/\/app\.chengfenmiao\.com\/item\/closet\?/i then reject_dict(200)
 response if ${url} ~= /^https:\/\/app\.chengfenmiao\.com\/helper\/setting\?/i then response.json.delete(["detail_buy_sites", "bottom_sites"])
 
+# 搜索发现
 request if ${url} ~= /^https:\/\/app\.chengfenmiao\.com\/Helper\/HotWords\?/i then reject_dict(200)
  
 [MitM]

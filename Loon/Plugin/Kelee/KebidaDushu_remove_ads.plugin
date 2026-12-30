@@ -11,6 +11,7 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 帆书移除广告
 request if ${url} ~= /^https?:\/\/popup\.dushu365\.com\/api\/v2\/sfo\/(user_)?popup_(config|display)s/i then reject(404)
 request if ${url} ~= /^https?:\/\/g[a-z0-9-]+\.dushu365\.com\/chief-orch\/config\/config\/v\d+\/(shortCut|appUpdateUnite|loadingAd)/i then reject(404)
 request if ${url} ~= /^https?:\/\/g[a-z0-9-]+\.dushu365\.com\/fs-retain\/trialVip\/v\d+\/requestTrialVipPopDoNotSendReward/i then reject(404)

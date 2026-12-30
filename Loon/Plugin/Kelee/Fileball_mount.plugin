@@ -11,6 +11,7 @@
 #!date=2026-10-02 13:57:49
 
 [Script]
+# 阿里云盘、夸克网盘和PikPak网盘挂载
 request if ${url} ~= /^http:\/\/(aliyun|quark|pikpak)\.example\.com/i then script("https://github.com/Moli-X/Tool/raw/X/Loon/Plugin/Kelee/Script/Fileball_mount.js") with tag="三合一网盘挂载", requires_body=true
 
 [MitM]

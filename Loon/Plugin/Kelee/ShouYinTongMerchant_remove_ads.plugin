@@ -11,13 +11,17 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 开屏广告
 request if ${url} ~= /^https:\/\/syt\.leshuazf\.com\/merchant\/merchant\/showOpenScreenAd$/i then reject_dict(200)
 
+# 首页 - 商e借横幅
 request if ${url} ~= /^https:\/\/m\.fqfin\.cn\/cls\/leshuapay\/preCredit\.json$/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/syt\.leshuazf\.com\/merchant\/messageCenter\/stationLetterList$/i then reject_dict(200)
 
+# 首页 - 信贷广告和收款单横幅
 request if ${url} ~= /^https:\/\/syt\.leshuazf\.com\/merchant\/merchant\/getBannerConfig$/i then reject_dict(200)
 
+# 首页 - 弹窗
 request if ${url} ~= /^https:\/\/syt\.leshuazf\.com\/merchant\/popup\/getPopupInfo$/i then reject_dict(200)
 
 [MitM]

@@ -1,7 +1,6 @@
 # 规则名称: CDN
-# 规则统计: 4800
+# 规则统计: 4811
 
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 DOMAIN,cdn-msp.18comic.org
 DOMAIN,cdn-msp.18comic.vip
 DOMAIN,cdn-msp.jmcomic-zzz.one
@@ -89,15 +88,15 @@ DOMAIN-WILDCARD,video?-thumbnail?.liaoningmovie.net
 DOMAIN-WILDCARD,vip-videoprem*-thumbnail?.fc2.com
 
 #
-# $content-hash-v1$:7O-oDzY9NChfBe2YFy0xRDd5z6Xg4PRnGKIqGyz5d-Y$
-# $content-hash-v1$:lXtBEOA45zhzizTcqu4mXnm-kuj9qZpjCRXWOYTrAvQ$
+# $content-hash-v1$:FapLvrLKiDszSlWZqY9f-wO4U2qTlkhf-h-ltaOPJCs$
+# $content-hash-v1$:rkJocqNrHKH5fDi0jMaRJR1aNMNJQtkhteppB373rbw$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
-# Last Updated: 2026-11-30T09:44:05.913Z
-# Last Updated: 2026-12-02T05:29:19.412Z
+# Last Updated: 2026-12-17T15:29:00.422Z
+# Last Updated: 2026-12-27T10:35:05.782Z
 # License: AGPL 3.0
-# Size: 4699
-# Size: 86
+# Size: 4711
+# Size: 85
 # Sukka's Ruleset - CDN Domains
 # This file contains object storage and static assets CDN domains.
 ################## EOF ##################
@@ -207,6 +206,7 @@ DOMAIN-WILDCARD,vip-videoprem*-thumbnail?.fc2.com
 .betterstackcdn.com
 .bftuvip.com
 .bfzypic.com
+.bgbstatic.com
 .bgstatic.com
 .biccam.com
 .bigcdn.cc
@@ -435,6 +435,7 @@ DOMAIN-WILDCARD,vip-videoprem*-thumbnail?.fc2.com
 .edgestorewebcdn.azureedge.net
 .eggjs.org
 .ehgt.org
+.elfsightcdn.com
 .els-cdn.com
 .embedgram.com
 .emotivecdn.io
@@ -1339,7 +1340,6 @@ DOMAIN-WILDCARD,vip-videoprem*-thumbnail?.fc2.com
 0x0.st
 3dna.nationbuilder.com
 4gtvimg2.4gtv.tv
-7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 a-cdn.anthropic.com
 a-tiles.locationiq.com
 a.deviantart.net
@@ -1501,6 +1501,7 @@ assets.cloudpilot.ai
 assets.cmcmarkets.com
 assets.codeguru.com
 assets.codepen.io
+assets.coderabbit.ai
 assets.coinbase.com
 assets.coingecko.com
 assets.context.ly
@@ -1698,6 +1699,7 @@ attachments.office.net
 audio.rfa.org
 aurora-customization-usw2.lithium.com
 auth.split.io
+avatar.erome.com
 avatar.freepik.com
 avatar.stefanjudis.com
 avatar.tangled.sh
@@ -1965,6 +1967,7 @@ cdn.cloudcraft.co
 cdn.cmcmarkets.com
 cdn.cms-twdigitalassets.com
 cdn.cnn.com
+cdn.cnstrc.com
 cdn.cnx-software.com
 cdn.codeblackbelt.com
 cdn.comparitech.com
@@ -2099,6 +2102,7 @@ cdn.javmiku.com
 cdn.jetboost.io
 cdn.jetphotos.com
 cdn.jitbit.com
+cdn.jjdsn.site
 cdn.joincommunity.xyz
 cdn.joinhoney.com
 cdn.jolipage.co
@@ -2647,6 +2651,7 @@ dev.visualwebsiteoptimizer.com
 devicons.railway.com
 devnull.perfops.net
 dh-site.b-cdn.net
+digitalassets.tesla.com
 digitalhub.fifa.com
 dims.apnews.com
 disco-static.productessentials.app
@@ -3047,6 +3052,7 @@ images.anandtech.com
 images.applegamingwiki.com
 images.arigatotravel.com
 images.axios.com
+images.barrons.com
 images.bfmtv.com
 images.blackmagicdesign.com
 images.blockscan.com
@@ -3191,6 +3197,7 @@ img.fortawesome.com
 img.freepik.com
 img.fzf404.art
 img.gs
+img.gurenla.com
 img.hellofresh.com
 img.helpnetsecurity.com
 img.hentaihaven.xxx
@@ -3504,6 +3511,7 @@ media.infosec.exchange
 media.inhumanity.com
 media.invisioncic.com
 media.istockphoto.com
+media.jewelfeed.com
 media.karousell.com
 media.kit.com
 media.lantern.io
@@ -3836,6 +3844,7 @@ resize.yandex.net
 resizing.flixster.com
 resource-accel.fs.com
 resource.akashic.coe.nicovideo.jp
+resource.flomoapp.com
 resource.fs.com
 resource.logitech.com
 resource.logitechg.com
@@ -3938,6 +3947,7 @@ s3media.squarespace.com
 s4.anilist.co
 s4.freebeacon.com
 s4.itho.me
+s53.erome.com
 s8.maxstream.org
 safebrowsing.brave.com
 safebrowsing.google.com
@@ -4794,6 +4804,7 @@ www.gstatic.com
 www.pngmart.com
 www.tbstat.com
 www.typescriptlang.org
+wwwfile.realtek.com
 wwwimages2.adobe.com
 ximage.c-spanvideo.org
 xpaywalletcdn.azureedge.net

@@ -11,7 +11,9 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 开屏广告
 request if ${url} ~= /^https:\/\/api1\.zongheng\.com\/iosapi\/system\/startup$/i then reject(404)
+# 弹窗
 request if ${url} ~= /^https:\/\/api2\.zongheng\.com\/api\/giftBag\/bindingBag$/i then reject_dict(200)
 
 [MitM]

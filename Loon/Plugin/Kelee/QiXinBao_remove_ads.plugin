@@ -11,27 +11,39 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 首页 - 搜索栏热搜词
 request if ${url} ~= /^https:\/\/appc\.qixin\.com\/v4\/general\/getSearchPlaceholderRedirect$/i then reject_dict(200)
 
+# 首页 - 悬浮窗
 request if ${url} ~= /^https:\/\/appc-v6\.qixin\.com\/v4\/general\/getAppFloatAd$/i then reject_dict(200)
 
+# 首页 - 轮播图
 request if ${url} ~= /^https:\/\/appc-v6\.qixin\.com\/v4\/general\/getAppBanners$/i then reject_dict(200)
 
+# 首页 - 弹窗
 request if ${url} ~= /^https:\/\/appc-v6\.qixin\.com\/v4\/user\/getUserActivitys$/i then reject_dict(200)
 
+# 首页 - 个性化推荐
 request if ${url} ~= /^https:\/\/appc-v6\.qixin\.com\/v4\/enterprise\/homePageRecommend\/recommendCard\d+/i then reject_dict(200)
 
+# 首页 - 热门老板
 request if ${url} ~= /^https:\/\/appc-v6\.qixin\.com\/v4\/user\/getRecommendPersons$/i then reject_dict(200)
 
+# 首页 - 热门企业
 request if ${url} ~= /^https:\/\/appc-v6\.qixin\.com\/v4\/enterprise\/getRecommendEnts$/i then reject_dict(200)
 
+# 首页 - 轮播消息
 request if ${url} ~= /^https:\/\/appc-v6\.qixin\.com\/v4\/enterprise\/getRecommendation$/i then reject_dict(200)
 
+# 我的页面 - 轮播图
 request if ${url} ~= /^https:\/\/appc-v6\.qixin\.com\/v4\/general\/getAppBottomBanners$/i then reject_dict(200)
 
+# 开屏广告
 request if ${url} ~= /^https:\/\/qxb-minicode-pic-osscache\.qixin\.com\/web\//i then reject(404)
 
 [Script]
+# 首页 - 个性化推荐
+# http-response ^https:\/\/appc-v6\.qixin\.com\/v4\/enterprise\/homePageRecommend\/recommendCard\d+ script-path=https://github.com/Moli-X/Tool/raw/X/Loon/Plugin/Kelee/Script/QiXinBao_remove_ads.js, requires-body=true, tag=移除个性化推荐信息流
 
 [MitM]
 hostname=appc.qixin.com, appc-v6.qixin.com, qxb-minicode-pic-osscache.qixin.com

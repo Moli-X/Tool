@@ -3,10 +3,10 @@
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
 #Title: AWAvenue Ads Rule
-#Total lines: 980
-#Update content: 移除误杀抖音图片的字节通用图片CDN域名p3-tt.byteimg.com fix #222，感谢@ashanzzz
-#Update time: 2026-12-02 11:21:54 UTC+8
-#Version: 1.7.9-release
+#Total lines: 1014
+#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
+#Update time: 2026-12-29 02:52:01 UTC+8
+#Version: 1.8.0-release
 .1500020991.vodplayer.wxamedia.com
 .1500022744.vodplayer.wxamedia.com
 .1500026601.vodplayer.wxamedia.com
@@ -42,6 +42,7 @@
 .ad.jia.360.cn
 .ad.life.360.cn
 .ad.maoyan.com
+.ad.nbxskeji.com
 .ad.partner.gifshow.com
 .ad.player.baidu.com
 .ad.qingting.fm
@@ -106,7 +107,6 @@
 .ads.auctions.yahoo.com
 .ads.cup.com.cn
 .ads.finance.yahoo.com
-.ads.google.cn
 .ads.huan.tv
 .ads.huantest.com
 .ads.icloseli.cn
@@ -135,7 +135,6 @@
 .adse.wsa.ximalaya.com
 .adse.ximalaya.com
 .adsebs.ximalaya.com
-.adsense.google.cn
 .adserver.unityads.unity3d.com
 .adservice.google.com
 .adservice.sigmob.cn
@@ -213,6 +212,7 @@
 .analysis.yozocloud.cn
 .analytics-api.samsunghealthcn.com
 .analytics.adjust.cn
+.analytics.map.qq.com
 .analytics.oceanengine.com
 .analytics.pinterest.com
 .analytics.pointdrive.linkedin.com
@@ -220,6 +220,7 @@
 .analytics.rayjump.com
 .analytics.s3.amazonaws.com
 .analytics.tiktok.com
+.analytics.us.tiktok.com
 .analytics.woozooo.com
 .analyticsengine.s3.amazonaws.com
 .analyze.lemurbrowser.com
@@ -282,6 +283,7 @@
 .bdapi-in-ads.realmemobile.com
 .bdapi.ads.oppomobile.com
 .bdcdncnc.inter.71edge.com
+.bdlog.tanx.com
 .beacon-api.aliyuncs.com
 .beacon.qq.com
 .beaconcdn.qq.com
@@ -291,13 +293,14 @@
 .bgg.baidu.com
 .bianxian.com
 .bid.shanghailingye.cn
-.biz.weibo.com
 .bj-td-menta-01-callback.advlion.com
 .bj.ad.track.66mobi.com
 .books-analytics-events.apple.com
 .boost-cmp.hismarttv.com
 .bootpreload.uve.weibo.com
+.bootrealtime.uve.weibo.com
 .brandadsstatic.vivo.com.cn
+.brandvideo.biz.weibo.com
 .browser.events.data.msn.cn
 .browser.events.data.msn.com
 .browsercfg-drcn.cloud.dbankcloud.cn
@@ -306,10 +309,12 @@
 .c.bidtoolads.com
 .c.etoolads.cn
 .c.evidon.com
+.c.gdt.qq.com
 .c.gj.qq.com
 .c.kuaiduizuoye.com
 .c.sayhi.360.cn
 .c2.gdt.qq.com
+.c3.gdt.qq.com
 .canvas-cdn.gdt.qq.com
 .catalog.fjwhcbsh.com
 .cbjs.baidu.com
@@ -327,6 +332,7 @@
 .cdn.ynuf.aliapp.org
 .cfg.imtt.qq.com
 .chat1.jd.com
+.cheka.biz.weibo.com
 .chiq-cloud.com
 .ck.ads.oppomobile.com
 .click.chinaliftoff.io
@@ -401,6 +407,7 @@
 .events.reddit.com
 .events.redditmedia.com
 .eventv1.leidong.rayenergytech.com
+.ex.m.jd.com
 .fancyapi.com
 .fclog.baidu.com
 .feed-image.baidu.com
@@ -418,7 +425,6 @@
 .g2.ganjing.world
 .game.loveota.com
 .gdfp.gifshow.com
-.gemini.yahoo.com
 .geo.yahoo.com
 .getui.cn
 .ggx.cmvideo.cn
@@ -480,6 +486,7 @@
 .ifacelog.iqiyi.com
 .ifs.tanx.com
 .ii.gdt.qq.com
+.im-x.jd.com
 .image-ad.sm.cn
 .image.hpplay.cn
 .images.outbrainimg.com
@@ -509,6 +516,7 @@
 .jpush.html5.qq.com
 .jpush.io
 .jswebcollects.kugou.com
+.kadmimage.biz.weibo.com
 .kde.qq.com
 .kepler.jd.com
 .kl.67it.com
@@ -695,6 +703,8 @@
 .pms.mb.qq.com
 .policy.video.ptqy.gitv.tv
 .pos.baidu.com
+.preload-click.uve.weibo.com
+.preload-impression.uve.weibo.com
 .prod-mediate-events.applovin.com
 .prom-sdkv2.jysper.net
 .promotion-partner.kuaishou.com
@@ -709,6 +719,7 @@
 .recmd-cmp.hismarttv.com
 .recommend-drcn.hms.dbankcloud.cn
 .report.dxunion.cn
+.report.shunchangzhixing.com
 .report.tencentmusic.com
 .report.tv.kohesport.qq.com
 .res.hubcloud.com.cn
@@ -740,6 +751,7 @@
 .saxysec.com
 .scs.openspeech.cn
 .sdk-ab-config.qquanquan.com
+.sdk-adx.shanghailingye.cn
 .sdk-cache.video.ptqy.gitv.tv
 .sdk-track.66mobi.com
 .sdk.1rtb.net
@@ -755,15 +767,20 @@
 .sdk.markmedia.com.cn
 .sdk.mobads.adwangmai.com
 .sdk.zhangyuyidong.cn
+.sdkaction.biz.weibo.com
 .sdkapi.cloooud.com
 .sdkapp.uve.weibo.com
 .sdkauth.hpplay.cn
+.sdkclick.biz.weibo.com
+.sdkclick.uve.weibo.com
 .sdkconf.avlyun.com
 .sdkconfig.ad.intl.xiaomi.com
 .sdkconfig.ad.xiaomi.com
 .sdkconfig.play.aiseet.atianqi.com
 .sdkconfig.video.qq.com
+.sdkg.fancyapi.com
 .sdklog.zhangyuyidong.cn
+.sdkmonitor.biz.weibo.com
 .sdkoptedge.chinanetcenter.com
 .sdkreport.e.qq.com
 .sdktmp.hubcloud.com.cn
@@ -774,12 +791,15 @@
 .search5-search.ixigua.com
 .securemetrics.apple.com
 .securepubads.g.doubleclick.net
+.seeds-sina.xycdn.com
 .sensors-log.dongqiudi.com
 .sentry.music.163.com
 .service.changhong.upgrade2.huan.tv
 .service.vmos.cn
 .sf16-static.i18n-pglstatp.com
 .sf3-fe-tos.pglstatp-toutiao.com
+.sf6-fe-tos.pglstatp-toutiao.com
+.sh.jd.com
 .shihuo-new.log.shihuocdn.cn
 .shihuo.log.shihuocdn.cn
 .shouji.sogou.com
@@ -800,6 +820,7 @@
 .stat.y.qq.com
 .static-s.iqiyi.com
 .static.ads-twitter.com
+.static.fancyapi.com
 .statichf.shihuocdn.cn
 .statics.woozooo.com
 .stats.wp.com
@@ -807,6 +828,7 @@
 .stg-data.ads.heytapmobi.com
 .stun.hitv.com
 .success.ctobsnssdk.com
+.sugar.zhihu.com
 .supply.inmobicdn.net
 .sv-video.play.aiseet.atianqi.com
 .syh-imp.cdnjtzy.com
@@ -840,6 +862,7 @@
 .tj.video.qq.com
 .tk.anythinktech.com
 .tk.statisticslinks.com
+.tm.sigmob.cn
 .tmead.y.qq.com
 .tmeadcomm.y.qq.com
 .tmfmazu-wangka.m.qq.com
@@ -859,6 +882,7 @@
 .tnc3-bjlgy.toutiaoapi.com
 .tobapplog.ctobsnssdk.com
 .toblog.ctobsnssdk.com
+.toblog.volceapplog.com
 .tpa-hcdn.iqiyi.com
 .tpc.googlesyndication-cn.com
 .tpc.googlesyndication.com
@@ -876,6 +900,7 @@
 .tracking-adnet.vivo.com.cn
 .tracking.miui.com
 .tracking.rus.miui.com
+.tstatic.66mobi.com
 .tuiguang.meitu.com
 .tvapp.hpplay.cn
 .tvuser-ch.cedock.com
@@ -892,6 +917,7 @@
 .uedas.qidian.com
 .uhabo.com
 .ulog-sdk.gifshow.com
+.ulog-sdk.ksapisrv.com
 .ulogjs.gifshow.com
 .ulogs.umeng.com
 .ulogs.umengcloud.com
@@ -900,6 +926,7 @@
 .umini.shujupie.com
 .union-mlog.bigda.com
 .union-record.oss-cn-zhangjiakou.aliyuncs.com
+.union.eff.qq.com
 .unityads.unity3d.com
 .upc.zztfly.com
 .update.avlyun.sec.miui.com
@@ -913,6 +940,7 @@
 .v.110route.cn
 .v.adintl.cn
 .v.adx.hubcloud.com.cn
+.v.gdt.qq.com
 .v1-ad.video.yximgs.com
 .v2-ad.video.yximgs.com
 .v2-api-channel-launcher.hismarttv.com
@@ -921,6 +949,7 @@
 .v2mi.gdt.qq.com
 .v3-ad.video.yximgs.com
 .v3.gdt.qq.com
+.v3mi.gdt.qq.com
 .vd6.l.qq.com
 .vi.l.qq.com
 .video-ad.sm.cn
@@ -933,6 +962,7 @@
 .vlion.cn
 .vlive.qqvideo.tc.qq.com
 .volc.bj.ad.track.66mobi.com
+.vs.biz.weibo.com
 .vungle.com
 .w.l.qq.com
 .w1.askwai.com
@@ -940,6 +970,8 @@
 .w1.kskwai.com
 .watson.microsoft.com
 .watson.telemetry.microsoft.com
+.wbapp.mobile.sina.cn
+.wbapp.uve.weibo.com
 .wcp.taobao.com
 .weather-analytics-events.apple.com
 .weather-community-drcn.weather.dbankcloud.cn

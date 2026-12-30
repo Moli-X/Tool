@@ -14,6 +14,7 @@
 real-ip=*-update.xoyocdn.com, xg-flow.xoyo.com
 
 [Rewrite]
+# 热点推送
 request if ${url} ~= /^https:\/\/jx3comm\.xoyocdn\.com\/jx3gc\/zhcn\/login_ad\/WebCareer\/WebCareerTab\.txt/i then reject(404)
 
 [MitM]

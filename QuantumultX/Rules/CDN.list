@@ -1,7 +1,6 @@
 # 规则名称: CDN
-# 规则统计: 4800
+# 规则统计: 4811
 
-HOST,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,CDN
 HOST,cdn-msp.18comic.org,CDN
 HOST,cdn-msp.18comic.vip,CDN
 HOST,cdn-msp.jmcomic-zzz.one,CDN
@@ -89,15 +88,15 @@ HOST-WILDCARD,video?-thumbnail?.liaoningmovie.net,CDN
 HOST-WILDCARD,vip-videoprem*-thumbnail?.fc2.com,CDN
 
 #
-# $content-hash-v1$:7O-oDzY9NChfBe2YFy0xRDd5z6Xg4PRnGKIqGyz5d-Y$
-# $content-hash-v1$:lXtBEOA45zhzizTcqu4mXnm-kuj9qZpjCRXWOYTrAvQ$
+# $content-hash-v1$:FapLvrLKiDszSlWZqY9f-wO4U2qTlkhf-h-ltaOPJCs$
+# $content-hash-v1$:rkJocqNrHKH5fDi0jMaRJR1aNMNJQtkhteppB373rbw$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
-# Last Updated: 2026-11-30T09:44:05.913Z
-# Last Updated: 2026-12-02T05:29:19.412Z
+# Last Updated: 2026-12-17T15:29:00.422Z
+# Last Updated: 2026-12-27T10:35:05.782Z
 # License: AGPL 3.0
-# Size: 4699
-# Size: 86
+# Size: 4711
+# Size: 85
 # Sukka's Ruleset - CDN Domains
 # This file contains object storage and static assets CDN domains.
 ################## EOF ##################
@@ -207,6 +206,7 @@ HOST-WILDCARD,vip-videoprem*-thumbnail?.fc2.com,CDN
 .betterstackcdn.com,CDN
 .bftuvip.com,CDN
 .bfzypic.com,CDN
+.bgbstatic.com,CDN
 .bgstatic.com,CDN
 .biccam.com,CDN
 .bigcdn.cc,CDN
@@ -435,6 +435,7 @@ HOST-WILDCARD,vip-videoprem*-thumbnail?.fc2.com,CDN
 .edgestorewebcdn.azureedge.net,CDN
 .eggjs.org,CDN
 .ehgt.org,CDN
+.elfsightcdn.com,CDN
 .els-cdn.com,CDN
 .embedgram.com,CDN
 .emotivecdn.io,CDN
@@ -1339,7 +1340,6 @@ HOST-WILDCARD,vip-videoprem*-thumbnail?.fc2.com,CDN
 0x0.st,CDN
 3dna.nationbuilder.com,CDN
 4gtvimg2.4gtv.tv,CDN
-7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe,CDN
 a-cdn.anthropic.com,CDN
 a-tiles.locationiq.com,CDN
 a.deviantart.net,CDN
@@ -1501,6 +1501,7 @@ assets.cloudpilot.ai,CDN
 assets.cmcmarkets.com,CDN
 assets.codeguru.com,CDN
 assets.codepen.io,CDN
+assets.coderabbit.ai,CDN
 assets.coinbase.com,CDN
 assets.coingecko.com,CDN
 assets.context.ly,CDN
@@ -1698,6 +1699,7 @@ attachments.office.net,CDN
 audio.rfa.org,CDN
 aurora-customization-usw2.lithium.com,CDN
 auth.split.io,CDN
+avatar.erome.com,CDN
 avatar.freepik.com,CDN
 avatar.stefanjudis.com,CDN
 avatar.tangled.sh,CDN
@@ -1965,6 +1967,7 @@ cdn.cloudcraft.co,CDN
 cdn.cmcmarkets.com,CDN
 cdn.cms-twdigitalassets.com,CDN
 cdn.cnn.com,CDN
+cdn.cnstrc.com,CDN
 cdn.cnx-software.com,CDN
 cdn.codeblackbelt.com,CDN
 cdn.comparitech.com,CDN
@@ -2099,6 +2102,7 @@ cdn.javmiku.com,CDN
 cdn.jetboost.io,CDN
 cdn.jetphotos.com,CDN
 cdn.jitbit.com,CDN
+cdn.jjdsn.site,CDN
 cdn.joincommunity.xyz,CDN
 cdn.joinhoney.com,CDN
 cdn.jolipage.co,CDN
@@ -2647,6 +2651,7 @@ dev.visualwebsiteoptimizer.com,CDN
 devicons.railway.com,CDN
 devnull.perfops.net,CDN
 dh-site.b-cdn.net,CDN
+digitalassets.tesla.com,CDN
 digitalhub.fifa.com,CDN
 dims.apnews.com,CDN
 disco-static.productessentials.app,CDN
@@ -3047,6 +3052,7 @@ images.anandtech.com,CDN
 images.applegamingwiki.com,CDN
 images.arigatotravel.com,CDN
 images.axios.com,CDN
+images.barrons.com,CDN
 images.bfmtv.com,CDN
 images.blackmagicdesign.com,CDN
 images.blockscan.com,CDN
@@ -3191,6 +3197,7 @@ img.fortawesome.com,CDN
 img.freepik.com,CDN
 img.fzf404.art,CDN
 img.gs,CDN
+img.gurenla.com,CDN
 img.hellofresh.com,CDN
 img.helpnetsecurity.com,CDN
 img.hentaihaven.xxx,CDN
@@ -3504,6 +3511,7 @@ media.infosec.exchange,CDN
 media.inhumanity.com,CDN
 media.invisioncic.com,CDN
 media.istockphoto.com,CDN
+media.jewelfeed.com,CDN
 media.karousell.com,CDN
 media.kit.com,CDN
 media.lantern.io,CDN
@@ -3836,6 +3844,7 @@ resize.yandex.net,CDN
 resizing.flixster.com,CDN
 resource-accel.fs.com,CDN
 resource.akashic.coe.nicovideo.jp,CDN
+resource.flomoapp.com,CDN
 resource.fs.com,CDN
 resource.logitech.com,CDN
 resource.logitechg.com,CDN
@@ -3938,6 +3947,7 @@ s3media.squarespace.com,CDN
 s4.anilist.co,CDN
 s4.freebeacon.com,CDN
 s4.itho.me,CDN
+s53.erome.com,CDN
 s8.maxstream.org,CDN
 safebrowsing.brave.com,CDN
 safebrowsing.google.com,CDN
@@ -4794,6 +4804,7 @@ www.gstatic.com,CDN
 www.pngmart.com,CDN
 www.tbstat.com,CDN
 www.typescriptlang.org,CDN
+wwwfile.realtek.com,CDN
 wwwimages2.adobe.com,CDN
 ximage.c-spanvideo.org,CDN
 xpaywalletcdn.azureedge.net,CDN

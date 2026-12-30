@@ -11,20 +11,29 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 首页悬浮窗
 request if ${url} ~= /^https:\/\/api\.chenlongtech\.cn\/v\d\/friends\/startInfo$/i then reject_dict(200)
+# 首页横幅
 request if ${url} ~= /^https:\/\/api\.chenlongtech\.cn\/v\d\/friends\/indexBanner$/i then reject_dict(200)
+# 弹窗配置
 request if ${url} ~= /^https:\/\/api\.chenlongtech\.cn\/v\d\/friends\/getPopup/i then reject_dict(200)
 request if ${url} ~= /^https:\/\/api\.chenlongtech\.cn\/v\d\/friends\/allPopUpConfig$/i then reject_dict(200)
+# 广告配置
 request if ${url} ~= /^https:\/\/api\.chenlongtech\.cn\/v\d\/friends\/advConf$/i then reject_dict(200)
+# 私聊交友护航弹窗
 request if ${url} ~= /^https:\/\/api\.chenlongtech\.cn\/v\d\/user\/checkQTSheInsurance$/i then reject_dict(200)
 
 [Script]
+# 匹配卡横幅
 response if ${url} ~= /^https:\/\/api\.chenlongtech\.cn\/v\d\/lover\/productList/i then script("https://github.com/Moli-X/Tool/raw/X/Loon/Plugin/Kelee/Script/Uki_remove_ads.js") with tag="移除匹配卡横幅", requires_body=true
 
+# 密友横幅
 response if ${url} ~= /^https:\/\/api\.chenlongtech\.cn\/v\d\/friends\/closeFriend\/home/i then script("https://github.com/Moli-X/Tool/raw/X/Loon/Plugin/Kelee/Script/Uki_remove_ads.js") with tag="移除密友横幅", requires_body=true
 
+# 娱乐页面横幅和悬浮窗配置
 response if ${url} ~= /^https:\/\/api\.chenlongtech\.cn\/v\d\/party\/config$/i then script("https://github.com/Moli-X/Tool/raw/X/Loon/Plugin/Kelee/Script/Uki_remove_ads.js") with tag="移除娱乐页面横幅和悬浮窗配置", requires_body=true
 
+# 广场搜索填充词
 response if ${url} ~= /^https:\/\/api\.chenlongtech\.cn\/v1\/post\/fetchSearchRecommend$/i then script("https://github.com/Moli-X/Tool/raw/X/Loon/Plugin/Kelee/Script/Uki_remove_ads.js") with tag="移除广场搜索填充词", requires_body=true
 
 [MitM]

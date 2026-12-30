@@ -11,6 +11,7 @@
 #!date=2026-10-02 13:57:49
 
 [Rewrite]
+# 横幅广告
 request if ${url} ~= /^https:\/\/www\.123pan\.com\/api\/config\/get/i then reject_dict(200)
 
 [MitM]

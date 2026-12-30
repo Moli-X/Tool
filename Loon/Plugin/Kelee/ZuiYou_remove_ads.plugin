@@ -11,13 +11,19 @@
 #!date=2026-10-02 13:57:49
 
 [Rule]
+# 其他广告
 DOMAIN, adapi.izuiyou.com, REJECT
+# 信息流广告
 URL-REGEX, "^http:\/\/mercury-gateway\.ixiaochuan\.cn\/mercury\/v1\/ad\/", REJECT-DICT
+# 搜索 - 榜单页面
 URL-REGEX, "^http:\/\/file-share\.izuiyou\.com\/octopus\/media\/templates\/search_home_page_(nv|nv_v2)\/search_home_page_nv", REJECT
 
 [Rewrite]
+# 轮播图广告
 request if ${url} ~= /^https?:\/\/api\.izuiyou\.com\/config\/get_banner/i then reject_dict(200)
+# 其他广告
 request if ${url} ~= /^https?:\/\/api\.izuiyou\.com\/ad\//i then reject(404)
+# 首页 - 悬浮窗
 request if ${url} ~= /^https:\/\/zyfile\.izuiyou\.com\/zyfile\/c2\/a0\/[a-z0-9-]+\.json/i then reject_dict(200)
 
 [MitM]
