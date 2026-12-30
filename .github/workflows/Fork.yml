@@ -448,19 +448,32 @@ jobs:
 
         )
         
-        # 下载插件并在文件中添加原链接
+        # 只处理本次成功下载的插件，失败时保留旧文件
+        manifest="$RUNNER_TEMP/loon-updated.txt"
+        > "$manifest"
+        failed=0
         for plugin_name in "${!plugins[@]}"; do
             url="${plugins[$plugin_name]}"
-            curl -A "Surge iOS/3367" -L -o "Tool-repo/Loon/Plugin/Kelee/${plugin_name}.plugin" "$url"
-            
-            # 将原链接添加到文件开头
-           # echo "# 原链接 : $url" | cat - "Tool-repo/Loon/Plugin/Kelee/$plugin_name.plugin" > temp && mv temp "Tool-repo/Loon/Plugin/Kelee/$plugin_name.plugin"
-            # sed -i "1s|^|# 原链接 : $url\n|" "Tool-repo/Loon/Plugin/Kelee/$plugin_name.plugin"  # 在文件开头添加原链接
+            target="Tool-repo/Loon/Plugin/Kelee/$plugin_name.plugin"
+            tmp=$(mktemp "$target.XXXXXX")
+            echo "下载 $plugin_name"
+            if curl -fsSL --connect-timeout 8 --max-time 30 --retry 2 --retry-delay 2 --retry-all-errors \
+                -A "Surge iOS/3367" -o "$tmp" "$url"; then
+                if [[ -s "$tmp" ]] && ! grep -Eiq '^[[:space:]]*<(!doctype html|html)' "$tmp"; then
+                    chmod 644 "$tmp"
+                    mv -f "$tmp" "$target"
+                    echo "$plugin_name.plugin" >> "$manifest"
+                    continue
+                fi
+                reason="空文件或 HTML 页面"
+            else
+                reason="curl 退出码 $?"
+            fi
+            rm -f "$tmp"
+            failed=$((failed + 1))
+            echo "::warning::$plugin_name 更新失败（$reason），跳过本次更新。$url"
         done
-
-        # 删除 error.log 文件
-        # rm -f Tool-repo/Loon/Plugin/Kelee/error.log || echo "No error log to delete"
-
+        echo "插件更新成功 $(wc -l < "$manifest") 个，跳过 $failed 个"
 
     - name: 提取链接
       run: |
@@ -470,8 +483,8 @@ jobs:
         # 切换到 Kelee 目录
         cd Tool-repo/Loon/Plugin/Kelee
     
-        # 遍历 .plugin 文件并提取 .js 链接
-        for file in *.plugin; do
+        # 遍历本次更新的 .plugin 文件并提取 .js 链接
+        while IFS= read -r file; do
           if [ -f "$file" ]; then
             # 提取链接
             grep -o 'https://kelee\.one/Resource/JavaScript/[^ ]*\.js' "$file" | while read -r script_url; do
@@ -487,14 +500,14 @@ jobs:
               curl -A "Surge iOS/3367" -L -o "Script/$script_name" "$script_url" || echo "Failed to download $script_url" >> error.log
             done
           fi
-        done
+        done < "$RUNNER_TEMP/loon-updated.txt"
 
     - name: 编辑LOON模块
       run: |
         mkdir -p Tool-repo/Loon/Plugin/Kelee
         cd Tool-repo/Loon/Plugin/Kelee  # 进入 Plugin 目录
-        for file in *.plugin; do
-          if [ "$file" ] ; then
+        while IFS= read -r file; do
+          if [ -f "$file" ] ; then
 
             # 修改以 .js 结尾的脚本链接，删除一个文件夹部分
             sed -i 's|https://kelee\.one/Resource/JavaScript/.*/\([^/]*\.js\)|https://github.com/Moli-X/Tool/raw/X/Loon/Plugin/Kelee/Script/\1|' "$file"
@@ -516,7 +529,7 @@ jobs:
             }' "$file"
 
           fi
-        done
+        done < "$RUNNER_TEMP/loon-updated.txt"
 
     - name: 单独复刻loon配置
       run: |
