@@ -1,14 +1,14 @@
 # 规则名称: Ads_AWAvenue
-# 规则统计: 1018
+# 规则统计: 1029
 
 
 #--------------------------------------
 #Homepage: https://github.com/TG-Twilight/AWAvenue-Ads-Rule
 #License: https://github.com/TG-Twilight/AWAvenue-Ads-Rule/blob/main/LICENSE
 #Title: AWAvenue Ads Rule
-#Total lines: 1014
-#Update content: 新增拦截京x、淘x广告监测与隐私上报域名
-#Update time: 2026-12-29 02:52:01 UTC+8
+#Total lines: 1025
+#Update content: 细分拦截极光广告sdk域名
+#Update time: 2026-12-30 22:03:39 UTC+8
 #Version: 1.8.0-release
 .1500020991.vodplayer.wxamedia.com,Ads_AWAvenue
 .1500022744.vodplayer.wxamedia.com,Ads_AWAvenue
@@ -298,6 +298,7 @@
 .bid.shanghailingye.cn,Ads_AWAvenue
 .bj-td-menta-01-callback.advlion.com,Ads_AWAvenue
 .bj.ad.track.66mobi.com,Ads_AWAvenue
+.bjuser.jpush.cn,Ads_AWAvenue
 .books-analytics-events.apple.com,Ads_AWAvenue
 .boost-cmp.hismarttv.com,Ads_AWAvenue
 .bootpreload.uve.weibo.com,Ads_AWAvenue
@@ -333,6 +334,8 @@
 .cdn.iads.unitychina.cn,Ads_AWAvenue
 .cdn.liftoff-creatives.io,Ads_AWAvenue
 .cdn.ynuf.aliapp.org,Ads_AWAvenue
+.ce3e75d5-ipv6.jpush.cn,Ads_AWAvenue
+.ce3e75d5.jpush.cn,Ads_AWAvenue
 .cfg.imtt.qq.com,Ads_AWAvenue
 .chat1.jd.com,Ads_AWAvenue
 .cheka.biz.weibo.com,Ads_AWAvenue
@@ -359,6 +362,7 @@
 .conf.hpplay.cn,Ads_AWAvenue
 .config.chsmarttv.com,Ads_AWAvenue
 .config.inmobi.com,Ads_AWAvenue
+.config.jpush.cn,Ads_AWAvenue
 .config.unityads.unity3d.com,Ads_AWAvenue
 .cpc-service-square.aiclk.com,Ads_AWAvenue
 .cpro.baidustatic.com,Ads_AWAvenue
@@ -490,6 +494,7 @@
 .ifs.tanx.com,Ads_AWAvenue
 .ii.gdt.qq.com,Ads_AWAvenue
 .im-x.jd.com,Ads_AWAvenue
+.im64.jpush.cn,Ads_AWAvenue
 .image-ad.sm.cn,Ads_AWAvenue
 .image.hpplay.cn,Ads_AWAvenue
 .images.outbrainimg.com,Ads_AWAvenue
@@ -513,9 +518,7 @@
 .ixav-cse.avlyun.com,Ads_AWAvenue
 .iyfbodn.com,Ads_AWAvenue
 .janapi.jd.com,Ads_AWAvenue
-.jiguang.cn,Ads_AWAvenue
 .jp.ad.gameley.com,Ads_AWAvenue
-.jpush.cn,Ads_AWAvenue
 .jpush.html5.qq.com,Ads_AWAvenue
 .jpush.io,Ads_AWAvenue
 .jswebcollects.kugou.com,Ads_AWAvenue
@@ -744,6 +747,7 @@
 .rtb.adxsenmeng.com,Ads_AWAvenue
 .rtb.voiceads.cn,Ads_AWAvenue
 .s.amazon-adsystem.com,Ads_AWAvenue
+.s.jpush.cn,Ads_AWAvenue
 .s1.cdn-sg.advlion.com,Ads_AWAvenue
 .s8t.teads.tv,Ads_AWAvenue
 .saad.ms.zhangyue.net,Ads_AWAvenue
@@ -807,6 +811,7 @@
 .shihuo.log.shihuocdn.cn,Ads_AWAvenue
 .shouji.sogou.com,Ads_AWAvenue
 .sigmob.com,Ads_AWAvenue
+.sis-ipv6.jpush.cn,Ads_AWAvenue
 .skdisplay.jd.com,Ads_AWAvenue
 .sl.hpplay.cn,Ads_AWAvenue
 .slb-p2p.vcloud.ks-live.com,Ads_AWAvenue
@@ -817,6 +822,8 @@
 .sngmta.qq.com,Ads_AWAvenue
 .snowflake.qq.com,Ads_AWAvenue
 .ssapi.anythinktech.com,Ads_AWAvenue
+.ssp-sdk-api.jiguang.cn,Ads_AWAvenue
+.ssp-sdk-status.jiguang.cn,Ads_AWAvenue
 .ssp.cloooud.com,Ads_AWAvenue
 .staging-notify.sec.miui.com,Ads_AWAvenue
 .stat.dongqiudi.com,Ads_AWAvenue
@@ -826,6 +833,8 @@
 .static.fancyapi.com,Ads_AWAvenue
 .statichf.shihuocdn.cn,Ads_AWAvenue
 .statics.woozooo.com,Ads_AWAvenue
+.stats-ipv6.jpush.cn,Ads_AWAvenue
+.stats.jpush.cn,Ads_AWAvenue
 .stats.wp.com,Ads_AWAvenue
 .statsigapi.net,Ads_AWAvenue
 .stg-data.ads.heytapmobi.com,Ads_AWAvenue
@@ -903,6 +912,7 @@
 .tracking-adnet.vivo.com.cn,Ads_AWAvenue
 .tracking.miui.com,Ads_AWAvenue
 .tracking.rus.miui.com,Ads_AWAvenue
+.tsis.jpush.cn,Ads_AWAvenue
 .tstatic.66mobi.com,Ads_AWAvenue
 .tuiguang.meitu.com,Ads_AWAvenue
 .tvapp.hpplay.cn,Ads_AWAvenue
@@ -938,6 +948,7 @@
 .upgrade-update.hismarttv.com,Ads_AWAvenue
 .uranus.jd.com,Ads_AWAvenue
 .us.l.qq.com,Ads_AWAvenue
+.user.jpush.cn,Ads_AWAvenue
 .usr-api.aiclk.com,Ads_AWAvenue
 .utoken.umeng.com,Ads_AWAvenue
 .v.110route.cn,Ads_AWAvenue

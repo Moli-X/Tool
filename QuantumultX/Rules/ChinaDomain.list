@@ -1,7 +1,8 @@
 # 规则名称: ChinaDomain
-# 规则统计: 939
+# 规则统计: 944
 
 HOST,acg.tv,ChinaDomain
+HOST,api.deepseek.com,ChinaDomain
 HOST,app.jianguoyun.com,ChinaDomain
 HOST,app.viayoo.com,ChinaDomain
 HOST,assets1.xboxlive.cn,ChinaDomain
@@ -451,6 +452,7 @@ HOST-SUFFIX,huanqiucdn.cn,ChinaDomain
 HOST-SUFFIX,huawei.cn,ChinaDomain
 HOST-SUFFIX,huawei.com,ChinaDomain
 HOST-SUFFIX,huaweistatic.com,ChinaDomain
+HOST-SUFFIX,huazhu.com,ChinaDomain
 HOST-SUFFIX,huolala.cn,ChinaDomain
 HOST-SUFFIX,huoshan.com,ChinaDomain
 HOST-SUFFIX,huoshanstatic.com,ChinaDomain
@@ -462,10 +464,12 @@ HOST-SUFFIX,huya.com,ChinaDomain
 HOST-SUFFIX,hwccpc.cn,ChinaDomain
 HOST-SUFFIX,hwccpc.com,ChinaDomain
 HOST-SUFFIX,hwht.com,ChinaDomain
+HOST-SUFFIX,hworld.com,ChinaDomain
 HOST-SUFFIX,hwtrip.com,ChinaDomain
 HOST-SUFFIX,hwwt8.com,ChinaDomain
 HOST-SUFFIX,hycdn.cn,ChinaDomain
 HOST-SUFFIX,hycdn.com,ChinaDomain
+HOST-SUFFIX,hypergryph.com,ChinaDomain
 HOST-SUFFIX,i4.cn,ChinaDomain
 HOST-SUFFIX,ialicdn.com,ChinaDomain
 HOST-SUFFIX,ibreader.com,ChinaDomain
@@ -729,6 +733,7 @@ HOST-SUFFIX,sandai.net,ChinaDomain
 HOST-SUFFIX,sankuai.com,ChinaDomain
 HOST-SUFFIX,saxyit.com,ChinaDomain
 HOST-SUFFIX,segmentfault.com,ChinaDomain
+HOST-SUFFIX,servicewechat.com,ChinaDomain
 HOST-SUFFIX,sevencdn.com,ChinaDomain
 HOST-SUFFIX,shangri-la.com,ChinaDomain
 HOST-SUFFIX,sharepoint.cn,ChinaDomain
@@ -930,12 +935,12 @@ USER-AGENT,%E4%BC%98%E9%85%B7*,ChinaDomain
 USER-AGENT,%E6%89%8B%E6%9C%BA%E6%B7%98%E5%AE%9D*,ChinaDomain
 USER-AGENT,TeslaMap,ChinaDomain
 #
-# $content-hash-v1$:ANhRr3pb8auRBbkNuJ823iXX6yCHTB4GSNNgfx-z1BM$
+# $content-hash-v1$:mrJ8VT-IwMoFJ9JRab8vwSF8ATBlDBJdoFpHAYFkOqg$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
-# Last Updated: 2026-12-27T10:35:04.729Z
+# Last Updated: 2026-12-30T15:43:53.543Z
 # License: AGPL 3.0
-# Size: 928
+# Size: 933
 # Sukka's Ruleset - Domestic Domains
 # This file contains known addresses that are avaliable in the Mainland China.
 ################## EOF ##################
