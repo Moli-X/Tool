@@ -1,5 +1,5 @@
 # 规则名称: Ads_SukkaW
-# 规则统计: 157114
+# 规则统计: 157004
 
 HOST,aedns.weixin.qq.com,Ads_SukkaW
 HOST,api-js.mixpanel.com,Ads_SukkaW
@@ -403,13 +403,13 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-newsletters.txt
 #   - https://ublockorigin.pages.dev/thirdparties/easylist-notifications.txt
 # $content-hash-v1$:1WiUPvGDp1CbdCeo1ufHjCpyVNLUoxL8b3ZubCCqn34$
-# $content-hash-v1$:kJFVKgA34bKsRpSy1Qpb9sUUN_-dmpcKTDmYFlhVfjA$
+# $content-hash-v1$:M6nslfhrAJ5RKIQ9tXhEbUgOXsbG4_Dy_GQ6PVRRR8U$
 # GitHub: https://github.com/SukkaW/Surge
 # Homepage: https://ruleset.skk.moe
 # Last Updated: 2026-12-17T15:29:07.044Z
-# Last Updated: 2026-12-30T22:45:56.600Z
+# Last Updated: 2026-12-31T13:58:03.983Z
 # License: AGPL 3.0
-# Size: 156696
+# Size: 156586
 # Size: 377
 # Sukka's Ruleset - Reject Base
 # Sukka's Ruleset - Reject Non-IP
@@ -454,7 +454,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .05fb39c2b8.83ed0abe64.com,Ads_SukkaW
 .063rpyn37z.com,Ads_SukkaW
 .06789.xyz,Ads_SukkaW
-.067a2a55c5.2b3de9e8f4.com,Ads_SukkaW
 .067oij53m.com,Ads_SukkaW
 .06cp8ypn8j.com,Ads_SukkaW
 .06evyxnibl.com,Ads_SukkaW
@@ -619,12 +618,14 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .1000yjs.skin,Ads_SukkaW
 .10079290.fluz.app,Ads_SukkaW
 .1017.cn,Ads_SukkaW
+.101m3.com,Ads_SukkaW
 .1025default.cadriamarketing.com,Ads_SukkaW
 .10298198.arch.sofi.org,Ads_SukkaW
 .10298198.info.sofi.org,Ads_SukkaW
 .10298198.m.sofi.org,Ads_SukkaW
 .10298198.o.sofi.org,Ads_SukkaW
 .103092804.com,Ads_SukkaW
+.10e7c46519.com,Ads_SukkaW
 .10eni3ogoo.com,Ads_SukkaW
 .10q6e9ne5.de,Ads_SukkaW
 .10stepswp.advancedtech.com,Ads_SukkaW
@@ -635,7 +636,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .11.yiqig.com,Ads_SukkaW
 .110.nz,Ads_SukkaW
 .111nru7.khmyiz1v6pwj6h3.cyou,Ads_SukkaW
-.112f2e1517.71b2d37f74.com,Ads_SukkaW
 .1136838699.b-cdn.net,Ads_SukkaW
 .114la.com,Ads_SukkaW
 .114so.cn,Ads_SukkaW
@@ -954,7 +954,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .1391.com,Ads_SukkaW
 .139eim44b769pttyf48f.cfd,Ads_SukkaW
 .13afemc28.com,Ads_SukkaW
-.13cb.xug8mp4pjugqbrqupnf.cyou,Ads_SukkaW
 .13js1lbtbj3.sparkloop.app,Ads_SukkaW
 .13ymospvsp.com,Ads_SukkaW
 .1414.hexa.su,Ads_SukkaW
@@ -1042,8 +1041,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .1buu1.penyouw.com,Ads_SukkaW
 .1bva.sg.fr,Ads_SukkaW
 .1bw7etm93lf.www.woodbrass.com,Ads_SukkaW
-.1bx.xvp5fixtefmmgn.cfd,Ads_SukkaW
-.1c.9tzeie61jyjnqtt.cyou,Ads_SukkaW
 .1c0fbd6768.com,Ads_SukkaW
 .1cctcm1gq.de,Ads_SukkaW
 .1cfc722af4.com,Ads_SukkaW
@@ -1058,7 +1055,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .1ehioxpqe.com,Ads_SukkaW
 .1epc8o1tg9zz.com,Ads_SukkaW
 .1eusy6.boxoffice.adventuretix.com,Ads_SukkaW
-.1f5db3789c.5aa958db27.com,Ads_SukkaW
 .1fd92n6t8.de,Ads_SukkaW
 .1fede51fa6.com,Ads_SukkaW
 .1fp9k4zrm.com,Ads_SukkaW
@@ -1101,7 +1097,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .1l-hit.mail.ru,Ads_SukkaW
 .1l-hit.vkplay.ru,Ads_SukkaW
 .1l-view.my.games,Ads_SukkaW
-.1l.ylvtmrlt6fe7hi5nh.cfd,Ads_SukkaW
 .1l1.cc,Ads_SukkaW
 .1m5bj2707.com,Ads_SukkaW
 .1mp.mobi,Ads_SukkaW
@@ -1170,9 +1165,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .1wxj1q0wo5.com,Ads_SukkaW
 .1x15x8gcn.com,Ads_SukkaW
 .1xwkhcsp3s5.vqsave.ommasign.com,Ads_SukkaW
-.1y498i.e3hxc6v45tgx9i1o.cfd,Ads_SukkaW
 .1y55vfy87.com,Ads_SukkaW
-.1z8xkl.2fryr8nr12bqbllf.cyou,Ads_SukkaW
 .1zdywcgmlt.com,Ads_SukkaW
 .1zhwpz68ccj211mgmyrc2fm2rty.cfd,Ads_SukkaW
 .1zw5kzrzjm.com,Ads_SukkaW
@@ -1215,7 +1208,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .22b664d9ce.com,Ads_SukkaW
 .22eo9qlbpt.com,Ads_SukkaW
 .22fd5ve0x.com,Ads_SukkaW
-.22mwv.pv8q423j2r97hnl2ntu6q2jlvc.cfd,Ads_SukkaW
 .22n5xlc6n0.com,Ads_SukkaW
 .22qcvn8hq.com,Ads_SukkaW
 .22svkcdbyp.com,Ads_SukkaW
@@ -1271,7 +1263,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .26q4nn691.de,Ads_SukkaW
 .26sgmin39.de,Ads_SukkaW
 .26yj3wme9q.com,Ads_SukkaW
-.27.p7b3f8ykff6ecm7wt1kmx6ikro4u7q.cyou,Ads_SukkaW
 .2702.anglicanledger.org,Ads_SukkaW
 .272vpzerrzgluth.cfd,Ads_SukkaW
 .27c5hkn9lmv5umxlroxmyp5uw6.cfd,Ads_SukkaW
@@ -1285,6 +1276,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .29ruu0q5p.com,Ads_SukkaW
 .29zle9rx4.com,Ads_SukkaW
 .2a2747444a.com,Ads_SukkaW
+.2a2k3aom6.de,Ads_SukkaW
 .2a6309815e.ff3e9ccfa0.com,Ads_SukkaW
 .2aa6f9qgrh9.acc.evservice.nl,Ads_SukkaW
 .2ab71df24a.69bf22a94d.com,Ads_SukkaW
@@ -1303,7 +1295,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .2e4xnyfeae.com,Ads_SukkaW
 .2e629ntxk3.com,Ads_SukkaW
 .2e718yf5jypb.test.digitalsurge.io,Ads_SukkaW
-.2e78aecd05.7304a697e2.com,Ads_SukkaW
 .2eao5syzj.com,Ads_SukkaW
 .2ec5c84f0d.ca58120850.com,Ads_SukkaW
 .2efj.economies.cheque-dejeuner.com,Ads_SukkaW
@@ -1342,7 +1333,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .2mdn-cn.net,Ads_SukkaW
 .2mlt7jkbob.com,Ads_SukkaW
 .2nbg86d2x.com,Ads_SukkaW
-.2ngo8b.83b983em3l53jkr91zrr1.cfd,Ads_SukkaW
 .2nl6sgd9c.com,Ads_SukkaW
 .2nli0zswf.com,Ads_SukkaW
 .2nvd5j7iv0.com,Ads_SukkaW
@@ -1370,7 +1360,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .2top98spp.shop,Ads_SukkaW
 .2tty.overstappen.nl,Ads_SukkaW
 .2u2wyftqmr.com,Ads_SukkaW
-.2u83py.hit4le4oezzyywvx2m51nbz.cyou,Ads_SukkaW
 .2unhqt28xzu2ntoux6qn537e.rest,Ads_SukkaW
 .2vcb9onxjm.com,Ads_SukkaW
 .2vllyx1bv5b9toxu4tf3piinbzetpqr6tw9m.rest,Ads_SukkaW
@@ -1415,7 +1404,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .33-trk-srv.com,Ads_SukkaW
 .3347.wolf-gordon.com,Ads_SukkaW
 .3347.wolfgordon.com,Ads_SukkaW
-.334ccd0cec.7d6e366acd.com,Ads_SukkaW
 .3379h3b2towm1xpwpcy3vp6o.7u3eikn3hqz12ql.cyou,Ads_SukkaW
 .33across.com,Ads_SukkaW
 .33apk.com,Ads_SukkaW
@@ -1475,7 +1463,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .3dfty.supergreens.nl,Ads_SukkaW
 .3dle4u60y7.com,Ads_SukkaW
 .3dm.3dimensional.com,Ads_SukkaW
-.3ec9296eb8.9d8fd97816.com,Ads_SukkaW
 .3edxfxomz.com,Ads_SukkaW
 .3esm.consubebe.es,Ads_SukkaW
 .3ev7jufqfloo8h2e36.cfd,Ads_SukkaW
@@ -1494,7 +1481,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .3i22axdek.com,Ads_SukkaW
 .3ikcnjvsx.com,Ads_SukkaW
 .3is34bpqs4.com,Ads_SukkaW
-.3iu2.celzhiin8r6bhxqepkuyfwlzm5likv.cyou,Ads_SukkaW
 .3iulae112b.com,Ads_SukkaW
 .3j0pw4ed7uac-a.akamaihd.net,Ads_SukkaW
 .3j4vjpx7k.com,Ads_SukkaW
@@ -1521,7 +1507,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .3pkf5m0gd.com,Ads_SukkaW
 .3pq0vah1e0.com,Ads_SukkaW
 .3q9j4w2r9d.com,Ads_SukkaW
-.3qi293z2ox.jun83rrctqtzouhpe7hjpupzbe.cfd,Ads_SukkaW
 .3qtdjf4830.com,Ads_SukkaW
 .3r6fs2855.com,Ads_SukkaW
 .3rc04o1rmy.com,Ads_SukkaW
@@ -1540,7 +1525,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .3utilities.com,Ads_SukkaW
 .3v2hff6vl5xzteve.xiyyxcn79h31fi5f4ge41.cyou,Ads_SukkaW
 .3vkgutjorg.com,Ads_SukkaW
-.3vmhwfiy1bo.fnjyke44je42x892o7wy2lgxg8.cfd,Ads_SukkaW
 .3vvuu0z8ui.com,Ads_SukkaW
 .3wfg9k87.atradius.ae,Ads_SukkaW
 .3wfg9k87.atradius.com,Ads_SukkaW
@@ -1568,7 +1552,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .3yj762zel0.com,Ads_SukkaW
 .3ylj411rdn.com,Ads_SukkaW
 .3zejeiumv6py5ru6fujkcjpfrep8g9e.cfd,Ads_SukkaW
-.4.f8uwo9ikbk2coh.cfd,Ads_SukkaW
 .4.frhejmqrpg521n.cyou,Ads_SukkaW
 .4.n2hxijmkv1emmxzc.cyou,Ads_SukkaW
 .4.vvzz558jgi9m9pelyo.cyou,Ads_SukkaW
@@ -1600,9 +1583,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .402.zandvoort.americansunday.nl,Ads_SukkaW
 .402.zandvoort.supercarmadness.com,Ads_SukkaW
 .402.zolder.supercarmadness.com,Ads_SukkaW
-.408031363c.3d056b8d57.com,Ads_SukkaW
 .40c0tbqi5f.com,Ads_SukkaW
-.40c2c2055f.45151e7d7c.com,Ads_SukkaW
 .40caidaylimpia.catzolab.net,Ads_SukkaW
 .40nao7anx6.com,Ads_SukkaW
 .40vhwswtr6.com,Ads_SukkaW
@@ -1616,7 +1597,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .42d186683a.7f928549fa.com,Ads_SukkaW
 .42h53btwzc28j4941vjz4622.rest,Ads_SukkaW
 .42mu2c4akt.com,Ads_SukkaW
-.42tio.xck5bp32ue7lk4rn.cyou,Ads_SukkaW
 .42vaywaovr.com,Ads_SukkaW
 .43-153-84-160.sslip.io,Ads_SukkaW
 .431kls9qsf.com,Ads_SukkaW
@@ -1653,6 +1633,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .4863232c.xyz,Ads_SukkaW
 .487wlz7nbc.com,Ads_SukkaW
 .488fbc6ab6.com,Ads_SukkaW
+.48cedn5k.xyz,Ads_SukkaW
 .48dd51f81a.com,Ads_SukkaW
 .48dswtxkw.com,Ads_SukkaW
 .48ii3ig63puv3plz.cfd,Ads_SukkaW
@@ -1664,7 +1645,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .494b6x7u8.com,Ads_SukkaW
 .49dlt9myv.com,Ads_SukkaW
 .49ivw88hj9.com,Ads_SukkaW
-.49l.orth6y5joktr5lhtygl.cfd,Ads_SukkaW
 .49m1j5.ex4qhn8eyk7ch7c4.cyou,Ads_SukkaW
 .49o4m4a5eo.com,Ads_SukkaW
 .4ad9bqnjb.com,Ads_SukkaW
@@ -1672,7 +1652,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .4armn.com,Ads_SukkaW
 .4b.oktium.com,Ads_SukkaW
 .4br824ktty.com,Ads_SukkaW
-.4c07842f05.8aef6f3c8b.com,Ads_SukkaW
 .4c0wa2ml2f.com,Ads_SukkaW
 .4co7mbsb.de,Ads_SukkaW
 .4cu8mvjzlke744y45ltq5.cfd,Ads_SukkaW
@@ -1711,6 +1690,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .4k1x3mkrus.com,Ads_SukkaW
 .4k3nzijpm0.com,Ads_SukkaW
 .4k4zbfclm.com,Ads_SukkaW
+.4k7v9pfruoqlg5.rest,Ads_SukkaW
 .4kngwxegq5.com,Ads_SukkaW
 .4l0h5xxoc.com,Ads_SukkaW
 .4l5bbkug99.com,Ads_SukkaW
@@ -1735,7 +1715,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .4seeresults.com,Ads_SukkaW
 .4sqt6jq.de,Ads_SukkaW
 .4tm4ezb2lqlx.com,Ads_SukkaW
-.4tp.xzkhpowjz7wty329.cfd,Ads_SukkaW
 .4tul7.6celcc5847ipz2.cyou,Ads_SukkaW
 .4u079hpvl.com,Ads_SukkaW
 .4ugw49cyw2jmix.cfd,Ads_SukkaW
@@ -1759,7 +1738,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .4z48fqo12n.com,Ads_SukkaW
 .4z6d2u4uu.com,Ads_SukkaW
 .4zm6p17ppr.com,Ads_SukkaW
-.5.f8gei4t89vvo84g3hu6toe.cfd,Ads_SukkaW
 .5.gzfenda.com,Ads_SukkaW
 .50bang.org,Ads_SukkaW
 .50c10e5236.com,Ads_SukkaW
@@ -1818,7 +1796,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .59j22m33n.com,Ads_SukkaW
 .59ufs4hof5.com,Ads_SukkaW
 .59zzkdt8pj.com,Ads_SukkaW
-.5a2f4c6cfb.53c85c64d7.com,Ads_SukkaW
 .5b0a1c63v9.com,Ads_SukkaW
 .5b1c358a44.7ee683c197.com,Ads_SukkaW
 .5b2de2d8g.com,Ads_SukkaW
@@ -1847,12 +1824,10 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .5edrgrnqg.com,Ads_SukkaW
 .5enhjla7z.com,Ads_SukkaW
 .5eyal1g5a9.com,Ads_SukkaW
-.5ez.tymukefy35pel5bwi6eb.cyou,Ads_SukkaW
 .5ez1vpzobv.com,Ads_SukkaW
 .5f1qyi04vz.com,Ads_SukkaW
 .5fm.985fm.ca,Ads_SukkaW
 .5fth4fidc4.com,Ads_SukkaW
-.5gi9.xr6urwu85226qn4623ru.cfd,Ads_SukkaW
 .5gtb.com,Ads_SukkaW
 .5gvci.com,Ads_SukkaW
 .5h3oyhv838.com,Ads_SukkaW
@@ -1863,10 +1838,8 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .5hu7hee0pt.com,Ads_SukkaW
 .5ipifco2tf.com,Ads_SukkaW
 .5ivy3ikkt.com,Ads_SukkaW
-.5iwmuiy.mmvwv8ti2bo8pbv1r.cfd,Ads_SukkaW
 .5j01ouj0l.com,Ads_SukkaW
 .5j51to71mclcp3.rest,Ads_SukkaW
-.5j6uhxzex3.625f17x2om143k.cfd,Ads_SukkaW
 .5jgwflo4y935b8udrp.www.pmn-nerez.cz,Ads_SukkaW
 .5jj6zcxpo.com,Ads_SukkaW
 .5k1cyldc9.com,Ads_SukkaW
@@ -1891,6 +1864,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .5pziu06m3k.com,Ads_SukkaW
 .5qnyx6k5w.com,Ads_SukkaW
 .5qpogztzt.com,Ads_SukkaW
+.5rck1et31ojpne6v572tue4i86j8k964g.rest,Ads_SukkaW
 .5sghirlr5b.com,Ads_SukkaW
 .5sqk8p2v.xyz,Ads_SukkaW
 .5t4p3.pickawood.com,Ads_SukkaW
@@ -1920,6 +1894,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .5wzew9jht.com,Ads_SukkaW
 .5xdz5pz072.com,Ads_SukkaW
 .5xg31saxfv.com,Ads_SukkaW
+.5xr5q5jim2j5tf.cfd,Ads_SukkaW
 .5xtzotxpwqcobg.cfd,Ads_SukkaW
 .5xvtbbvb6.com,Ads_SukkaW
 .5xxvm.celebratevitamins.at,Ads_SukkaW
@@ -1971,9 +1946,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .6068372.huckleberry-labs.com,Ads_SukkaW
 .609999.xyz,Ads_SukkaW
 .60ah.com,Ads_SukkaW
-.60ce03308e.40eb87c767.com,Ads_SukkaW
 .60cxjeiyq.com,Ads_SukkaW
-.60ed21317e.4a75c45821.com,Ads_SukkaW
 .610ci4yu5.com,Ads_SukkaW
 .61fjluqray.com,Ads_SukkaW
 .61r.og56qy26r2x68excokix1b9p8cyrkux7n.cyou,Ads_SukkaW
@@ -1988,7 +1961,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .63voy9ciyi14.com,Ads_SukkaW
 .63wtvn4rt3.com,Ads_SukkaW
 .64-b.it,Ads_SukkaW
-.640e9c8809.024d29d539.com,Ads_SukkaW
 .644446.com,Ads_SukkaW
 .64786087.xyz,Ads_SukkaW
 .64sfltdfd9.com,Ads_SukkaW
@@ -2023,7 +1995,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .6820tp1.com,Ads_SukkaW
 .68287zubo85737.com,Ads_SukkaW
 .682a5845.b-cdn.net,Ads_SukkaW
-.688410071e.9e2e6c0e9e.com,Ads_SukkaW
 .68amt53h.de,Ads_SukkaW
 .68aq8q352.com,Ads_SukkaW
 .68b1hx8ej.com,Ads_SukkaW
@@ -2039,12 +2010,10 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .6aontlsdf.com,Ads_SukkaW
 .6aoodbdx94.com,Ads_SukkaW
 .6aqqzbehy.com,Ads_SukkaW
-.6b2e6fbd65.10e7c46519.com,Ads_SukkaW
 .6b8emvi3ya.com,Ads_SukkaW
 .6b9wbbjf5s.com,Ads_SukkaW
 .6bgubwkwoh.com,Ads_SukkaW
 .6bw3eccuq18qj3r.rest,Ads_SukkaW
-.6c3128gnpnxj92.cfd,Ads_SukkaW
 .6c34boi06m.com,Ads_SukkaW
 .6cmxoje5k.com,Ads_SukkaW
 .6cq8d7xyk.com,Ads_SukkaW
@@ -2064,7 +2033,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .6h6pdph56.com,Ads_SukkaW
 .6hlzb8wolnx1.l63cmh8wpz13c3gf86wf.cyou,Ads_SukkaW
 .6htu6jje0l.com,Ads_SukkaW
-.6i6zc4.c1ej7v3ivm1wzvpzqr3gy6xfgy.cyou,Ads_SukkaW
 .6iejd9pk0.com,Ads_SukkaW
 .6ign0q6xb1.com,Ads_SukkaW
 .6iiz8ni96v.com,Ads_SukkaW
@@ -2074,7 +2042,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .6jtqdplfz7.com,Ads_SukkaW
 .6k1alauto.com,Ads_SukkaW
 .6k2fehacp.com,Ads_SukkaW
-.6k8h.tyfyemjyihfgomrl5i9pz8ekih1iw.cyou,Ads_SukkaW
 .6kflczrtc901.app.wefar.dev,Ads_SukkaW
 .6knlhnjfv.com,Ads_SukkaW
 .6kpudsordv.com,Ads_SukkaW
@@ -2118,11 +2085,11 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .6uliq2uive.com,Ads_SukkaW
 .6ulv19ce9.com,Ads_SukkaW
 .6uw4lcf0qu.com,Ads_SukkaW
+.6uw7v7297jb1epo21mmixqee136xic.cfd,Ads_SukkaW
 .6v41p4bsq.com,Ads_SukkaW
 .6vspt720xf.com,Ads_SukkaW
 .6w4ix4bxz1.com,Ads_SukkaW
 .6w85rh77c39hnr3woelk2gf.cfd,Ads_SukkaW
-.6wb64.z989qkwjq2r12qwyc76bbx7yp5k7cp.cfd,Ads_SukkaW
 .6wmn88lj2c9ub76c7gej.cfd,Ads_SukkaW
 .6x.zvxkxz4jnvqzo3c2qqgipzw5634rxlz6mf.cyou,Ads_SukkaW
 .6x0gmnmz4.com,Ads_SukkaW
@@ -2134,18 +2101,15 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .6zc7gvmavf.com,Ads_SukkaW
 .7-7-7-partner.com,Ads_SukkaW
 .7-companycompany.com,Ads_SukkaW
-.7.333pzfiqk2tm5k7pvr.cfd,Ads_SukkaW
 .7.jwclay.com,Ads_SukkaW
 .7.seventhings.com,Ads_SukkaW
 .7011.stia.cn,Ads_SukkaW
-.7084c5468f.d595452bdd.com,Ads_SukkaW
 .70867ce841.com,Ads_SukkaW
 .70ad2eae1e.com,Ads_SukkaW
 .70ba9ncke.com,Ads_SukkaW
 .70f23b7a.awakenlabs.io,Ads_SukkaW
 .71-177.net.jumia.ma,Ads_SukkaW
 .71466a5633.5cd9ca94fb.com,Ads_SukkaW
-.715638a029.80ca7b5642.com,Ads_SukkaW
 .71c6af0052.com,Ads_SukkaW
 .71efe2183b8663ad5bf9d7a9320aeb48.leboncoin.fr,Ads_SukkaW
 .71u.l98u6j2mbomxlfw.cyou,Ads_SukkaW
@@ -2183,7 +2147,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .7791.com.cn,Ads_SukkaW
 .7794933491.transcribetotext.ai,Ads_SukkaW
 .77l81wtfpj2wuj.cfd,Ads_SukkaW
-.77ot61.h7mfhwjzrpzjkq.cfd,Ads_SukkaW
 .77wye93uy1.com,Ads_SukkaW
 .77zdmt8yq.com,Ads_SukkaW
 .783ip.uywwmmcuyu5wqtq.cyou,Ads_SukkaW
@@ -2193,11 +2156,9 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .7996epzfh.com,Ads_SukkaW
 .79n4cubmu8.com,Ads_SukkaW
 .79ssr9d244.com,Ads_SukkaW
-.7a1d77f4c5.c9187808fa.com,Ads_SukkaW
 .7a3758bce5.55f2d28a93.com,Ads_SukkaW
 .7a9m8uas28.com,Ads_SukkaW
 .7abdc2aae1.com,Ads_SukkaW
-.7afeacfea8.4edf164c5e.com,Ads_SukkaW
 .7amz.com,Ads_SukkaW
 .7asx1bxaw.com,Ads_SukkaW
 .7b455af0a3.dba1bc1fdf.com,Ads_SukkaW
@@ -2209,11 +2170,9 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .7ddqvun8i1.com,Ads_SukkaW
 .7e5f5c9pi5y7jo74hz158lil5m.cfd,Ads_SukkaW
 .7e66e738be.6ba32cd9ec.com,Ads_SukkaW
-.7e82112292.dbff6f4e78.com,Ads_SukkaW
 .7eehi3vqy3.com,Ads_SukkaW
 .7eleven.marketing.7eleven.com.au,Ads_SukkaW
 .7f9w3nz42yck4p.cfd,Ads_SukkaW
-.7fe479ad8f.93423fa56d.com,Ads_SukkaW
 .7g6p21pmm.com,Ads_SukkaW
 .7g761j2nc.com,Ads_SukkaW
 .7ghh7b81i9z.cklx2po8p9f3fh3kwklcgl6vjij7j.cyou,Ads_SukkaW
@@ -2251,7 +2210,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .7q1z79gxsi.global.ssl.fastly.net,Ads_SukkaW
 .7q2701vx8e.com,Ads_SukkaW
 .7qkm33t55.com,Ads_SukkaW
-.7r2f.ku7dnq.site,Ads_SukkaW
 .7r4jkbpol.com,Ads_SukkaW
 .7ryx7ph5y.com,Ads_SukkaW
 .7s7bvoungt.com,Ads_SukkaW
@@ -2265,10 +2223,8 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .7ue931y0gn.com,Ads_SukkaW
 .7usgqu07mk.com,Ads_SukkaW
 .7ut9n4f4ugecpyk1.rest,Ads_SukkaW
-.7v.tmwnwlo5c1e3z43.cfd,Ads_SukkaW
 .7v53dxikm.com,Ads_SukkaW
 .7vr3bofht26wifq9yq45n1my6x.rest,Ads_SukkaW
-.7w.7nmvn73b484n9e6.cfd,Ads_SukkaW
 .7w7kditsz.com,Ads_SukkaW
 .7wrxo2xh.iriscreative.co,Ads_SukkaW
 .7xc5wfiyp92v65fy4.cfd,Ads_SukkaW
@@ -2279,11 +2235,11 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .7xsf3h.com1.z0.glb.clouddn.com,Ads_SukkaW
 .7xx3jbcil.com,Ads_SukkaW
 .7y50wscnc8.com,Ads_SukkaW
+.7yr3.n9tihlxc2p12zc.cfd,Ads_SukkaW
 .7yy69rrqpz.com,Ads_SukkaW
 .7z3mn9x7i.com,Ads_SukkaW
 .7zew4rv5fvpp4f.cfd,Ads_SukkaW
 .7zivoy6qs.com,Ads_SukkaW
-.8.lze1768cg7jxr28mbmxwvb.cyou,Ads_SukkaW
 .8041691.comms.hipages.com.au,Ads_SukkaW
 .8041691.engage.hipages.com.au,Ads_SukkaW
 .804uptpbx.com,Ads_SukkaW
@@ -2305,13 +2261,10 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .83z19h37fj.com,Ads_SukkaW
 .84302764.xyz,Ads_SukkaW
 .847h7f51.de,Ads_SukkaW
-.84c78cbaee.a65d5614b2.com,Ads_SukkaW
-.84trj.cjv8ccrg2jgp4jti3itgbm.cfd,Ads_SukkaW
 .84v3xysu80.com,Ads_SukkaW
 .84wttfjvg1yh.lu3exihlt1qokof.cyou,Ads_SukkaW
 .85270jylmzsym.top,Ads_SukkaW
 .858816ff91.com,Ads_SukkaW
-.859ywum32.1n2o5jcnh778xxqfz4.cfd,Ads_SukkaW
 .860cf317a5.ab3e36472b.com,Ads_SukkaW
 .864feb57ruary.com,Ads_SukkaW
 .86k3uw8q98.com,Ads_SukkaW
@@ -2334,7 +2287,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .89ga0evbha.com,Ads_SukkaW
 .89kvh.cn,Ads_SukkaW
 .89y84ta6xg.com,Ads_SukkaW
-.8a69c2d348.6ca00843fd.com,Ads_SukkaW
 .8al17kw6d.com,Ads_SukkaW
 .8c2sxamc6w.com,Ads_SukkaW
 .8cj70f905.com,Ads_SukkaW
@@ -2375,7 +2327,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .8le8le.com,Ads_SukkaW
 .8lj6g9gz4.com,Ads_SukkaW
 .8lmggang9.com,Ads_SukkaW
-.8m.pcpcg47ycvwxzyuq8fkwu.cfd,Ads_SukkaW
 .8mk7ixmcwmnxbnr5xxuookzgctr.rest,Ads_SukkaW
 .8n2iu6djx6.com,Ads_SukkaW
 .8n4hvpxxul75py.rest,Ads_SukkaW
@@ -2404,7 +2355,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .8w76hjp1vd.com,Ads_SukkaW
 .8wvb8xoqgq.com,Ads_SukkaW
 .8x919j7l2l.com,Ads_SukkaW
-.8xp3.wcz8hff2kt7rglyc3xjf5r.cfd,Ads_SukkaW
 .8ya9li3d2g.com,Ads_SukkaW
 .8ybghd4zn.com,Ads_SukkaW
 .8yl3zcmkb4mt.3j1rortrvbo998.cfd,Ads_SukkaW
@@ -2412,7 +2362,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .8z1eg6o2j.com,Ads_SukkaW
 .8zovisffy.com,Ads_SukkaW
 .8zqpw2lj8n.com,Ads_SukkaW
-.9.29y7be9g7unipo3em8nf7jqv11l51iflxu.cfd,Ads_SukkaW
 .903jbw7lr6.com,Ads_SukkaW
 .90448d4a88.0e481d7ced.com,Ads_SukkaW
 .908df012d9bb72e6d26b41054588d758.com,Ads_SukkaW
@@ -2421,7 +2370,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .918000.xyz,Ads_SukkaW
 .91pz9so28w.com,Ads_SukkaW
 .91veg.com,Ads_SukkaW
-.92b2d6bf9f.bfa8dc90e0.com,Ads_SukkaW
 .92orb.com,Ads_SukkaW
 .92p3c8lgqt.com,Ads_SukkaW
 .92r37jllx6zzmr2b.cfd,Ads_SukkaW
@@ -2470,7 +2418,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .999xx333kk.com,Ads_SukkaW
 .99d8z9oqnu.com,Ads_SukkaW
 .99mh2epeb.com,Ads_SukkaW
-.99okku3tu86wz48mznc.ijzufelimlfzuqmky.cyou,Ads_SukkaW
 .9a440fafb6.61c78f2cbe.com,Ads_SukkaW
 .9bialak0c.com,Ads_SukkaW
 .9biuwciuo2h6j7.piz377pfkeox4qk.cyou,Ads_SukkaW
@@ -2484,7 +2431,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .9dl3w12u5.com,Ads_SukkaW
 .9e09x6pgkh.com,Ads_SukkaW
 .9e11ec3a56.com,Ads_SukkaW
-.9e56cf205d.3a3df91b05.com,Ads_SukkaW
 .9eb7tp7gph77c9htz1hyz188c7im.cfd,Ads_SukkaW
 .9ep0z3su1e.com,Ads_SukkaW
 .9eqrt9m.o4ow98cbhnn3m2lgrxq1i9.cyou,Ads_SukkaW
@@ -2513,7 +2459,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .9ma1sr1tb1.com,Ads_SukkaW
 .9mdg9cu59.com,Ads_SukkaW
 .9mnmzh506.com,Ads_SukkaW
-.9n45p5wi.2mrqxlmwobx1et2nln3xig5.cfd,Ads_SukkaW
 .9nvj3swk9l.com,Ads_SukkaW
 .9nwplq7y2o.com,Ads_SukkaW
 .9nzrfglryy.com,Ads_SukkaW
@@ -2540,7 +2485,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .9t9r2tkr9.com,Ads_SukkaW
 .9tlfy3rrh.com,Ads_SukkaW
 .9tn1u2hrqh282b52e.cfd,Ads_SukkaW
-.9tpi9eh2.m5znw75xlt1kkrvh4ki1jw3j4.cyou,Ads_SukkaW
 .9txnu9rlmd.com,Ads_SukkaW
 .9u4hi84rfghy9ybqhj.cfd,Ads_SukkaW
 .9uza7fi60e.com,Ads_SukkaW
@@ -2739,7 +2683,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .a.getoop.co.uk,Ads_SukkaW
 .a.gezondheidaanhuis.nl,Ads_SukkaW
 .a.giantart.com,Ads_SukkaW
-.a.gibres.xyz,Ads_SukkaW
 .a.gigl.ist,Ads_SukkaW
 .a.gigstix.me,Ads_SukkaW
 .a.gotopo.com,Ads_SukkaW
@@ -2759,7 +2702,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .a.highroadsolution.com,Ads_SukkaW
 .a.hit360.tech,Ads_SukkaW
 .a.hjart-lungfonden.se,Ads_SukkaW
-.a.hobres.xyz,Ads_SukkaW
 .a.hostclair.com,Ads_SukkaW
 .a.hrewards.com,Ads_SukkaW
 .a.hstrck.com,Ads_SukkaW
@@ -3082,7 +3024,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .a4k2h8jii.com,Ads_SukkaW
 .a51wzxssu.com,Ads_SukkaW
 .a588g3q4t.com,Ads_SukkaW
-.a5cc68ace0.d0793d8a36.com,Ads_SukkaW
 .a5o3pv5rsx.com,Ads_SukkaW
 .a5wlr2yplf.com,Ads_SukkaW
 .a613.redbluffdailynews.com,Ads_SukkaW
@@ -3091,7 +3032,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .a6a59bao.eulerian.io,Ads_SukkaW
 .a6j9wqsyq6.com,Ads_SukkaW
 .a6o69f9ky0.com,Ads_SukkaW
-.a7610ea678.1c99a110d3.com,Ads_SukkaW
 .a78lx5fbd.com,Ads_SukkaW
 .a7af5o28.eulerian.io,Ads_SukkaW
 .a7e.monnierfreres.de,Ads_SukkaW
@@ -3452,7 +3392,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .a802.xn--38jf6c4pa86a1dv833cexrb.com,Ads_SukkaW
 .a803.xn--38jf6c4pa86a1dv833cexrb.com,Ads_SukkaW
 .a856e4fc.eulerian.io,Ads_SukkaW
-.a868f3ed9e.a63bac15db.com,Ads_SukkaW
 .a869.mercurynews.com,Ads_SukkaW
 .a8723.com,Ads_SukkaW
 .a8affiliate.liftup-turban.net,Ads_SukkaW
@@ -3606,6 +3545,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .aaacompany.net,Ads_SukkaW
 .aaaconnect.info,Ads_SukkaW
 .aaakr.abodemoney.com,Ads_SukkaW
+.aaalqvddyjrji.site,Ads_SukkaW
 .aaat.2ndstreet.jp,Ads_SukkaW
 .aab.taboohome.com,Ads_SukkaW
 .aacjdq.pontoslivelo.com.br,Ads_SukkaW
@@ -3631,6 +3571,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .aakashapp.byjus.com,Ads_SukkaW
 .aakhn.openfarmpet.ca,Ads_SukkaW
 .aaktao.entel.cl,Ads_SukkaW
+.aakxlwyilusen.online,Ads_SukkaW
 .aalhykiewihuy.website,Ads_SukkaW
 .aalslorien.click,Ads_SukkaW
 .aam.gumtree.com.au,Ads_SukkaW
@@ -4307,6 +4248,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .accscdn.m.taobao.com,Ads_SukkaW
 .accurateanimal.com,Ads_SukkaW
 .accuratecoal.com,Ads_SukkaW
+.accustomedinaccessible.com,Ads_SukkaW
 .accwww9.53kf.com,Ads_SukkaW
 .acdcdn.com,Ads_SukkaW
 .acdn.newshuntads.com,Ads_SukkaW
@@ -4364,6 +4306,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .acornbreeze.mobi,Ads_SukkaW
 .acornharbor.me,Ads_SukkaW
 .acornorchid.com,Ads_SukkaW
+.acorntar.com,Ads_SukkaW
 .acouo.hollandcooper.com,Ads_SukkaW
 .acphf.rebelstork.com,Ads_SukkaW
 .acpprograms.org,Ads_SukkaW
@@ -5066,6 +5009,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .adfox.cam,Ads_SukkaW
 .adfox.yandex.ru,Ads_SukkaW
 .adfpoint.com,Ads_SukkaW
+.adfrontiers.com,Ads_SukkaW
 .adfs.algomoneo.com,Ads_SukkaW
 .adfstat.yandex.ru,Ads_SukkaW
 .adfunlink.com,Ads_SukkaW
@@ -5081,6 +5025,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .adgebra.co.in,Ads_SukkaW
 .adgebra.net,Ads_SukkaW
 .adgeek.net,Ads_SukkaW
+.adgibaebjwgit.site,Ads_SukkaW
 .adgjl13.com,Ads_SukkaW
 .adglare.net,Ads_SukkaW
 .adglister.com,Ads_SukkaW
@@ -5194,7 +5139,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .admin.dbzboutique.fr,Ads_SukkaW
 .admin.e.mi.com,Ads_SukkaW
 .admin.healthinsurancesolutions.org,Ads_SukkaW
-.admin.humnert.com,Ads_SukkaW
 .admin.net.fidorbank.uk,Ads_SukkaW
 .admin.rottne.com,Ads_SukkaW
 .admin.smart.com.au,Ads_SukkaW
@@ -5779,7 +5723,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .adtoox.com,Ads_SukkaW
 .adtorque.in,Ads_SukkaW
 .adtpix.com,Ads_SukkaW
-.adtrace.org,Ads_SukkaW
 .adtrack-intl.ucweb.com,Ads_SukkaW
 .adtrack.adleadevent.com,Ads_SukkaW
 .adtrack.alchemy-web.jp,Ads_SukkaW
@@ -5799,6 +5742,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .adtrcdn.io,Ads_SukkaW
 .adtrkvc.com,Ads_SukkaW
 .adtrue.com,Ads_SukkaW
+.adtrue24.com,Ads_SukkaW
 .adtscriptshark.com,Ads_SukkaW
 .adtube.media,Ads_SukkaW
 .aduahr.outbax.com.au,Ads_SukkaW
@@ -6416,6 +6360,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .afnbbxtd.leicacamerausa.com,Ads_SukkaW
 .afnkr.beautywave.rs,Ads_SukkaW
 .afnkxpqtgopan.site,Ads_SukkaW
+.afocallatris.click,Ads_SukkaW
 .afoiak.brasty.de,Ads_SukkaW
 .afootuc.com,Ads_SukkaW
 .afoykb.ebook.de,Ads_SukkaW
@@ -6465,7 +6410,9 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ag1.zuszw.com,Ads_SukkaW
 .agaenteitor.com,Ads_SukkaW
 .agalenapassen.com,Ads_SukkaW
+.agamoidastarthouses.cyou,Ads_SukkaW
 .agampd.snowleader.be,Ads_SukkaW
+.agapedulcets.com,Ads_SukkaW
 .agapetirillock.rest,Ads_SukkaW
 .agarburd.com,Ads_SukkaW
 .agatebrook.info,Ads_SukkaW
@@ -6508,6 +6455,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .aggdzd.arbeitsschutz-express.de,Ads_SukkaW
 .aggle.net,Ads_SukkaW
 .aggravatingoil.com,Ads_SukkaW
+.aggregateknowledge.com,Ads_SukkaW
 .aghlbivnlfkpw.online,Ads_SukkaW
 .agi-static.indiatimes.com,Ads_SukkaW
 .agile-company-247.com,Ads_SukkaW
@@ -6551,11 +6499,13 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .agle21xe2anfddirite.com,Ads_SukkaW
 .agleygd.cfd,Ads_SukkaW
 .agma-analytics.de,Ads_SukkaW
+.agmaholies.cyou,Ads_SukkaW
 .agmgvp.723hoog.com,Ads_SukkaW
 .agnatdovens.rest,Ads_SukkaW
 .agnelbehung.com,Ads_SukkaW
 .agnes.travelpro.ca,Ads_SukkaW
 .agnes.waz.de,Ads_SukkaW
+.agnexpmkesrob.space,Ads_SukkaW
 .agoadgrbzfyjh.com,Ads_SukkaW
 .agodn.crocs.fr,Ads_SukkaW
 .agonyshark.com,Ads_SukkaW
@@ -6695,6 +6645,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .aiclean.us.cloud.360safe.com,Ads_SukkaW
 .aiclk.com,Ads_SukkaW
 .aicod.dondi.it,Ads_SukkaW
+.aicqgvcoqrvvg.space,Ads_SukkaW
 .aidata.io,Ads_SukkaW
 .aidc.barcodesgroup.com,Ads_SukkaW
 .aiddut.particleformen.com,Ads_SukkaW
@@ -6836,7 +6787,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ajbridqaqlxlt.website,Ads_SukkaW
 .ajc1d0k4nr.com,Ads_SukkaW
 .ajcep.brylanehome.com,Ads_SukkaW
-.ajdfwamz.com,Ads_SukkaW
 .ajdivotdelbloab24.jio.com,Ads_SukkaW
 .ajdqzqhk.juuls.dk,Ads_SukkaW
 .ajffvl.genny.com,Ads_SukkaW
@@ -6936,6 +6886,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .akpjjfwhzcdhn.space,Ads_SukkaW
 .akplvs.raja.fr,Ads_SukkaW
 .akq.akquinet.com,Ads_SukkaW
+.akrachooses.cfd,Ads_SukkaW
 .akrqoqimiltaw.space,Ads_SukkaW
 .aksb-a.akamaihd.net,Ads_SukkaW
 .akseven.akseven.ae,Ads_SukkaW
@@ -7159,6 +7110,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .alder.bookonline.com,Ads_SukkaW
 .alder.ticketsonsale.com,Ads_SukkaW
 .alderdesk.site,Ads_SukkaW
+.aldineisabel.com,Ads_SukkaW
 .aldm.alojadamistica.com,Ads_SukkaW
 .aldoct.xyz,Ads_SukkaW
 .alea6badb.com,Ads_SukkaW
@@ -7267,7 +7219,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .allinsurance.allinsure.ca,Ads_SukkaW
 .alliquindoi.ludusbelli.com,Ads_SukkaW
 .allnewhost.com,Ads_SukkaW
-.allodiaemprint.click,Ads_SukkaW
 .allodiapreburn.com,Ads_SukkaW
 .allooparmack.com,Ads_SukkaW
 .alloutdubstep.com,Ads_SukkaW
@@ -7303,9 +7254,11 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .almsjawhdtdel.space,Ads_SukkaW
 .almsmencatclawbindery.cyou,Ads_SukkaW
 .almssordorkidskin.cfd,Ads_SukkaW
+.almtzjuxualtl.online,Ads_SukkaW
 .alnhfq9ov4.com,Ads_SukkaW
 .alnnagsc.in,Ads_SukkaW
 .alnop.skidznyc.com,Ads_SukkaW
+.alnvarqzyvdel.site,Ads_SukkaW
 .alnw3nsdi.com,Ads_SukkaW
 .alnwxhfxgysaik.com,Ads_SukkaW
 .alo.alohii.com,Ads_SukkaW
@@ -7504,7 +7457,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ambjsoykcmeqg.com,Ads_SukkaW
 .amboqpaqhar.in,Ads_SukkaW
 .ambrosialsummit.com,Ads_SukkaW
-.ambryalluded.com,Ads_SukkaW
 .ambulancetweakliberty.com,Ads_SukkaW
 .amc.yandex.ru,Ads_SukkaW
 .amcgns.giesswein.com,Ads_SukkaW
@@ -7616,6 +7568,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .amusedaspen.mobi,Ads_SukkaW
 .amusedaster.me,Ads_SukkaW
 .amusedbucket.com,Ads_SukkaW
+.amusedcactus.com,Ads_SukkaW
 .amusedlamp.com,Ads_SukkaW
 .amusedrock.info,Ads_SukkaW
 .amusedstone.com,Ads_SukkaW
@@ -10297,7 +10250,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .androidduvetscribble.com,Ads_SukkaW
 .androidtvchannels-pa.googleapis.com,Ads_SukkaW
 .androidtvwatsonfe-pa.googleapis.com,Ads_SukkaW
-.andthoughmy.org,Ads_SukkaW
 .andylytics.amhoyt.com,Ads_SukkaW
 .andytest2506-sgtm.thirtythreelive.co.uk,Ads_SukkaW
 .anedvzkjfgrw.com,Ads_SukkaW
@@ -10399,7 +10351,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ans.sportsonearth.com,Ads_SukkaW
 .ans.worldbaseballclassic.com,Ads_SukkaW
 .ans.yesnetwork.com,Ads_SukkaW
-.anselhazzan.cfd,Ads_SukkaW
 .ansuksar.com,Ads_SukkaW
 .answergoners.click,Ads_SukkaW
 .answers.teradata.at,Ads_SukkaW
@@ -10599,10 +10550,12 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .apewirelessdiscard.com,Ads_SukkaW
 .apex.elitemeds.com,Ads_SukkaW
 .apex.thesmiledesigners.co.uk,Ads_SukkaW
+.apextheme.com,Ads_SukkaW
 .apfbrk.butorline.hu,Ads_SukkaW
 .apfsjhnfht.com,Ads_SukkaW
 .apglinks.net,Ads_SukkaW
 .apharponloun.com,Ads_SukkaW
+.aphasicpistilsfatuate.cfd,Ads_SukkaW
 .aphgug.jdsports.com.sg,Ads_SukkaW
 .aphid.nihilnegativum.com,Ads_SukkaW
 .aphid.polarcop.com,Ads_SukkaW
@@ -11072,6 +11025,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .api.eventbus.me,Ads_SukkaW
 .api.evoluamaiscursosonline.com.br,Ads_SukkaW
 .api.evzone.pt,Ads_SukkaW
+.api.exc.mob.com,Ads_SukkaW
 .api.execoop.com.br,Ads_SukkaW
 .api.executivewineclub.com.br,Ads_SukkaW
 .api.explosaopizza.com.br,Ads_SukkaW
@@ -11643,6 +11597,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .api.sgp777-ads.vip,Ads_SukkaW
 .api.shadowguarddynamics.com,Ads_SukkaW
 .api.shanghailingye.cn,Ads_SukkaW
+.api.share.mob.com,Ads_SukkaW
 .api.sharkbrasilstore.com.br,Ads_SukkaW
 .api.sharkninjabrasil.com.br,Ads_SukkaW
 .api.shein.litrox.com,Ads_SukkaW
@@ -11696,7 +11651,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .api.svan.com.br,Ads_SukkaW
 .api.sve.cc,Ads_SukkaW
 .api.svyataya.ro,Ads_SukkaW
-.api.t5z3w0p.com,Ads_SukkaW
 .api.taboola.sve.cc,Ads_SukkaW
 .api.tagging-control-adt.site,Ads_SukkaW
 .api.taggrs.io,Ads_SukkaW
@@ -11984,7 +11938,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .app-performance.music.amazon.dev,Ads_SukkaW
 .app-qa.rnd.thronelabs.co,Ads_SukkaW
 .app-redirect.wearephlo.com,Ads_SukkaW
-.app-shake.com,Ads_SukkaW
 .app-stage.mschfsneakers.com,Ads_SukkaW
 .app-stats.supernotes.app,Ads_SukkaW
 .app-test.albrt.co,Ads_SukkaW
@@ -13238,6 +13191,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .aprci.ruggable.eu,Ads_SukkaW
 .apresemboss.click,Ads_SukkaW
 .apress.efscle.com,Ads_SukkaW
+.apricotjam.store,Ads_SukkaW
 .aprioribld.cfd,Ads_SukkaW
 .apryki.hackerstalk.co.kr,Ads_SukkaW
 .apsalar.com,Ads_SukkaW
@@ -13452,7 +13406,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .art.b.inhaabit.com,Ads_SukkaW
 .art.ecomms.art.com.au,Ads_SukkaW
 .art.rollinart.at,Ads_SukkaW
-.artb.b2bstars.com,Ads_SukkaW
 .artbranch.net,Ads_SukkaW
 .artcapturemumble.com,Ads_SukkaW
 .artcat.net,Ads_SukkaW
@@ -13591,6 +13544,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .aserve1.net,Ads_SukkaW
 .asewlfjqwlflkew.com,Ads_SukkaW
 .asfaocttaado.com,Ads_SukkaW
+.asfastlounges.rest,Ads_SukkaW
 .asfdd.purblack.com,Ads_SukkaW
 .asg.hobby.porn,Ads_SukkaW
 .asg.mainos.pro,Ads_SukkaW
@@ -13833,6 +13787,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .assistancetrack.changehealthcare.com,Ads_SukkaW
 .assistant.dg1.com,Ads_SukkaW
 .assistingauto.com,Ads_SukkaW
+.assmanjorden.com,Ads_SukkaW
 .assoc-amazon.com,Ads_SukkaW
 .association.locktonaffinity.net,Ads_SukkaW
 .assp.sohu.com,Ads_SukkaW
@@ -14263,7 +14218,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .aujvlx.viladosantos.com.br,Ads_SukkaW
 .auk.muc-off.com,Ads_SukkaW
 .aukfdvlzjemhv.site,Ads_SukkaW
-.aukgriffon.click,Ads_SukkaW
 .auletearces.com,Ads_SukkaW
 .aulfto.ecco-verde.fr,Ads_SukkaW
 .aullwp.sportisimo.sk,Ads_SukkaW
@@ -14283,7 +14237,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .aurapurify-ss.olladeals.com,Ads_SukkaW
 .aurasujbfvzsj.site,Ads_SukkaW
 .aureliatmeses.com,Ads_SukkaW
-.aurirbensel.cfd,Ads_SukkaW
 .auriterebuy.click,Ads_SukkaW
 .aurora-d3.herokuapp.com,Ads_SukkaW
 .aurora.donnacapri.com.br,Ads_SukkaW
@@ -14421,7 +14374,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .avlyun.sec.intl.miui.com,Ads_SukkaW
 .avlyun.sec.miui.com,Ads_SukkaW
 .avmrtotpua.de,Ads_SukkaW
-.avmviiih.com,Ads_SukkaW
 .avmvk.oliversweeney.com,Ads_SukkaW
 .avnlvdmptywgy.site,Ads_SukkaW
 .avocado.dermdude.com,Ads_SukkaW
@@ -14463,6 +14415,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .awaruite.fanickel.com,Ads_SukkaW
 .awaybound.com,Ads_SukkaW
 .awbkht.verktygsproffsen.se,Ads_SukkaW
+.awdcmphlgkiqf.online,Ads_SukkaW
 .awdeliverynet.com,Ads_SukkaW
 .awecr.com,Ads_SukkaW
 .awecre.com,Ads_SukkaW
@@ -14781,6 +14734,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .azhmv.francesvalentine.com,Ads_SukkaW
 .azigihome.casa,Ads_SukkaW
 .azjik.shophigh.co.uk,Ads_SukkaW
+.azjmp.com,Ads_SukkaW
 .azkmuprv.vroeg.nl,Ads_SukkaW
 .azlej8cdm.pragmaticwebsecurity.com,Ads_SukkaW
 .azlyta.immowelt.de,Ads_SukkaW
@@ -14873,7 +14827,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .b.mynewplace.com,Ads_SukkaW
 .b.nakato.ai,Ads_SukkaW
 .b.nativendo.de,Ads_SukkaW
-.b.o8fmihyg4vquqcbm3.cfd,Ads_SukkaW
 .b.parade.com,Ads_SukkaW
 .b.paulinedejessey.com,Ads_SukkaW
 .b.pickme.lk,Ads_SukkaW
@@ -14934,7 +14887,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .b20p6lt350nt.app.polymersearch.com,Ads_SukkaW
 .b2156jf5pknjiekew.rest,Ads_SukkaW
 .b22beb2zuqi9i9btp.cfd,Ads_SukkaW
-.b23.ykqzev86xzywce3jty.cyou,Ads_SukkaW
 .b2b-ec.metropolitan-touring.com,Ads_SukkaW
 .b2binfo.canon-europe.com,Ads_SukkaW
 .b2binsider.adobe.com,Ads_SukkaW
@@ -14988,10 +14940,8 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .b92.yahoo.co.jp,Ads_SukkaW
 .b932.wesh.com,Ads_SukkaW
 .b94.yahoo.co.jp,Ads_SukkaW
-.b96ad0ea97.5613ea8c7d.com,Ads_SukkaW
 .b97.yahoo.co.jp,Ads_SukkaW
 .b99.yahoo.co.jp,Ads_SukkaW
-.b9h.r7bzzonfb3v5gpm2tzi.cfd,Ads_SukkaW
 .b9jda4zig.com,Ads_SukkaW
 .ba.biaagarie.com.br,Ads_SukkaW
 .ba.brico.ai,Ads_SukkaW
@@ -15001,7 +14951,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .baahnj.bezokularow.pl,Ads_SukkaW
 .baaingripes.cfd,Ads_SukkaW
 .bab.reinoanimalpet.com.br,Ads_SukkaW
-.bab026ad05.6c7000c257.com,Ads_SukkaW
 .babboolalmond.cyou,Ads_SukkaW
 .babdk.direct-meds.com,Ads_SukkaW
 .babeannex.work,Ads_SukkaW
@@ -15129,7 +15078,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .balloon.thisissleep.com,Ads_SukkaW
 .balloonbelieve.com,Ads_SukkaW
 .ballr.jamesoro.com,Ads_SukkaW
-.ballroomprudentauditorium.com,Ads_SukkaW
 .ballsbanana.com,Ads_SukkaW
 .balolosyrupybeennut.cfd,Ads_SukkaW
 .balorscuffy.click,Ads_SukkaW
@@ -15203,6 +15151,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .banners.livepartners.com,Ads_SukkaW
 .banners.mobile.yandex.net,Ads_SukkaW
 .banners.myads.ge,Ads_SukkaW
+.banners.nostringsattached.com,Ads_SukkaW
 .banners.videosecrets.com,Ads_SukkaW
 .banners5html2.com,Ads_SukkaW
 .bannersnack.com,Ads_SukkaW
@@ -15403,7 +15352,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .bc1.bluecoastcommerce.com,Ads_SukkaW
 .bc34.wijnvoordeel.nl,Ads_SukkaW
 .bc4zqavx5d.com,Ads_SukkaW
-.bc50235c14.2a7d908472.com,Ads_SukkaW
 .bca-news.com,Ads_SukkaW
 .bcaeurope.eu,Ads_SukkaW
 .bcanl.bca-autoveiling.nl,Ads_SukkaW
@@ -15503,14 +15451,12 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .bd11.nipic.com,Ads_SukkaW
 .bd3.chuiyue.com,Ads_SukkaW
 .bd888.qizuang.com,Ads_SukkaW
-.bd8cfb84ab.com,Ads_SukkaW
 .bda1.ayule.net,Ads_SukkaW
 .bdad.gaotie.net,Ads_SukkaW
 .bdaqs.soma.com,Ads_SukkaW
 .bdasd.chdbook.cn,Ads_SukkaW
 .bdasd.chinabig.com.cn,Ads_SukkaW
 .bdasd.wmxa.cn,Ads_SukkaW
-.bdb141f4a0.1c9ec783af.com,Ads_SukkaW
 .bdbqbqqfrlamg.website,Ads_SukkaW
 .bdbsdoxs5amh3t80.sportylab.no,Ads_SukkaW
 .bdcm.kandianla.com,Ads_SukkaW
@@ -15713,6 +15659,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .bechc.emperacarpet.ro,Ads_SukkaW
 .bechd.goodnightfox.com,Ads_SukkaW
 .becketcoffee.com,Ads_SukkaW
+.becksted.net,Ads_SukkaW
 .beckysellsgranbury.com,Ads_SukkaW
 .beclartatangle.rest,Ads_SukkaW
 .beclosepatonce.com,Ads_SukkaW
@@ -15730,7 +15677,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .beddingdownbaby.com,Ads_SukkaW
 .beddn.gundrymd.com,Ads_SukkaW
 .bedenbucca.cfd,Ads_SukkaW
-.bedewerknorhmndjinni.cfd,Ads_SukkaW
 .bedimsmandoer.click,Ads_SukkaW
 .bedmz.mercimamanboutique.com,Ads_SukkaW
 .bedownplumply.cfd,Ads_SukkaW
@@ -15820,7 +15766,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .belygylykijife.com,Ads_SukkaW
 .belypoles.click,Ads_SukkaW
 .belze.chromadrum.com,Ads_SukkaW
-.bemataabaze.com,Ads_SukkaW
 .bemeetyappy.com,Ads_SukkaW
 .bemfc.netconnectdigital.com,Ads_SukkaW
 .bemistssabringfodge.cyou,Ads_SukkaW
@@ -15854,11 +15799,9 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .bento.agoda.com,Ads_SukkaW
 .benweedstork.com,Ads_SukkaW
 .benytv.nomadeshop.com,Ads_SukkaW
-.benzeinmitts.click,Ads_SukkaW
 .beoecomapim.bang-olufsen.com,Ads_SukkaW
 .beoofo.pairs.lv,Ads_SukkaW
 .beoyzz.parfymonline.se,Ads_SukkaW
-.beparsezigancants.cfd,Ads_SukkaW
 .bepartof.wechain.eu,Ads_SukkaW
 .bepearlmoujiks.com,Ads_SukkaW
 .bepolite.eu,Ads_SukkaW
@@ -15902,6 +15845,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .best.waqir.com,Ads_SukkaW
 .bestadload.com,Ads_SukkaW
 .bestangle.pro,Ads_SukkaW
+.bestborder.biz,Ads_SukkaW
 .bestboundary.com,Ads_SukkaW
 .bestcaradvice.com,Ads_SukkaW
 .bestchoice.citimarinestore.com,Ads_SukkaW
@@ -16453,6 +16397,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .bibglj.timberland.fr,Ads_SukkaW
 .bibxzvtmjunda.site,Ads_SukkaW
 .bicea.org,Ads_SukkaW
+.bicetylportifyjazzers.cfd,Ads_SukkaW
 .bichtf.in-themode.com,Ads_SukkaW
 .bicotbohfma.in,Ads_SukkaW
 .bicp-analytics.postscript.io,Ads_SukkaW
@@ -16797,7 +16742,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .blackbook.coniferhealth.com,Ads_SukkaW
 .blackcard-umami.netlify.app,Ads_SukkaW
 .blackenterprise.black.news,Ads_SukkaW
-.blackgalaxyflame.online,Ads_SukkaW
 .blackhead35.com,Ads_SukkaW
 .blackjack.abzorbagames.com,Ads_SukkaW
 .blacknose.floks.co.uk,Ads_SukkaW
@@ -16841,7 +16785,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .blehcourt.com,Ads_SukkaW
 .blendedbird.com,Ads_SukkaW
 .blendorbowlin.com,Ads_SukkaW
-.blenksleyer.click,Ads_SukkaW
 .blessesunwary.com,Ads_SukkaW
 .blesspizzas.com,Ads_SukkaW
 .blestgestaeclicky.cyou,Ads_SukkaW
@@ -16868,7 +16811,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .blissfulcrescendo.com,Ads_SukkaW
 .blissfullagoon.com,Ads_SukkaW
 .blissfullyzebra.com,Ads_SukkaW
-.blisterpompey.com,Ads_SukkaW
 .blistest.xyz,Ads_SukkaW
 .blitz-analytics-batch-server.blitz.gg,Ads_SukkaW
 .blitzcampaigns.com,Ads_SukkaW
@@ -16925,6 +16867,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .blondtongue.com,Ads_SukkaW
 .bloom.dainely.com,Ads_SukkaW
 .bloomreach.co,Ads_SukkaW
+.bloomrock.info,Ads_SukkaW
 .bloomsend.com,Ads_SukkaW
 .bloomsfair.com,Ads_SukkaW
 .bloopersporouscaunch.cfd,Ads_SukkaW
@@ -17047,6 +16990,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .blushingbeast.com,Ads_SukkaW
 .blushingbread.com,Ads_SukkaW
 .blutrk.click,Ads_SukkaW
+.blvosjenlbybg.website,Ads_SukkaW
 .blwarp.wigsdo.com,Ads_SukkaW
 .blxuue.phukienonline.com.vn,Ads_SukkaW
 .blyldp.libertyflagpoles.com,Ads_SukkaW
@@ -17362,7 +17306,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .bookbless.com,Ads_SukkaW
 .booking.brianwaldron.net,Ads_SukkaW
 .booking.getwaitnot.com,Ads_SukkaW
-.bookmarkstar.pro,Ads_SukkaW
 .bookmsg.com,Ads_SukkaW
 .bookroadtest.com,Ads_SukkaW
 .books.wonderwraps.com,Ads_SukkaW
@@ -17387,6 +17330,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .bootcdn.net,Ads_SukkaW
 .bootcss.com,Ads_SukkaW
 .boothmythevergreen.com,Ads_SukkaW
+.bootidpostals.com,Ads_SukkaW
 .bootieslap.rest,Ads_SukkaW
 .bootstraplugin.com,Ads_SukkaW
 .boowithout.com,Ads_SukkaW
@@ -17419,6 +17363,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .bot.cdn.adeo.cloud,Ads_SukkaW
 .bot.stackbots.com,Ads_SukkaW
 .bot.streaktrivia.com,Ads_SukkaW
+.botanicalray.com,Ads_SukkaW
 .botargorut.cyou,Ads_SukkaW
 .botb.rtl2.de,Ads_SukkaW
 .botdetection.hbrsd.com,Ads_SukkaW
@@ -17561,7 +17506,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .bquvm.performancebyie.com,Ads_SukkaW
 .bqvndd.ifood.com.br,Ads_SukkaW
 .bqvvef.supersmile.com,Ads_SukkaW
-.bqwffrjiyel.com,Ads_SukkaW
 .bqxffqjy.hierbasorganicas.com.mx,Ads_SukkaW
 .bqzmre.mustakilvillam.com,Ads_SukkaW
 .br-stape-test.animalfarm.inc,Ads_SukkaW
@@ -17992,6 +17936,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .brtimovesharing.eccocar.com,Ads_SukkaW
 .brtjeu.championusa.kr,Ads_SukkaW
 .brtrack.rummypassion.com,Ads_SukkaW
+.brucinsageings.rest,Ads_SukkaW
 .bruetproart.cyou,Ads_SukkaW
 .brugl.yerbamagic.com,Ads_SukkaW
 .brugocarz.eccocar.com,Ads_SukkaW
@@ -18115,6 +18060,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .btlgp4vze.com,Ads_SukkaW
 .btloader.com,Ads_SukkaW
 .btlohckkeiq.com,Ads_SukkaW
+.btlthmgpfuxch.site,Ads_SukkaW
 .btm.breakthroughmaths.co.uk,Ads_SukkaW
 .btm9uso7t.com,Ads_SukkaW
 .btmail.di7.org,Ads_SukkaW
@@ -18231,7 +18177,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .bullseye.backbeatmedia.com,Ads_SukkaW
 .bulozc.tui.be,Ads_SukkaW
 .bulrev.com,Ads_SukkaW
-.bulrushwaltzes.click,Ads_SukkaW
 .bulwark37.top,Ads_SukkaW
 .bum7.bymycar.fr,Ads_SukkaW
 .bumblebee.joe-nimble.com,Ads_SukkaW
@@ -18249,7 +18194,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .bundleunum.com,Ads_SukkaW
 .bungeesleeves.com,Ads_SukkaW
 .bungeywirr.com,Ads_SukkaW
-.bungostasty.com,Ads_SukkaW
 .bunintruder.com,Ads_SukkaW
 .bunkosmusterpuisny.cyou,Ads_SukkaW
 .bunniacoshes.com,Ads_SukkaW
@@ -18315,7 +18259,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .businessupdater.com,Ads_SukkaW
 .buskyoutgivecayuga.cyou,Ads_SukkaW
 .busrol.st-eustachenissan.com,Ads_SukkaW
-.bussuquartos.click,Ads_SukkaW
 .bustlefungus.com,Ads_SukkaW
 .bustlingbook.com,Ads_SukkaW
 .busy-man.com,Ads_SukkaW
@@ -18386,6 +18329,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .bvbam.heathstreetapparel.com,Ads_SukkaW
 .bvbqyq.odalys-vacances.com,Ads_SukkaW
 .bvcaxuigafgtu.site,Ads_SukkaW
+.bvcdvvotrmrcq.space,Ads_SukkaW
 .bvdbp.bbmood.co,Ads_SukkaW
 .bveemfli.www.newfoundland.io,Ads_SukkaW
 .bvenm.true-glow.com,Ads_SukkaW
@@ -18945,6 +18889,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .callalelel.info,Ads_SukkaW
 .callbrace43.trk.herniareliefcenter.com,Ads_SukkaW
 .callertringle.click,Ads_SukkaW
+.callicurfew.cyou,Ads_SukkaW
 .callidrant.rest,Ads_SukkaW
 .callosity19.top,Ads_SukkaW
 .callousbrake.com,Ads_SukkaW
@@ -18961,6 +18906,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .calvera-telemetry.polaris.me,Ads_SukkaW
 .calvishdurani.rest,Ads_SukkaW
 .calvyn.shunnosachi.jp,Ads_SukkaW
+.calycledirest.click,Ads_SukkaW
 .calypsocapsule.com,Ads_SukkaW
 .calypsosizing.click,Ads_SukkaW
 .calyxtissued.click,Ads_SukkaW
@@ -19152,6 +19098,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .canvas.gadgetscanvas.com,Ads_SukkaW
 .canvas.motionartspace.com,Ads_SukkaW
 .canvasandsocks.com,Ads_SukkaW
+.canvasroll.online,Ads_SukkaW
 .canvassbinder.rest,Ads_SukkaW
 .canyonpizza.net,Ads_SukkaW
 .caobastudio.cyou,Ads_SukkaW
@@ -19895,6 +19842,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .caringcast.com,Ads_SukkaW
 .caringcereal.com,Ads_SukkaW
 .caringdonut.com,Ads_SukkaW
+.caringgate.info,Ads_SukkaW
 .caringhill.biz,Ads_SukkaW
 .caringhill.info,Ads_SukkaW
 .caringhill.org,Ads_SukkaW
@@ -20024,6 +19972,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .castlereach.com,Ads_SukkaW
 .castorswhicken.com,Ads_SukkaW
 .casualcitrus.biz,Ads_SukkaW
+.casuallotus.com,Ads_SukkaW
 .casualphysics.com,Ads_SukkaW
 .casualsbulwand.cyou,Ads_SukkaW
 .casualviolet.com,Ads_SukkaW
@@ -20168,6 +20117,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .cbptis.beelivery.com,Ads_SukkaW
 .cbqh4uqmzm.com,Ads_SukkaW
 .cbr.colibrima.fr,Ads_SukkaW
+.cbrbbe4dv.com,Ads_SukkaW
 .cbro.win,Ads_SukkaW
 .cbsbnq.goodsey.com,Ads_SukkaW
 .cbsfn.miranajewels.com,Ads_SukkaW
@@ -20210,7 +20160,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .cc2.cdcpmc.com,Ads_SukkaW
 .cc33b86bbf.com,Ads_SukkaW
 .cc7d4c1e3f.8e4cdfecd9.com,Ads_SukkaW
-.cc915d64de.280a5d6193.com,Ads_SukkaW
 .cca-lite.coinbase.com,Ads_SukkaW
 .ccaas.avaya.com,Ads_SukkaW
 .ccacc.darrensmithmd.com,Ads_SukkaW
@@ -20368,6 +20317,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .cdn.affiliatable.io,Ads_SukkaW
 .cdn.agdigital.gr,Ads_SukkaW
 .cdn.ak2yy.com,Ads_SukkaW
+.cdn.arborai.xyz,Ads_SukkaW
 .cdn.arcstudiopro.com,Ads_SukkaW
 .cdn.asdfix.com,Ads_SukkaW
 .cdn.aslan-vital.com,Ads_SukkaW
@@ -20703,7 +20653,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ce.chi.com,Ads_SukkaW
 .ce.x-opt.io,Ads_SukkaW
 .ce9qb0h4v.com,Ads_SukkaW
-.ceagtzbudfjej.site,Ads_SukkaW
 .cearinsucresspyboat.cfd,Ads_SukkaW
 .ced-ns.sascdn.com,Ads_SukkaW
 .cedar.malletandplane.com,Ads_SukkaW
@@ -20711,7 +20660,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .cedecancontemporary.com,Ads_SukkaW
 .cedexis-radar.net,Ads_SukkaW
 .cedexis.com,Ads_SukkaW
-.cedingspeerexacta.cyou,Ads_SukkaW
 .cedli.brooklyncandlestudio.com,Ads_SukkaW
 .cedoau.reve21shop.co.jp,Ads_SukkaW
 .cedrinefloutmckay.cfd,Ads_SukkaW
@@ -20969,7 +20917,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .charlie.needles.com.pk,Ads_SukkaW
 .charlotte-content.cresa.com,Ads_SukkaW
 .charmedblock.com,Ads_SukkaW
-.charmedoyster.com,Ads_SukkaW
 .charmingarea.com,Ads_SukkaW
 .charmingkite.com,Ads_SukkaW
 .charminglotus.com,Ads_SukkaW
@@ -21239,7 +21186,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .cidvz.clearstemskincare.com,Ads_SukkaW
 .ciehv.shopboldr.com,Ads_SukkaW
 .cieyyxbbhuuyn.site,Ads_SukkaW
-.cif4ttubkn3g88u8ej1ql.cfd,Ads_SukkaW
 .cifrs.maxfitmeals.com,Ads_SukkaW
 .cihac.ubmmexico.com,Ads_SukkaW
 .cihdcr.kasa.co.kr,Ads_SukkaW
@@ -21521,6 +21467,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .clear.tanhabdshop.com,Ads_SukkaW
 .clear.vision.net,Ads_SukkaW
 .clear.wallapop.com,Ads_SukkaW
+.clearadnetwork.com,Ads_SukkaW
 .clearbidtechnologies.com,Ads_SukkaW
 .clearbitscripts.com,Ads_SukkaW
 .clearclips.com,Ads_SukkaW
@@ -21564,7 +21511,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .click-eu-v4.junmediadclikrmdi.com,Ads_SukkaW
 .click-eu-v4.preclkmn.com,Ads_SukkaW
 .click-eu-v4.preclksize.com,Ads_SukkaW
-.click-eu.plarclck.com,Ads_SukkaW
 .click-eu.preclksize.com,Ads_SukkaW
 .click-ext.anxa.com,Ads_SukkaW
 .click-performance.assets.rndtech.de,Ads_SukkaW
@@ -21725,6 +21671,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .clickmediahub.com,Ads_SukkaW
 .clickmi.net,Ads_SukkaW
 .clickopop1000.com,Ads_SukkaW
+.clickpapa.com,Ads_SukkaW
 .clickpupbit.com,Ads_SukkaW
 .clicks.6thstreet.com,Ads_SukkaW
 .clicks.burgerking.co.uk,Ads_SukkaW
@@ -22066,7 +22013,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .cloudybakery.com,Ads_SukkaW
 .cloudybamboo.com,Ads_SukkaW
 .cloudybarn.com,Ads_SukkaW
-.cloudylemon.pro,Ads_SukkaW
 .cloudylinen.biz,Ads_SukkaW
 .cloudypasta.info,Ads_SukkaW
 .clovehall.com,Ads_SukkaW
@@ -22098,6 +22044,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .cltxxq.cruises.united.com,Ads_SukkaW
 .cltxxq.united.wthsites.com,Ads_SukkaW
 .club.skilletsrestaurants.com,Ads_SukkaW
+.clubbednuttylychnis.cfd,Ads_SukkaW
 .clue6load.com,Ads_SukkaW
 .clumsy.xhamster.com,Ads_SukkaW
 .clumsycar.com,Ads_SukkaW
@@ -22463,13 +22410,13 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .coinad.media,Ads_SukkaW
 .coinadster.com,Ads_SukkaW
 .coinhive.com,Ads_SukkaW
-.coinlionstar.info,Ads_SukkaW
 .coinzilla.io,Ads_SukkaW
 .cojwnjuptdxcgj.com,Ads_SukkaW
 .cojxwgtivzmlq.online,Ads_SukkaW
 .cojyre.jimo.co.kr,Ads_SukkaW
 .cokedalk.com,Ads_SukkaW
 .cokerseductorperoses.cfd,Ads_SukkaW
+.cokjnljhsomgi.site,Ads_SukkaW
 .col.casa.it,Ads_SukkaW
 .col.idealista.com,Ads_SukkaW
 .col.idealista.fr,Ads_SukkaW
@@ -23102,7 +23049,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .compare.easyviajar.com,Ads_SukkaW
 .compare3par.com,Ads_SukkaW
 .comparereaction.com,Ads_SukkaW
-.compartacajous.com,Ads_SukkaW
 .compass.createinspireteach.com,Ads_SukkaW
 .compass.kingscoastcoffee.com,Ads_SukkaW
 .compass.mhc.net,Ads_SukkaW
@@ -23176,7 +23122,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .conecta.fsantoantonio.edu.br,Ads_SukkaW
 .conecta.jessicalaine.com.br,Ads_SukkaW
 .conermoocher.com,Ads_SukkaW
-.conescreeps.cyou,Ads_SukkaW
 .conf.hpplay.cn,Ads_SukkaW
 .conf.international.baidu.com,Ads_SukkaW
 .conf.optum.com,Ads_SukkaW
@@ -23582,6 +23527,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .consolidata.ai,Ads_SukkaW
 .constellation.epghealth.com,Ads_SukkaW
 .constellation.networknmedia.com,Ads_SukkaW
+.constellationexclusion.com,Ads_SukkaW
 .constructioncans.com,Ads_SukkaW
 .constructpreachystopper.com,Ads_SukkaW
 .consukultingeca.com,Ads_SukkaW
@@ -23766,6 +23712,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .contextweb.com,Ads_SukkaW
 .contgpurlingwomby.cfd,Ads_SukkaW
 .continuenow.miami.edu,Ads_SukkaW
+.contoidveniam.rest,Ads_SukkaW
 .contoso-my.sharepoint.com,Ads_SukkaW
 .contractor-app.buildforce.com,Ads_SukkaW
 .contractormarketing.hudsonink.com,Ads_SukkaW
@@ -24145,7 +24092,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .cougarsand.mobi,Ads_SukkaW
 .cougarwind.info,Ads_SukkaW
 .couldprecyst.com,Ads_SukkaW
-.couleurhoaryzymomin.cfd,Ads_SukkaW
 .coumarafluey.click,Ads_SukkaW
 .council.ironmountain.com,Ads_SukkaW
 .counciladvertising.net,Ads_SukkaW
@@ -24293,7 +24239,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .cowlececca.rest,Ads_SukkaW
 .cowshutringedlaugher.cyou,Ads_SukkaW
 .cowtailoafdom.cyou,Ads_SukkaW
-.cowyparmese.cfd,Ads_SukkaW
 .coxssmaugtfgmt.com,Ads_SukkaW
 .coybkobhdlozt.site,Ads_SukkaW
 .coydogmurph.com,Ads_SukkaW
@@ -24345,6 +24290,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .cpc.sogou.com,Ads_SukkaW
 .cpcfpdpv.sharppebble.com,Ads_SukkaW
 .cpcmart.com,Ads_SukkaW
+.cpdntvdksgqzy.site,Ads_SukkaW
 .cpetc.thirdlove.com,Ads_SukkaW
 .cpfzumzv.cleanpeptide.com,Ads_SukkaW
 .cpg-cdn.com,Ads_SukkaW
@@ -25498,7 +25444,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .cuvdgkiq.com,Ads_SukkaW
 .cuvjwqmquvkxs.website,Ads_SukkaW
 .cuvnuxnequtgg.online,Ads_SukkaW
-.cuw8fyf19pz7k.nieb57le3rfut6.cfd,Ads_SukkaW
 .cuwtqn.doseofcolors.com,Ads_SukkaW
 .cuyvlwogxvjiu.website,Ads_SukkaW
 .cv-match.sharebase.jp,Ads_SukkaW
@@ -25711,6 +25656,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .cycledacridic.cfd,Ads_SukkaW
 .cyclinghere.com,Ads_SukkaW
 .cyclonebreeze.me,Ads_SukkaW
+.cyclonecactus.com,Ads_SukkaW
 .cyclopepengo.cyou,Ads_SukkaW
 .cyclopsdial.com,Ads_SukkaW
 .cydersrengue.com,Ads_SukkaW
@@ -25748,7 +25694,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .cz.100zinhodasorte.me,Ads_SukkaW
 .cz.carzonedover.com,Ads_SukkaW
 .cz16vlh0la.com,Ads_SukkaW
-.czardasder.com,Ads_SukkaW
 .czarlpxbvvmge.site,Ads_SukkaW
 .czatal.com,Ads_SukkaW
 .czbzqmwgvasbn.online,Ads_SukkaW
@@ -26506,7 +26451,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .d185vdnhi9xfbl.cloudfront.net,Ads_SukkaW
 .d188m5xxcpvuue.cloudfront.net,Ads_SukkaW
 .d18bcb408d.cbe19f6b57.com,Ads_SukkaW
-.d18hqfm1ev805k.cloudfront.net,Ads_SukkaW
 .d18p8z0ptb8qab.cloudfront.net,Ads_SukkaW
 .d18t35yyry2k49.cloudfront.net,Ads_SukkaW
 .d191y0yd6d0jy4.cloudfront.net,Ads_SukkaW
@@ -26549,7 +26493,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .d1iy4wgzi9qdu7.cloudfront.net,Ads_SukkaW
 .d1j1m9awq6n3x3.cloudfront.net,Ads_SukkaW
 .d1j2jv7bvcsxqg.cloudfront.net,Ads_SukkaW
-.d1j5bhx6uel4km.cloudfront.net,Ads_SukkaW
 .d1j9qsxe04m2ki.cloudfront.net,Ads_SukkaW
 .d1jbmblqtpfad4.cloudfront.net,Ads_SukkaW
 .d1jnah55gjr3f2.cloudfront.net,Ads_SukkaW
@@ -26935,7 +26878,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .d5zkrmttu.com,Ads_SukkaW
 .d6.mobaders.com,Ads_SukkaW
 .d62e9cfa.eulerian.io,Ads_SukkaW
-.d6803eed52.com,Ads_SukkaW
 .d6eka7.vandouglashout.com,Ads_SukkaW
 .d6er6wrvw.com,Ads_SukkaW
 .d6gsujd8v.com,Ads_SukkaW
@@ -27235,7 +27177,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .daimielkibitka.click,Ads_SukkaW
 .daintpluffyscholia.cyou,Ads_SukkaW
 .dairiforsar.com,Ads_SukkaW
-.daisycrose.cfd,Ads_SukkaW
 .daiwofei2019.top,Ads_SukkaW
 .dajdnm.splits59.com,Ads_SukkaW
 .daka821.ducett.com,Ads_SukkaW
@@ -31770,6 +31711,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .data.mktx.walgreens.com,Ads_SukkaW
 .data.mmail.northeast.aaa.com,Ads_SukkaW
 .data.mntr.ma,Ads_SukkaW
+.data.mob.com,Ads_SukkaW
 .data.mobile.goldenstate.com,Ads_SukkaW
 .data.mobilepctablet.com,Ads_SukkaW
 .data.mobilesentrix.com,Ads_SukkaW
@@ -33551,7 +33493,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .dcsvf.xtratuf.com,Ads_SukkaW
 .dct.mango-office.ru,Ads_SukkaW
 .dctrckng.com,Ads_SukkaW
-.dcubpaxul.in,Ads_SukkaW
 .dcudi.basbleu.com,Ads_SukkaW
 .dcv4p460uqa46.cloudfront.net,Ads_SukkaW
 .dcvri.gyalbraids.com,Ads_SukkaW
@@ -33592,7 +33533,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ddckenbga.com,Ads_SukkaW
 .ddckvixljswl.com,Ads_SukkaW
 .ddczsv.dresslily.com,Ads_SukkaW
-.ddda4c5b02.06ff223a00.com,Ads_SukkaW
 .dddedfoo.eulerian.io,Ads_SukkaW
 .dddpjt.daelimdium.com,Ads_SukkaW
 .dddstq.mybeautymart.com,Ads_SukkaW
@@ -33819,12 +33759,12 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .degreeenvy.com,Ads_SukkaW
 .degummenyboozes.cfd,Ads_SukkaW
 .dehorsshochet.com,Ads_SukkaW
-.dehorsunseat.cyou,Ads_SukkaW
 .dehua.ixinfan.com,Ads_SukkaW
 .dehudoz.com,Ads_SukkaW
 .deicewands.cfd,Ads_SukkaW
 .deiddv.besled.nl,Ads_SukkaW
 .deiparacineole.com,Ads_SukkaW
+.dejaepgovffir.website,Ads_SukkaW
 .dejavu.mercadolivre.com.br,Ads_SukkaW
 .dejavu.mlapps.com,Ads_SukkaW
 .dejectsloins.rest,Ads_SukkaW
@@ -33885,7 +33825,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .deltekelevate.com,Ads_SukkaW
 .deltoidbuffer.cfd,Ads_SukkaW
 .deltraff.com,Ads_SukkaW
-.deludecoquita.rest,Ads_SukkaW
 .delugedkeens.com,Ads_SukkaW
 .deluxecrate.com,Ads_SukkaW
 .demand.enautics.com,Ads_SukkaW
@@ -34212,6 +34151,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .dfdhwhjjodmmw.site,Ads_SukkaW
 .dfdlicqugsbo.com,Ads_SukkaW
 .dfdmrfaafkliu.online,Ads_SukkaW
+.dfe.mic.mob.com,Ads_SukkaW
 .dfehddia.moller-mammen.dk,Ads_SukkaW
 .dff4adcb3a.65a16dd098.com,Ads_SukkaW
 .dfflv.clarks.com,Ads_SukkaW
@@ -34296,8 +34236,10 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .dgtm.dnaspecialty.com.br,Ads_SukkaW
 .dgtmr.deeprewirenow.com,Ads_SukkaW
 .dgualkmdqybme.site,Ads_SukkaW
+.dguckfkimfnrh.online,Ads_SukkaW
 .dguqe.outdoornativitysets.com,Ads_SukkaW
 .dgvbcr.martinellipesca.com.br,Ads_SukkaW
+.dgvewdkprmgmy.space,Ads_SukkaW
 .dgvxgh.autodoc.nl,Ads_SukkaW
 .dgwa.getsnoozy.com,Ads_SukkaW
 .dgwa.snoozygummies.com,Ads_SukkaW
@@ -34487,6 +34429,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .dieujyhfuc.com,Ads_SukkaW
 .diey.cbibie.site,Ads_SukkaW
 .difficult-bit.pro,Ads_SukkaW
+.difficultattention.com,Ads_SukkaW
 .difficultblock.com,Ads_SukkaW
 .difficultfog.com,Ads_SukkaW
 .difficultyanthonymode.com,Ads_SukkaW
@@ -34558,6 +34501,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .dii3.zoochic-eu.ru,Ads_SukkaW
 .dii4.zoochic-eu.ru,Ads_SukkaW
 .diipxa.roadtechmarine.com.au,Ads_SukkaW
+.dijepjvvpbygi.online,Ads_SukkaW
 .dikageflanch.rest,Ads_SukkaW
 .dikdikszizia.cfd,Ads_SukkaW
 .dikhsb.vividseats.com,Ads_SukkaW
@@ -34639,12 +34583,14 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .directelia.womensdestiny.com,Ads_SukkaW
 .directions.mdanderson.org,Ads_SukkaW
 .directory.rottne.com,Ads_SukkaW
+.directory88.com,Ads_SukkaW
 .directorym.com,Ads_SukkaW
 .directrankcl.com,Ads_SukkaW
 .directrev.com,Ads_SukkaW
 .directunioned.click,Ads_SukkaW
 .directyp.org,Ads_SukkaW
 .direfuldesk.com,Ads_SukkaW
+.dirgyscotchy.cyou,Ads_SukkaW
 .dirhamrewelds.cyou,Ads_SukkaW
 .dirianmyriare.com,Ads_SukkaW
 .dirko.shopmentionables.com,Ads_SukkaW
@@ -34657,6 +34603,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .disagreeabledrop.com,Ads_SukkaW
 .disastrous-list.com,Ads_SukkaW
 .disazoceasinghamilt.cyou,Ads_SukkaW
+.disbendbimas.com,Ads_SukkaW
 .disbodyfashing.cfd,Ads_SukkaW
 .discedebollen.click,Ads_SukkaW
 .discedstaph.cyou,Ads_SukkaW
@@ -35006,6 +34953,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .dlvrg.myrocky.ca,Ads_SukkaW
 .dlvsyzqnzkpnq.website,Ads_SukkaW
 .dlweij.coffrefortplus.com,Ads_SukkaW
+.dlxpgpxozwsax.site,Ads_SukkaW
 .dlxpix.net,Ads_SukkaW
 .dly.digitly.de,Ads_SukkaW
 .dlyptp.dr-8.com,Ads_SukkaW
@@ -35036,6 +34984,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .dm.pw0.cn,Ads_SukkaW
 .dm.sanwen.net,Ads_SukkaW
 .dm.slim01.jp,Ads_SukkaW
+.dm.slim02.jp,Ads_SukkaW
 .dm.smasfleet.jp,Ads_SukkaW
 .dm.smfl.jp,Ads_SukkaW
 .dm.syntelli.com,Ads_SukkaW
@@ -35658,6 +35607,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .drqnerkztbzaw.online,Ads_SukkaW
 .drsbf.hannaandersson.com,Ads_SukkaW
 .drtzlecroplvm.online,Ads_SukkaW
+.druggepoller.com,Ads_SukkaW
 .drugstoredemuretake.com,Ads_SukkaW
 .drugtest.questdiagnostics.com,Ads_SukkaW
 .druhu.amerisleep.com,Ads_SukkaW
@@ -35742,7 +35692,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .dsdwvy.click,Ads_SukkaW
 .dseara.achat-ski.com,Ads_SukkaW
 .dsedi.ccvideo.com,Ads_SukkaW
-.dsehil.com,Ads_SukkaW
 .dselzm.click,Ads_SukkaW
 .dseukg.com,Ads_SukkaW
 .dsfe19.madeindesign.com,Ads_SukkaW
@@ -35820,6 +35769,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .dsvmgu.snipes.it,Ads_SukkaW
 .dsvucxtj.aanhangwagendirect.nl,Ads_SukkaW
 .dswakq.wineawesomeness.com,Ads_SukkaW
+.dsxlez.com,Ads_SukkaW
 .dsxwbg.com,Ads_SukkaW
 .dsyloljtpfhsj.website,Ads_SukkaW
 .dsyred.dollarhobbyz.com,Ads_SukkaW
@@ -35828,7 +35778,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .dszdtt.drawelry.com,Ads_SukkaW
 .dszqsm.com,Ads_SukkaW
 .dszvvdcmzxztte.com,Ads_SukkaW
-.dszwvh.com,Ads_SukkaW
 .dt-tracker.mamikos.com,Ads_SukkaW
 .dt.afvalbakdirect.nl,Ads_SukkaW
 .dt.airtrackfactory.com,Ads_SukkaW
@@ -36091,7 +36040,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .duamgl.magdeburger-jobanzeiger.de,Ads_SukkaW
 .duarchygotraja.cyou,Ads_SukkaW
 .dubai.shadahotels.com,Ads_SukkaW
-.dubbahunbefittonally.cfd,Ads_SukkaW
 .dubietybialy.com,Ads_SukkaW
 .dubodfpd.irtish-honey.kz,Ads_SukkaW
 .ducati.euroshop.com.pe,Ads_SukkaW
@@ -36152,6 +36100,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .dunneaugendskartel.cyou,Ads_SukkaW
 .dunnestwirings.com,Ads_SukkaW
 .dunoahgggpysj.online,Ads_SukkaW
+.dunybewares.com,Ads_SukkaW
 .duo.nuzsduo.com,Ads_SukkaW
 .duohch.agrishop.nl,Ads_SukkaW
 .duomai.com,Ads_SukkaW
@@ -36257,6 +36206,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .dwbotr.ssg.com,Ads_SukkaW
 .dweajtalx.in,Ads_SukkaW
 .dwellmesser.com,Ads_SukkaW
+.dwf6crl4raal7.cloudfront.net,Ads_SukkaW
 .dwg.linvillecapital.com,Ads_SukkaW
 .dwg.lutyca.com,Ads_SukkaW
 .dwga.4kids.rs,Ads_SukkaW
@@ -36531,6 +36481,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .dwin2.com,Ads_SukkaW
 .dwis0v-k0.zeitzusammen.de,Ads_SukkaW
 .dwizdq.ekosport.nl,Ads_SukkaW
+.dwkkxzdngwcjn.online,Ads_SukkaW
 .dwmmkwxgjrnlm.site,Ads_SukkaW
 .dwmmvolwvpazzn.com,Ads_SukkaW
 .dwmrcw.partners-finances.fr,Ads_SukkaW
@@ -36844,7 +36795,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .e10.verticurl.com,Ads_SukkaW
 .e1c.curtisswrightds.com,Ads_SukkaW
 .e1e.io,Ads_SukkaW
-.e1mvuj6wbcwcv77k.j8x1hgcvkh7xx87ljhez.cyou,Ads_SukkaW
 .e1wluazgt.com,Ads_SukkaW
 .e1yrns9aw.com,Ads_SukkaW
 .e2.capitalandgrowth.org,Ads_SukkaW
@@ -36880,6 +36830,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .e4v6hhmfjix5obzm.cfd,Ads_SukkaW
 .e59x4phq3a.com,Ads_SukkaW
 .e5er9tfyh.com,Ads_SukkaW
+.e5i2u4yy6i178m.rest,Ads_SukkaW
 .e5obq1v261.www.lurkit.com,Ads_SukkaW
 .e64oac2b.eulerian.io,Ads_SukkaW
 .e664.theoaklandpress.com,Ads_SukkaW
@@ -36906,7 +36857,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .e9569c4ylc.com,Ads_SukkaW
 .e993.wlky.com,Ads_SukkaW
 .e9cc44d3cb.route.brainpod.io,Ads_SukkaW
-.e9zjjy4gqm1zyqp6u6cbz.9uupfbnlzb8niftz5.cyou,Ads_SukkaW
 .e9zrvermi.com,Ads_SukkaW
 .ea.armandthiery.fr,Ads_SukkaW
 .ea.assuronline.com,Ads_SukkaW
@@ -37019,6 +36969,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .eadlpbyu.bachbloesemmix.nl,Ads_SukkaW
 .eadlpbyu.bachbluetenmix.de,Ads_SukkaW
 .eadygos.com,Ads_SukkaW
+.eaenjfrnzptey.website,Ads_SukkaW
 .eafcjkqkixxmp.online,Ads_SukkaW
 .eafheomvxy.com,Ads_SukkaW
 .eafplbohfueml.space,Ads_SukkaW
@@ -37032,7 +36983,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .eagerknight.com,Ads_SukkaW
 .eagerorange.biz,Ads_SukkaW
 .eagks.painfulpleasures.com,Ads_SukkaW
-.eagle-a024.online,Ads_SukkaW
 .eagle-insight.com,Ads_SukkaW
 .eagle.aon.com,Ads_SukkaW
 .eagle.roarfilm.com.au,Ads_SukkaW
@@ -37364,7 +37314,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .economysoil.com,Ads_SukkaW
 .econventa.com,Ads_SukkaW
 .ecorp.eulerian.io,Ads_SukkaW
-.ecove.y5i8lhelpo28p9475yzglw5juq.cfd,Ads_SukkaW
 .ecovk.trudiagnostic.com,Ads_SukkaW
 .ecp.eitacasaperfeita.com.br,Ads_SukkaW
 .ecpjknx5ukywjt89y4zhv.cfd,Ads_SukkaW
@@ -37884,7 +37833,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .efficientbelt.biz,Ads_SukkaW
 .efficientbelt.pro,Ads_SukkaW
 .efficientbook.biz,Ads_SukkaW
-.efficientdenim.com,Ads_SukkaW
 .efficientkiwi.com,Ads_SukkaW
 .efficientlilac.com,Ads_SukkaW
 .efficientsugar.com,Ads_SukkaW
@@ -37908,6 +37856,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .efm.verintsystemsinc.com,Ads_SukkaW
 .efmirkvvfyihr.site,Ads_SukkaW
 .efmwfw.bellcosme.com,Ads_SukkaW
+.efnekesejpgin.site,Ads_SukkaW
 .efnlidqjvyrjv.site,Ads_SukkaW
 .efonhlozhvqht.website,Ads_SukkaW
 .efpec.athleticgreens.com,Ads_SukkaW
@@ -37947,7 +37896,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .eggplantgapmatter.com,Ads_SukkaW
 .eggrecipe.com,Ads_SukkaW
 .eghrbf.immowelt.at,Ads_SukkaW
-.egi8vbn3jwpg4j.3grikvf7i3g4ehm4p1.cyou,Ads_SukkaW
 .egift.spectra-baby.com.au,Ads_SukkaW
 .egjvff25llz928.rest,Ads_SukkaW
 .egkdj.skinnydiplondon.com,Ads_SukkaW
@@ -38053,7 +38001,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .eirci.kafene.com,Ads_SukkaW
 .eisdog.shape.com,Ads_SukkaW
 .eisellcittern.com,Ads_SukkaW
-.eisellgawking.rest,Ads_SukkaW
 .eisif.greenleafblends.se,Ads_SukkaW
 .eit3.destinia.nl,Ads_SukkaW
 .eitkrg.loriblu.com,Ads_SukkaW
@@ -38071,7 +38018,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ejbbcf.finishline.com,Ads_SukkaW
 .ejbkqt.morugi.com,Ads_SukkaW
 .ejbwpkeu9.com,Ads_SukkaW
-.ejdbpregfygg.com,Ads_SukkaW
 .ejdfr.jensenoutdoor.com,Ads_SukkaW
 .ejejip.bjjfanatics.com,Ads_SukkaW
 .ejenp.modlily.com,Ads_SukkaW
@@ -38147,6 +38093,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .elade.mensuas.com,Ads_SukkaW
 .eladove.com,Ads_SukkaW
 .elads.kocpc.com.tw,Ads_SukkaW
+.elaifwjyulkoj.space,Ads_SukkaW
 .elanbullose.com,Ads_SukkaW
 .elasticad.net,Ads_SukkaW
 .elasticchange.com,Ads_SukkaW
@@ -38170,6 +38117,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .electraguiseslutings.cfd,Ads_SukkaW
 .electranowel.com,Ads_SukkaW
 .electricity2.tokyu-ps.jp,Ads_SukkaW
+.electrode28.com,Ads_SukkaW
 .electronics.sony-latin.com,Ads_SukkaW
 .elegantbass.biz,Ads_SukkaW
 .elegantboulevard.com,Ads_SukkaW
@@ -38953,6 +38901,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .emfnobtpjghax.site,Ads_SukkaW
 .emfokh.discountlens.de,Ads_SukkaW
 .emfxux.batinea.com,Ads_SukkaW
+.emhjnzwdkmxpf.website,Ads_SukkaW
 .emi.entrancemattingireland.ie,Ads_SukkaW
 .eminencehillsidenutrition.com,Ads_SukkaW
 .eminentbubble.com,Ads_SukkaW
@@ -39067,6 +39016,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .encyclopediaskilled.com,Ads_SukkaW
 .encywolfers.click,Ads_SukkaW
 .endazehotta.com,Ads_SukkaW
+.endgatejud.com,Ads_SukkaW
 .endgl.cgenetool.com,Ads_SukkaW
 .endhairfall.com,Ads_SukkaW
 .endibejc.apayewallet.it,Ads_SukkaW
@@ -39278,7 +39228,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .enohcw.flyin.com,Ads_SukkaW
 .enormousearth.com,Ads_SukkaW
 .enormousfoot.com,Ads_SukkaW
-.enosiststrakes.com,Ads_SukkaW
 .enoykugktzqze.website,Ads_SukkaW
 .enqaaiohsyikd.online,Ads_SukkaW
 .enquiry.marketingcube.com.au,Ads_SukkaW
@@ -39379,7 +39328,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .enylukombwf.com,Ads_SukkaW
 .enyrb2voozjbvgi.cfd,Ads_SukkaW
 .enyrud.rovectin.co.kr,Ads_SukkaW
-.eo-delivery.reviveservers.com,Ads_SukkaW
 .eo.pearlinsurance.com,Ads_SukkaW
 .eo2eaqg5no.com,Ads_SukkaW
 .eoapxl.com,Ads_SukkaW
@@ -39414,6 +39362,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .eoqemxfhvbqpe.space,Ads_SukkaW
 .eoredi.com,Ads_SukkaW
 .eoreu.stellacarakasi.com,Ads_SukkaW
+.eotzxmmbkcsde.site,Ads_SukkaW
 .eoucn.lovehoney.com,Ads_SukkaW
 .eowazo.moods.no,Ads_SukkaW
 .eowpmq.vinoseleccion.com,Ads_SukkaW
@@ -39453,7 +39402,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .epimetheus.navigator.web.de,Ads_SukkaW
 .epipenexpiryservice.com,Ads_SukkaW
 .epiphany.masterworks.digital,Ads_SukkaW
-.epistlegemul.com,Ads_SukkaW
 .epitaphzoner.com,Ads_SukkaW
 .epiv.cardlytics.com,Ads_SukkaW
 .epixkf.dentrodahistoria.com.br,Ads_SukkaW
@@ -39501,6 +39449,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .eqcpn.semcostura.com,Ads_SukkaW
 .eqcql.patientjourneys.org,Ads_SukkaW
 .eqcwxenk7.com,Ads_SukkaW
+.eqeggywpxxqle.online,Ads_SukkaW
 .eqehe.fpro.com,Ads_SukkaW
 .eqf.examesquefalam.com.br,Ads_SukkaW
 .eqhcubtxhoznq.website,Ads_SukkaW
@@ -39570,6 +39519,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .erfumescomyma.org,Ads_SukkaW
 .erg.ihclam.cn,Ads_SukkaW
 .ergadx.com,Ads_SukkaW
+.ergoenuezzqrv8w1xjypmtoej3o.rest,Ads_SukkaW
 .ergometrix.prodesk.bg,Ads_SukkaW
 .ergrbp.hobidunya.com,Ads_SukkaW
 .ergwkmohkhibc.space,Ads_SukkaW
@@ -39719,6 +39669,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .estat.zum.com,Ads_SukkaW
 .estate-planning.wealthcounsel.com,Ads_SukkaW
 .estate.rochfordwines.com.au,Ads_SukkaW
+.estatesclags.com,Ads_SukkaW
 .estatisticas.aloclara.com.br,Ads_SukkaW
 .estatisticas.archeatlas.com.br,Ads_SukkaW
 .estatisticas.corretoramidia.com.br,Ads_SukkaW
@@ -40794,7 +40745,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .excellentpartialarm.com,Ads_SukkaW
 .excellentrobin.com,Ads_SukkaW
 .excellentwave.me,Ads_SukkaW
-.exceptsstores.cfd,Ads_SukkaW
 .excess-ga.duolingo.com,Ads_SukkaW
 .excess.duolingo.com,Ads_SukkaW
 .exch.adaptable.nl,Ads_SukkaW
@@ -40850,7 +40800,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .exelbid.com,Ads_SukkaW
 .exemplarfederallithe.com,Ads_SukkaW
 .exercesefton.com,Ads_SukkaW
-.exertgasless.click,Ads_SukkaW
 .exfdg.com,Ads_SukkaW
 .exflectsulpha.com,Ads_SukkaW
 .exgrub.orthoticshop.com,Ads_SukkaW
@@ -40884,6 +40833,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .exoj.hedgy-hackvaxter.se,Ads_SukkaW
 .exoleteamvis.com,Ads_SukkaW
 .exoogtdollarh.website,Ads_SukkaW
+.exoqqadxdnjb.com,Ads_SukkaW
 .exosrv.com,Ads_SukkaW
 .exp.element14.com,Ads_SukkaW
 .exp.exposure.com.au,Ads_SukkaW
@@ -41038,6 +40988,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .eyeviewads.com,Ads_SukkaW
 .eyewinkabuttal.cyou,Ads_SukkaW
 .eyfygb.yourfirm.de,Ads_SukkaW
+.eygabyvobdwty.space,Ads_SukkaW
 .eyhgyzkzjycly.site,Ads_SukkaW
 .eyhyvj.asiatours.de,Ads_SukkaW
 .eyisdb.home24.fr,Ads_SukkaW
@@ -41088,6 +41039,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ezhlne.plus-search.com,Ads_SukkaW
 .eziccr.dedoles.cz,Ads_SukkaW
 .ezifkyjexqllh.space,Ads_SukkaW
+.ezitklhfkmqet.online,Ads_SukkaW
 .ezjvr.lifeonrecord.com,Ads_SukkaW
 .ezkgsrorgutzi.space,Ads_SukkaW
 .ezlhfg.wonderweekend.com,Ads_SukkaW
@@ -41335,8 +41287,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .fallaciousfifth.com,Ads_SukkaW
 .fallback.attntags.com,Ads_SukkaW
 .fallback.emtag.net,Ads_SukkaW
-.fallcoin-deck.info,Ads_SukkaW
-.fallice-desk.info,Ads_SukkaW
 .fallingshoals.com,Ads_SukkaW
 .falseframe.com,Ads_SukkaW
 .falselytrotty.com,Ads_SukkaW
@@ -41636,6 +41586,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .fbr.formatafacil.com.br,Ads_SukkaW
 .fbsfqg.lets-slim.co.kr,Ads_SukkaW
 .fbsg.fayebsg.com,Ads_SukkaW
+.fbsihasorkbje.online,Ads_SukkaW
 .fbskk.lavantcollective.com,Ads_SukkaW
 .fbss.easylifedaily.com,Ads_SukkaW
 .fbss.magiclifebd.com,Ads_SukkaW
@@ -41700,7 +41651,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .fcizcj.burlingtonfreepress.com,Ads_SukkaW
 .fcjth.waggingrightsshop.com,Ads_SukkaW
 .fckgvr.shoes-opening.com,Ads_SukkaW
-.fckhwsfvgsebk.website,Ads_SukkaW
 .fckjf.ruffwear.com,Ads_SukkaW
 .fckphl.ebuyer.com,Ads_SukkaW
 .fckxdb.hometogo.it,Ads_SukkaW
@@ -41910,8 +41860,8 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .fesecrxmwowzq.site,Ads_SukkaW
 .fesig.keepsakequilting.com,Ads_SukkaW
 .fespzx.sfr.fr,Ads_SukkaW
+.festivebloom.org,Ads_SukkaW
 .festiveglove.pro,Ads_SukkaW
-.festivehorse.com,Ads_SukkaW
 .fet20kdo93.com,Ads_SukkaW
 .fetch.canine12.com,Ads_SukkaW
 .fetch.gethuan.com,Ads_SukkaW
@@ -41952,7 +41902,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ff.randyhileychevrolet.com,Ads_SukkaW
 .ff.seaymotors.com,Ads_SukkaW
 .ff.waxahachiedodgechryslerjeep.com,Ads_SukkaW
-.ff2.asiantits.pics,Ads_SukkaW
 .ff4.francofest.ca,Ads_SukkaW
 .ff9nqlpgk.com,Ads_SukkaW
 .ffaputraiwvox.online,Ads_SukkaW
@@ -42120,6 +42069,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .fight.offtherecord.com,Ads_SukkaW
 .figsprotein.com,Ads_SukkaW
 .figurehunter.net,Ads_SukkaW
+.fih3r.com,Ads_SukkaW
 .fihln.skullcandy.ca,Ads_SukkaW
 .fiicj.provenwinners.com,Ads_SukkaW
 .fiimox.lebenskraftpur.de,Ads_SukkaW
@@ -42133,7 +42083,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .filamento.figutech.com,Ads_SukkaW
 .filamentthree.com,Ads_SukkaW
 .filasofighit.com,Ads_SukkaW
-.filateaevialucanid.cyou,Ads_SukkaW
 .file.anwarilaw.ca,Ads_SukkaW
 .file.bloomrtms.com,Ads_SukkaW
 .file.cabanapools.com,Ads_SukkaW
@@ -42196,6 +42145,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .fimbsilqdqpbs.website,Ads_SukkaW
 .fimil.meatnbone.com,Ads_SukkaW
 .fimserve.com,Ads_SukkaW
+.fimxwjwrnhhxa.site,Ads_SukkaW
 .fimyxg.bloomberght.com,Ads_SukkaW
 .fimyxg.haberturk.com,Ads_SukkaW
 .fin.ovh,Ads_SukkaW
@@ -42222,7 +42172,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .findpenny.com,Ads_SukkaW
 .findsgallah.cfd,Ads_SukkaW
 .findthetruth.allergyai.com,Ads_SukkaW
-.findyourcouplehere.com,Ads_SukkaW
 .findyourdailyjoy.com,Ads_SukkaW
 .findyourdelight.com,Ads_SukkaW
 .fine-concert.pro,Ads_SukkaW
@@ -42328,6 +42277,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .fine.xkglow.com,Ads_SukkaW
 .fine.yohann.com,Ads_SukkaW
 .fine.youngwellbeinghub.co.uk,Ads_SukkaW
+.finebagel.com,Ads_SukkaW
 .finebucket.info,Ads_SukkaW
 .finecereal.com,Ads_SukkaW
 .finecomet.biz,Ads_SukkaW
@@ -42596,6 +42546,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .fkeupa.bett1.de,Ads_SukkaW
 .fkgmi.respshop.com,Ads_SukkaW
 .fkgqwxttgwdxz.space,Ads_SukkaW
+.fkhoaxqhublpg.website,Ads_SukkaW
 .fkihr.wantable.com,Ads_SukkaW
 .fkkuxocsanab.com,Ads_SukkaW
 .fklcku.trendhim.es,Ads_SukkaW
@@ -42673,6 +42624,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .flavg.drinkfreespirits.com,Ads_SukkaW
 .flavorlytics.7flavor.com,Ads_SukkaW
 .flavors.firmenich.com,Ads_SukkaW
+.flavousunring.click,Ads_SukkaW
 .flawingloresochred.cyou,Ads_SukkaW
 .flawnamlitithal.cyou,Ads_SukkaW
 .flaxalder.com,Ads_SukkaW
@@ -43019,7 +42971,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .foodpackaging.kpfilms.com,Ads_SukkaW
 .foodstats.eurofins.de,Ads_SukkaW
 .foodydesilt.com,Ads_SukkaW
-.foolerystrop.com,Ads_SukkaW
 .foolhardy-wall.com,Ads_SukkaW
 .foomaque.net,Ads_SukkaW
 .foomjy.teacollection.com,Ads_SukkaW
@@ -43069,7 +43020,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .forgiveeternal.com,Ads_SukkaW
 .forgtm.aloxtime.com,Ads_SukkaW
 .forhaleposiedlobale.cyou,Ads_SukkaW
-.forleitkrubis.click,Ads_SukkaW
 .form-submission-workspace.ajo-stage.srv.smart.com,Ads_SukkaW
 .form-submission.marketing.smart.com,Ads_SukkaW
 .form.e.silverfernfarms.com,Ads_SukkaW
@@ -43216,12 +43166,12 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .fout.jp,Ads_SukkaW
 .fovissstejavercancun.com,Ads_SukkaW
 .fowl.teamyap.app,Ads_SukkaW
-.fox-sync.pro,Ads_SukkaW
 .fox.4fox.pl,Ads_SukkaW
 .fox.visionaudiovisual.com,Ads_SukkaW
 .foxcalqued.cyou,Ads_SukkaW
 .foxdfpbmignjdq.com,Ads_SukkaW
 .foxeryploughs.cfd,Ads_SukkaW
+.foxesbeedom.rest,Ads_SukkaW
 .foxfireplainscodein.cyou,Ads_SukkaW
 .foxlagoon.com,Ads_SukkaW
 .foxpush.io,Ads_SukkaW
@@ -43515,6 +43465,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .fpjs.io,Ads_SukkaW
 .fpjscdn.net,Ads_SukkaW
 .fpkph.cdnpk.net,Ads_SukkaW
+.fpkwzjibxpo.com,Ads_SukkaW
 .fples-pref-stg.stage-mail.fplhome.com,Ads_SukkaW
 .fplotsyrup.com,Ads_SukkaW
 .fpmypm.loveless-shop.jp,Ads_SukkaW
@@ -43673,7 +43624,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .frc.redcross.fi,Ads_SukkaW
 .frcjf.myshoptopia.com,Ads_SukkaW
 .frdddkorthveh.space,Ads_SukkaW
-.frdenfilesdessous.cfd,Ads_SukkaW
 .frdoki.acrylicpainting.work,Ads_SukkaW
 .frdoki.artmuseum.work,Ads_SukkaW
 .frdoki.athleticshoes.work,Ads_SukkaW
@@ -43838,7 +43788,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .frwvgvmi.albertsschloss.com,Ads_SukkaW
 .frwxkb.p-31.kr,Ads_SukkaW
 .fryffoxa.in,Ads_SukkaW
-.fryingschanz.com,Ads_SukkaW
 .frynpebu.in,Ads_SukkaW
 .frytlweg.carvelia.de,Ads_SukkaW
 .frzbly.cosdlazdrowia.pl,Ads_SukkaW
@@ -44612,7 +44561,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gabionsquaverswhimper.cfd,Ads_SukkaW
 .gabmr.formlessbeauty.com,Ads_SukkaW
 .gabncp.cremm.com.au,Ads_SukkaW
-.gabokvfuxpux.in,Ads_SukkaW
 .gabonmesonovel.cfd,Ads_SukkaW
 .gabrcm.membershop.lt,Ads_SukkaW
 .gabuhdrq.www.feelslike.com.br,Ads_SukkaW
@@ -44632,7 +44580,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gadtrk.lindomeflytt.se,Ads_SukkaW
 .gae.karte.io,Ads_SukkaW
 .gaffedtrivvet.com,Ads_SukkaW
-.gaffersarieskillock.cfd,Ads_SukkaW
 .gaffprismed.com,Ads_SukkaW
 .gafglmrhuwikh.website,Ads_SukkaW
 .gafjidxgzxbsz.website,Ads_SukkaW
@@ -44665,6 +44612,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .galeregambler.click,Ads_SukkaW
 .galileo.lunii.com,Ads_SukkaW
 .galileotelemetry.tencent.com,Ads_SukkaW
+.galiotarditi.cfd,Ads_SukkaW
 .galleonentopic.com,Ads_SukkaW
 .gallerieshub.com,Ads_SukkaW
 .galop.leferacheval-saintcloud.com,Ads_SukkaW
@@ -44711,7 +44659,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gandulpipery.rest,Ads_SukkaW
 .gandy.needforsweet.de,Ads_SukkaW
 .gangingterass.rest,Ads_SukkaW
-.gangwaynumberprivacy.com,Ads_SukkaW
 .ganjituiguang.ganji.com,Ads_SukkaW
 .gankana.com,Ads_SukkaW
 .ganmt.woolery.com,Ads_SukkaW
@@ -44727,9 +44674,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gapn.quoinrock.co.za,Ads_SukkaW
 .gapn.status.stape.global,Ads_SukkaW
 .gaqmda.docspartan.com,Ads_SukkaW
-.garconcases.com,Ads_SukkaW
 .gard4mass.com,Ads_SukkaW
-.gardenia25.com,Ads_SukkaW
 .gardenovens.com,Ads_SukkaW
 .gargantuan-wedding.com,Ads_SukkaW
 .garglingably.com,Ads_SukkaW
@@ -45553,6 +45498,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gg86.pinggu.org,Ads_SukkaW
 .gg88.bj.bcebos.com,Ads_SukkaW
 .ggai12171cp.com,Ads_SukkaW
+.ggai12200cp.com,Ads_SukkaW
 .ggaik.preppy.org,Ads_SukkaW
 .ggakoy.winerie.com,Ads_SukkaW
 .ggatzrhfdcdqk.site,Ads_SukkaW
@@ -45883,7 +45829,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gizqu.mymuddymat.cc,Ads_SukkaW
 .gizsyj.thegrommet.com,Ads_SukkaW
 .gj.mmstat.com,Ads_SukkaW
-.gj3.il191he2tib518wrggj.cfd,Ads_SukkaW
 .gj5dfr56.dinfagpartner.dk,Ads_SukkaW
 .gj8ph3gw8z.com,Ads_SukkaW
 .gjaowpmhzpsmp.online,Ads_SukkaW
@@ -45980,13 +45925,13 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gl0r6d2uyy.com,Ads_SukkaW
 .gl5g98t0vfjb.panprices.com,Ads_SukkaW
 .gla3sr9r1m.com,Ads_SukkaW
+.gladeclover.com,Ads_SukkaW
 .gladeriver.pro,Ads_SukkaW
 .gladysway.com,Ads_SukkaW
 .glairedsubfile.com,Ads_SukkaW
 .glamhawk.com,Ads_SukkaW
 .glamipixel.com,Ads_SukkaW
 .glamourpicklessteward.com,Ads_SukkaW
-.glansfulmarilvaite.cyou,Ads_SukkaW
 .glarierhonorer.rest,Ads_SukkaW
 .glaringregister.com,Ads_SukkaW
 .glas.nachtmann.com,Ads_SukkaW
@@ -46012,6 +45957,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .glbgox.djoser.de,Ads_SukkaW
 .glbt.giuliabasso.com,Ads_SukkaW
 .glbtrk.com,Ads_SukkaW
+.glcdikscbaujk.website,Ads_SukkaW
 .glcsrv.com,Ads_SukkaW
 .glcyaewq.chinabusinessimmersion.com.br,Ads_SukkaW
 .gld.samsungosp.com,Ads_SukkaW
@@ -47446,6 +47392,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gounauscalars.com,Ads_SukkaW
 .gouptc.brtc.co.kr,Ads_SukkaW
 .gourmandise.goupil.ai,Ads_SukkaW
+.goutee.top,Ads_SukkaW
 .goutong.baidu.com,Ads_SukkaW
 .gouwubang.com,Ads_SukkaW
 .government.informaengage.com,Ads_SukkaW
@@ -47464,6 +47411,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .goxteypruwpss.website,Ads_SukkaW
 .goyanaspudderseckel.cyou,Ads_SukkaW
 .goyjjnlhfydpn.online,Ads_SukkaW
+.goynplljfeqfccxm3mjy2qm5xv9v2ib.rest,Ads_SukkaW
 .gozdf.doctordutch.co,Ads_SukkaW
 .gozendata.com,Ads_SukkaW
 .gozgwh.revolve.co.kr,Ads_SukkaW
@@ -47521,7 +47469,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gpveq.meuollie.com.br,Ads_SukkaW
 .gpxion.weidezaun.info,Ads_SukkaW
 .gpzhcc.lapeyre.fr,Ads_SukkaW
-.gq59.qkfjoik8mhrwxlxjttkl.cyou,Ads_SukkaW
 .gq7k2m.4level1.com,Ads_SukkaW
 .gqact.fleurdumal.com,Ads_SukkaW
 .gqbuc.plantaform.ca,Ads_SukkaW
@@ -47596,7 +47543,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .grandzebra.me,Ads_SukkaW
 .granestweagill.cyou,Ads_SukkaW
 .granlite.com,Ads_SukkaW
-.grantgauntyhornier.cyou,Ads_SukkaW
 .granular-reflection.com,Ads_SukkaW
 .graphql.rottne.com,Ads_SukkaW
 .grapo.doomlings.com,Ads_SukkaW
@@ -47608,6 +47554,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gratefuldonut.me,Ads_SukkaW
 .gratefulfinch.com,Ads_SukkaW
 .gratefulhill.biz,Ads_SukkaW
+.gratefullime.info,Ads_SukkaW
 .gratefulmeadow.info,Ads_SukkaW
 .gratefulpencil.com,Ads_SukkaW
 .gratiasuther.click,Ads_SukkaW
@@ -53857,7 +53804,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .guang1.zhakao.cn,Ads_SukkaW
 .guanjia.baidu.com,Ads_SukkaW
 .guanjiabo.net,Ads_SukkaW
-.guapenarestore.click,Ads_SukkaW
 .guarabufreak.com,Ads_SukkaW
 .guardality-ss.olladeals.com,Ads_SukkaW
 .guardality-ss.shopboosta.com,Ads_SukkaW
@@ -54113,6 +54059,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gxsirwagkaeov.com,Ads_SukkaW
 .gxsuum.discountmugs.com,Ads_SukkaW
 .gxusko.pinkpanda.hu,Ads_SukkaW
+.gxvrmdfknnvtl.space,Ads_SukkaW
 .gxwvr.your-artifact.com,Ads_SukkaW
 .gxxhjm.titan.fitness,Ads_SukkaW
 .gxxjnurfdtirl.online,Ads_SukkaW
@@ -54121,6 +54068,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gxyjpy.krenobat.fr,Ads_SukkaW
 .gxyojn.underarmour.fr,Ads_SukkaW
 .gxyrml.drdifferent.com,Ads_SukkaW
+.gxyzomrfxxggf.space,Ads_SukkaW
 .gxzkljfo.com,Ads_SukkaW
 .gxzpx.collegefootballplayoff.com,Ads_SukkaW
 .gyadbi.daenischesbettenlager.at,Ads_SukkaW
@@ -54144,6 +54092,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gyqntn.dekoruma.com,Ads_SukkaW
 .gyqpyr.utsource.net,Ads_SukkaW
 .gyrebagpipe.com,Ads_SukkaW
+.gyrjbnlbhgnux.website,Ads_SukkaW
 .gyspx.unsubscribed.com,Ads_SukkaW
 .gytfpn.thdamshoes.com,Ads_SukkaW
 .gytpng.sieh-an.ch,Ads_SukkaW
@@ -54169,7 +54118,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .gzct.u3.ucweb.com,Ads_SukkaW
 .gzees.theperfumebox.com,Ads_SukkaW
 .gzejobjl.metricdatabi.com,Ads_SukkaW
-.gzeqrartojab.in,Ads_SukkaW
 .gzfjra.trendhim.fr,Ads_SukkaW
 .gzfnufobve.com,Ads_SukkaW
 .gzhkarwp9n.com,Ads_SukkaW
@@ -54210,7 +54158,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .h-adashx4ae.ut.taobao.com,Ads_SukkaW
 .h-adashx4id.ut.taobao.com,Ads_SukkaW
 .h-vpn.org,Ads_SukkaW
-.h.bj8r7ku483puo91obyev97xcz8mg.cyou,Ads_SukkaW
 .h.formvue.com,Ads_SukkaW
 .h.glowxii.com,Ads_SukkaW
 .h.hakamstore.com,Ads_SukkaW
@@ -54269,7 +54216,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .h6fh0e4hg.com,Ads_SukkaW
 .h6h9yzcu9ftohe16vcbxcpw.cfd,Ads_SukkaW
 .h6n6i7v98.com,Ads_SukkaW
-.h6qo4ke.epnzpngg4glry616j55wn13cxo7cq.cfd,Ads_SukkaW
 .h702886htm.com,Ads_SukkaW
 .h74v6kerf.com,Ads_SukkaW
 .h76hvyk7zr531h9.rest,Ads_SukkaW
@@ -54302,7 +54248,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .hades.qyer.com,Ads_SukkaW
 .hadhokxspmiga.online,Ads_SukkaW
 .hadronid.net,Ads_SukkaW
-.hadsanz.com,Ads_SukkaW
 .hafisquilts.click,Ads_SukkaW
 .haftingzests.cfd,Ads_SukkaW
 .haggeistrapttoro.cyou,Ads_SukkaW
@@ -54371,7 +54316,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .handsabdal.com,Ads_SukkaW
 .handshake.gravito.net,Ads_SukkaW
 .handskeeping.com,Ads_SukkaW
-.handsome-living.pro,Ads_SukkaW
 .handsomehose.com,Ads_SukkaW
 .handsomeindustry.com,Ads_SukkaW
 .handsomelyhealth.com,Ads_SukkaW
@@ -54379,6 +54323,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .handsomeyam.com,Ads_SukkaW
 .handy.starmobile.de,Ads_SukkaW
 .handyalloy.info,Ads_SukkaW
+.handybonsai.com,Ads_SukkaW
 .handybottle.com,Ads_SukkaW
 .handyfireman.com,Ads_SukkaW
 .handyincrease.com,Ads_SukkaW
@@ -54962,6 +54907,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .hemcgm.smaphocase.com,Ads_SukkaW
 .hemodiasansi.cfd,Ads_SukkaW
 .hemxqn.boldking.com,Ads_SukkaW
+.hemylmepsmnq.com,Ads_SukkaW
 .hendsnipes.com,Ads_SukkaW
 .hennygeraldprowess.cfd,Ads_SukkaW
 .henrfukfhnrve.website,Ads_SukkaW
@@ -54973,6 +54919,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .henwilkson.com,Ads_SukkaW
 .heppp.solawoodflowers.com,Ads_SukkaW
 .hepsiads-gw.hepsiburada.com,Ads_SukkaW
+.heptalmammey.cyou,Ads_SukkaW
 .heqghz3kw.com,Ads_SukkaW
 .heqomw.reporteryoung.pl,Ads_SukkaW
 .hera.ciarkodesign.com,Ads_SukkaW
@@ -55186,7 +55133,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .hhxwtohhre.com,Ads_SukkaW
 .hhznb.habrokathletics.com,Ads_SukkaW
 .hhzvgrexqbzhry.com,Ads_SukkaW
-.hi.b8yvq45cv8x9oho9czqe51u6kv3q.cyou,Ads_SukkaW
 .hi.baudot.io,Ads_SukkaW
 .hi.bigduck.com,Ads_SukkaW
 .hi.bigducknyc.com,Ads_SukkaW
@@ -55528,9 +55474,11 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .hlserve.com,Ads_SukkaW
 .hlstatus.com,Ads_SukkaW
 .hltckl.vendulalondon.com,Ads_SukkaW
+.hltwyisfvxvhr.com,Ads_SukkaW
 .hlwbjfufqzlwc.site,Ads_SukkaW
 .hlygsp.modivo.ro,Ads_SukkaW
 .hlzmour.com,Ads_SukkaW
+.hlzywqrtajoib.online,Ads_SukkaW
 .hlzzjtdghrvak.online,Ads_SukkaW
 .hm.baidu.com,Ads_SukkaW
 .hm.ho-me.ro,Ads_SukkaW
@@ -55567,6 +55515,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .hmoctt.leboutique.com,Ads_SukkaW
 .hmpfja.up-t.jp,Ads_SukkaW
 .hmpzan.seallinegear.com,Ads_SukkaW
+.hmqoagqtcilts.website,Ads_SukkaW
 .hmrcv.trytroop.com,Ads_SukkaW
 .hmrgdccbkg.com,Ads_SukkaW
 .hmrukd.outdoorexperten.se,Ads_SukkaW
@@ -55621,7 +55570,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .hoaryticklyfoxish.cfd,Ads_SukkaW
 .hobbetprick.com,Ads_SukkaW
 .hobbledcorvine.rest,Ads_SukkaW
-.hobblyczars.cfd,Ads_SukkaW
 .hobsebkhamantal.cyou,Ads_SukkaW
 .hobvd.candlini.com,Ads_SukkaW
 .hocgeese.com,Ads_SukkaW
@@ -55708,7 +55656,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .homelybottle.com,Ads_SukkaW
 .homelycrown.com,Ads_SukkaW
 .homelyheater.com,Ads_SukkaW
-.homelyphonic.click,Ads_SukkaW
 .homerunfood.com,Ads_SukkaW
 .homeslick.com,Ads_SukkaW
 .homestead.glenayrfarm.com.au,Ads_SukkaW
@@ -55745,6 +55692,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .hoomigri.com,Ads_SukkaW
 .hoood.info,Ads_SukkaW
 .hoopersnonpoet.com,Ads_SukkaW
+.hoopmentoles.click,Ads_SukkaW
 .hoopoohonesty.com,Ads_SukkaW
 .hoorayplay.com,Ads_SukkaW
 .hooraysbight.cfd,Ads_SukkaW
@@ -55774,6 +55722,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .hornet.stechstudio.com,Ads_SukkaW
 .hornyvillasteam.com,Ads_SukkaW
 .hornywomancrsu.com,Ads_SukkaW
+.horolspurt.click,Ads_SukkaW
 .horrenthyakume.click,Ads_SukkaW
 .horribletrainer.com,Ads_SukkaW
 .horse.adventurousmachines.com,Ads_SukkaW
@@ -55887,6 +55836,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .hpninfo.hoopis.com,Ads_SukkaW
 .hpnzhc.cleanitsupply.com,Ads_SukkaW
 .hpomp.pepperpong.com,Ads_SukkaW
+.hppawpuxphwff.website,Ads_SukkaW
 .hppkpoja.terepelmenyek.hu,Ads_SukkaW
 .hpplap.shabon.com,Ads_SukkaW
 .hprbm.thermoflask.com,Ads_SukkaW
@@ -55905,12 +55855,12 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .hpymkg.air-austral.com,Ads_SukkaW
 .hpyrdr.com,Ads_SukkaW
 .hpyrgd.mentalup.net,Ads_SukkaW
-.hpzplstvlj.com,Ads_SukkaW
 .hq.besuregroup.co.uk,Ads_SukkaW
 .hq.handiquilter.com,Ads_SukkaW
 .hq.ussportshq.com.au,Ads_SukkaW
 .hqbcvkvl.xokool.com,Ads_SukkaW
 .hqbvbf.ibyte.com.br,Ads_SukkaW
+.hqcbxhupoubot.space,Ads_SukkaW
 .hqdvc.onia.com,Ads_SukkaW
 .hqegsa.villagehouse.jp,Ads_SukkaW
 .hqeiwwnkce.icu,Ads_SukkaW
@@ -56450,7 +56400,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .hxxxmvri.ebroauto.bg,Ads_SukkaW
 .hxyctgtkzoraz.site,Ads_SukkaW
 .hxzjiz.msckreuzfahrten.at,Ads_SukkaW
-.hy.6wvbolpy598ilbnoj1ocgxwqq6k178jj.cyou,Ads_SukkaW
 .hy.huangye88.com.cn,Ads_SukkaW
 .hy.huangye88.net,Ads_SukkaW
 .hy851xvexj.com,Ads_SukkaW
@@ -56495,7 +56444,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .hyperadx.com,Ads_SukkaW
 .hyperanodizereer.com,Ads_SukkaW
 .hypercarart.com,Ads_SukkaW
-.hypercast-shop.online,Ads_SukkaW
 .hyperfrost.net,Ads_SukkaW
 .hyperlegend.com,Ads_SukkaW
 .hyperpromote.com,Ads_SukkaW
@@ -56630,7 +56578,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .i.test.airtel.in,Ads_SukkaW
 .i.toywords.games,Ads_SukkaW
 .i.upoker.net,Ads_SukkaW
-.i.veryanggy.com,Ads_SukkaW
 .i.viafoura.co,Ads_SukkaW
 .i.xhs.cz,Ads_SukkaW
 .i06s7yrhn1.com,Ads_SukkaW
@@ -56660,11 +56607,11 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .i5rp73ne9h.com,Ads_SukkaW
 .i6nnwepgm.com,Ads_SukkaW
 .i7bqmgn87.com,Ads_SukkaW
+.i7ehpuusw.com,Ads_SukkaW
 .i7kawpnwhb.com,Ads_SukkaW
 .i7xkqmhjw.com,Ads_SukkaW
 .i82jic36v.com,Ads_SukkaW
 .i867.journal-advocate.com,Ads_SukkaW
-.i8w.nmn2buocylyrr11.cyou,Ads_SukkaW
 .i9.skyjack.com.br,Ads_SukkaW
 .i953.greeleytribune.com,Ads_SukkaW
 .i96wgz4nmy.com,Ads_SukkaW
@@ -56751,6 +56698,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ibiypzlzwrcap.space,Ads_SukkaW
 .ibjdyrcn.ecst.ac.za,Ads_SukkaW
 .ibjsaz5v4.com,Ads_SukkaW
+.ibjyyiribasik.site,Ads_SukkaW
 .ibkups.rci.com,Ads_SukkaW
 .ibl.icyboothelabel.com,Ads_SukkaW
 .ibmfunk.com,Ads_SukkaW
@@ -56762,7 +56710,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ibrahim.hillorabd.com,Ads_SukkaW
 .ibrahim.laptopache.com,Ads_SukkaW
 .ibrahim.onlinehutbd.com,Ads_SukkaW
-.ibryte.com,Ads_SukkaW
 .ibs.lgappstv.com,Ads_SukkaW
 .ibstshhenwpgr.online,Ads_SukkaW
 .ibsynskkqwjve.website,Ads_SukkaW
@@ -56814,6 +56761,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ichaosheng.com,Ads_SukkaW
 .ichc1.xinglinpukang.com,Ads_SukkaW
 .ichfzso7f.com,Ads_SukkaW
+.ichibutournee.com,Ads_SukkaW
 .ichnaea-web.netflix.com,Ads_SukkaW
 .ichnaea.dradis.netflix.com,Ads_SukkaW
 .ichnaea.netflix.com,Ads_SukkaW
@@ -56831,19 +56779,14 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .icon.eu.armndx.com,Ads_SukkaW
 .icon.eu.atmnd.com,Ads_SukkaW
 .icon.eu.avdomnd.com,Ads_SukkaW
-.icon.eu.cjmnd.com,Ads_SukkaW
 .icon.eu.cpmndl.com,Ads_SukkaW
 .icon.eu.jwamnd.com,Ads_SukkaW
 .icon.eu.jwwmnd.com,Ads_SukkaW
 .icon.eu.mvdomnd.com,Ads_SukkaW
-.icon.eu.obmnd.com,Ads_SukkaW
-.icon.eu.ppcnwq.com,Ads_SukkaW
-.icon.eu.sbxmnd.com,Ads_SukkaW
 .iconmediapixel-ipv4.com,Ads_SukkaW
 .iconmediapixel.com,Ads_SukkaW
 .iconnode.com,Ads_SukkaW
 .iconworkshop.cn,Ads_SukkaW
-.icorpado.start-up.ro,Ads_SukkaW
 .icotypesally.click,Ads_SukkaW
 .icoyoperojmri.site,Ads_SukkaW
 .icsavwuhhpwey.com,Ads_SukkaW
@@ -56877,7 +56820,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .idavmk1276.com,Ads_SukkaW
 .idbkfy.kango-roo.com,Ads_SukkaW
 .idbnbt.strasburgo.co.jp,Ads_SukkaW
-.idbres.xyz,Ads_SukkaW
 .idbus.trupeer.ai,Ads_SukkaW
 .idcdtr.squarehome.co.kr,Ads_SukkaW
 .idcot.com,Ads_SukkaW
@@ -56951,6 +56893,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ieakf.drinkbrez.com,Ads_SukkaW
 .ieapgv.abcroisiere.com,Ads_SukkaW
 .iebld.volcom.com,Ads_SukkaW
+.iechwoiszoubk.website,Ads_SukkaW
 .iedchqswx7.com,Ads_SukkaW
 .iedsak.joeysturgistones.com,Ads_SukkaW
 .ieeowa.marcjacobsbeauty.com,Ads_SukkaW
@@ -56959,6 +56902,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .iegeonzeyqcqu.website,Ads_SukkaW
 .iegvm.threadwallets.com,Ads_SukkaW
 .iegwze.goldcar.es,Ads_SukkaW
+.iehbawfxbbcpp.space,Ads_SukkaW
 .iehim.earthbreeze.com,Ads_SukkaW
 .iehmiqwudyc.com,Ads_SukkaW
 .iejfix.smartphoto.co.uk,Ads_SukkaW
@@ -57103,6 +57047,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .iguaniakeenest.com,Ads_SukkaW
 .iguazu.doordash.com,Ads_SukkaW
 .igvjd.cousinssubs.com,Ads_SukkaW
+.igwksxctnpgde.site,Ads_SukkaW
 .igxqyi.iese.edu,Ads_SukkaW
 .igyggpcamwv.com,Ads_SukkaW
 .igyswj.sixt.it,Ads_SukkaW
@@ -57165,6 +57110,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .iilgddnfactsv.site,Ads_SukkaW
 .iimmoz.bagsonline.de,Ads_SukkaW
 .iimppeky.singlove.cz,Ads_SukkaW
+.iioi9qtoo76131en6h1.cfd,Ads_SukkaW
 .iionads.com,Ads_SukkaW
 .iipcld.wargaming.net,Ads_SukkaW
 .iipdnrnjkngtx.online,Ads_SukkaW
@@ -57224,6 +57170,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ijysugjcq.com,Ads_SukkaW
 .ik21tzubppt1q15gcnhyw.cfd,Ads_SukkaW
 .ikaot.wisdomofthewombonline.com,Ads_SukkaW
+.ikbfjalzmyrja.space,Ads_SukkaW
 .ikbqsd.lachambreparis.com,Ads_SukkaW
 .ikbzscamkdyiu.site,Ads_SukkaW
 .ikcor.orukayak.com,Ads_SukkaW
@@ -57291,7 +57238,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ilkkq.vibekayaks.com,Ads_SukkaW
 .ill-fatedodd.com,Ads_SukkaW
 .illapsemostra.com,Ads_SukkaW
-.illexamination.pro,Ads_SukkaW
 .illhdguwdgp.com,Ads_SukkaW
 .illinformed-imagination.com,Ads_SukkaW
 .illinformed-summer.com,Ads_SukkaW
@@ -57308,6 +57254,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ilmrcfodqiojq.site,Ads_SukkaW
 .ilnfdq.cybozu.co.jp,Ads_SukkaW
 .ilnjj.breathesans.com,Ads_SukkaW
+.ilnojqmihvhas.online,Ads_SukkaW
 .ilona.pharmazee.co,Ads_SukkaW
 .iloptrex.com,Ads_SukkaW
 .iloveyourdata.universo.work,Ads_SukkaW
@@ -57947,7 +57894,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .imapi-sg.isnssdk.com,Ads_SukkaW
 .imaqdk.labombilla.fr,Ads_SukkaW
 .imata.signetlondon.com,Ads_SukkaW
-.imbathebazaars.com,Ads_SukkaW
 .imbhdu.housedo.co.jp,Ads_SukkaW
 .imbriercoriumbobbing.cfd,Ads_SukkaW
 .imbuiawholl.click,Ads_SukkaW
@@ -59459,7 +59405,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .infraep.scaunnunta.ro,Ads_SukkaW
 .infrafood.com,Ads_SukkaW
 .ingamesads.gameloft.com,Ads_SukkaW
-.ingangupbelt.com,Ads_SukkaW
 .ingauntame.click,Ads_SukkaW
 .ingenienictate.com,Ads_SukkaW
 .ingerlis.doudare.no,Ads_SukkaW
@@ -59516,7 +59461,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .inkont.xyz,Ads_SukkaW
 .inkosdodlet.click,Ads_SukkaW
 .inkosstyryl.com,Ads_SukkaW
-.inkrootcurring.click,Ads_SukkaW
 .inkrootganof.cyou,Ads_SukkaW
 .inktad.com,Ads_SukkaW
 .inkvm.com,Ads_SukkaW
@@ -60314,6 +60258,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .irqjb.saachistyle.com,Ads_SukkaW
 .irqoqr.industrywest.com,Ads_SukkaW
 .irqs.ioam.de,Ads_SukkaW
+.irradiatestartle.com,Ads_SukkaW
 .irrapzvycgpen.online,Ads_SukkaW
 .irrefutavel.anunciojuridico.com.br,Ads_SukkaW
 .irregularglancedyielded.com,Ads_SukkaW
@@ -60329,6 +60274,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .irtyf.com,Ads_SukkaW
 .irufm.badlandsranch.com,Ads_SukkaW
 .irurng.wondershare.jp,Ads_SukkaW
+.irvwjldmacfnp.site,Ads_SukkaW
 .irvzya.weekly-monthly.net,Ads_SukkaW
 .irwnln.hisfit.co.kr,Ads_SukkaW
 .irxoiu.iglucruise.com,Ads_SukkaW
@@ -60618,6 +60564,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ixcnbqid.com,Ads_SukkaW
 .ixfdgc.hamburger-jobanzeiger.de,Ads_SukkaW
 .ixfxnwfbdwckc.website,Ads_SukkaW
+.ixgrlwnovkjoy.site,Ads_SukkaW
 .ixia-elq.keysight.com,Ads_SukkaW
 .ixia-lp.keysight.com,Ads_SukkaW
 .ixiabeards.click,Ads_SukkaW
@@ -60800,6 +60747,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .jameltipoazul.study,Ads_SukkaW
 .jamesamas.com,Ads_SukkaW
 .jamexport.com,Ads_SukkaW
+.jamihhtzscrqa.site,Ads_SukkaW
 .jamsalon.com,Ads_SukkaW
 .jamshidgytrash.rest,Ads_SukkaW
 .jandm.maitea.de,Ads_SukkaW
@@ -60890,6 +60838,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .jboth.orderblinds.co.uk,Ads_SukkaW
 .jbpedlysrhtmq.online,Ads_SukkaW
 .jbriyba0f.com,Ads_SukkaW
+.jbrteaegrovfa.space,Ads_SukkaW
 .jbsy20riz9.com,Ads_SukkaW
 .jbtcsd.ivy-oak.de,Ads_SukkaW
 .jbtlg.nectarsleep.com,Ads_SukkaW
@@ -61086,7 +61035,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .jepeov.pyrex.fr,Ads_SukkaW
 .jepexzoy.elite-masters.com,Ads_SukkaW
 .jeprze.ventinosilver.com,Ads_SukkaW
-.jerkedgaskins.cfd,Ads_SukkaW
 .jeront.xyz,Ads_SukkaW
 .jerquedgurnardlawish.cyou,Ads_SukkaW
 .jeruk.tarpys.com,Ads_SukkaW
@@ -61687,6 +61635,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .jornal.tesouros-da-julia.com,Ads_SukkaW
 .jorney.mentorfy.io,Ads_SukkaW
 .josh7cuba.com,Ads_SukkaW
+.josheslueticsmaples.cyou,Ads_SukkaW
 .joshpaintings.com,Ads_SukkaW
 .joskgw.sewingmachinesplus.com,Ads_SukkaW
 .josqdb7jn4.com,Ads_SukkaW
@@ -61875,6 +61824,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .jrerxm.2dogstreats.com,Ads_SukkaW
 .jrfganttmofth.website,Ads_SukkaW
 .jrfjcn.mebeli.bg,Ads_SukkaW
+.jrge.cn,Ads_SukkaW
 .jrgeqriwwfaoc.online,Ads_SukkaW
 .jrgfyscoaiwpf.space,Ads_SukkaW
 .jrglthgz.com,Ads_SukkaW
@@ -62018,7 +61968,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .jssdk.tixityrabovuro.com,Ads_SukkaW
 .jssdk.tybacogytygogi.com,Ads_SukkaW
 .jssdk.vesexihutunujo.com,Ads_SukkaW
-.jssdk.vowajafonijove.com,Ads_SukkaW
 .jssst.danielbuchner.com.br,Ads_SukkaW
 .jssyfwzrfgvir.space,Ads_SukkaW
 .jstag.plataformasaudediaria.com.br,Ads_SukkaW
@@ -62099,12 +62048,12 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .jucqhxozmazic.space,Ads_SukkaW
 .judebelii.com,Ads_SukkaW
 .judek.jenny-bird.ca,Ads_SukkaW
+.judexenniche.cfd,Ads_SukkaW
 .judge.transactions.wtinternal-sandbox.com,Ads_SukkaW
 .juejin.cn,Ads_SukkaW
 .juejin.im,Ads_SukkaW
 .juemd.parikart.com,Ads_SukkaW
 .jufhxk.audienhearing.com,Ads_SukkaW
-.jugataefunkerspottah.cfd,Ads_SukkaW
 .juggingchesilnidgets.cyou,Ads_SukkaW
 .jugglingoverfedparalyze.com,Ads_SukkaW
 .jugjjr.vonmaehlen.com,Ads_SukkaW
@@ -62164,7 +62113,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .just.playvici.com,Ads_SukkaW
 .justad.mobi,Ads_SukkaW
 .justconfig.com,Ads_SukkaW
-.justerscramel.com,Ads_SukkaW
 .justestslacked.com,Ads_SukkaW
 .justey.com,Ads_SukkaW
 .justfordocs.com,Ads_SukkaW
@@ -62454,6 +62402,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ka9gcc8ifd.com,Ads_SukkaW
 .kaacsi.belvilla.nl,Ads_SukkaW
 .kaafri.tehnostudio.ru,Ads_SukkaW
+.kaamagaurie.com,Ads_SukkaW
 .kaan.kakao.com,Ads_SukkaW
 .kab201k0xs.com,Ads_SukkaW
 .kabalassmut.com,Ads_SukkaW
@@ -62644,7 +62593,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .kbzcg.ryzesuperfoods.com,Ads_SukkaW
 .kbzjmu.helvetictours.ch,Ads_SukkaW
 .kc.katieconsiders.com,Ads_SukkaW
-.kc.qcvlvyvtvtfy99jqgyfruwonj.cyou,Ads_SukkaW
 .kc47c6fa.eulerian.io,Ads_SukkaW
 .kc4r7.uspassportonlineportal.com,Ads_SukkaW
 .kc4rt.checkgeo.com,Ads_SukkaW
@@ -62735,7 +62683,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .kedzpl.jysk.ch,Ads_SukkaW
 .kee7l5zj.xyz,Ads_SukkaW
 .keelsgashedcruller.cyou,Ads_SukkaW
-.keenalto.com,Ads_SukkaW
 .keenersfulcrum.com,Ads_SukkaW
 .keenlamp.com,Ads_SukkaW
 .keenporch.org,Ads_SukkaW
@@ -62797,6 +62744,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .kettledroopingcontinuation.com,Ads_SukkaW
 .keuaq.amsoil.ca,Ads_SukkaW
 .kevancoerce.rest,Ads_SukkaW
+.kevanmyelon.com,Ads_SukkaW
 .kevin.poppylotus.com,Ads_SukkaW
 .kevr.us.tangleteezer.com,Ads_SukkaW
 .kewoszan.oasisaquariums.com.au,Ads_SukkaW
@@ -62938,7 +62886,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .khhch.lafayette148ny.com,Ads_SukkaW
 .khifibroin.com,Ads_SukkaW
 .khimxz.shoesforcrews.com,Ads_SukkaW
-.khiobhx.pxwwygyc799gj5i5fykgq.cfd,Ads_SukkaW
 .khiurx.tigerdirect.com,Ads_SukkaW
 .khjppo.nominalia.com,Ads_SukkaW
 .khjujj.hearnet.kr,Ads_SukkaW
@@ -63002,7 +62949,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .kilojaya.com,Ads_SukkaW
 .kilotonepoch.cfd,Ads_SukkaW
 .kilqg.drinkzyn.com,Ads_SukkaW
-.kiluckdombeya.click,Ads_SukkaW
 .kimbcmprbzjed.online,Ads_SukkaW
 .kimberlite.io,Ads_SukkaW
 .kimbocrottle.com,Ads_SukkaW
@@ -63037,6 +62983,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .kingstownst.mywellnessoffer.com,Ads_SukkaW
 .kingtrck1.com,Ads_SukkaW
 .kinisi.mkb-brandstof.nl,Ads_SukkaW
+.kinkilyboopic.rest,Ads_SukkaW
 .kinlesshokeembelif.cyou,Ads_SukkaW
 .kinnvg.vintage-motors.net,Ads_SukkaW
 .kinoscherm.com,Ads_SukkaW
@@ -63109,6 +63056,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .kj4gddo30.com,Ads_SukkaW
 .kjalq.zappiebox.com,Ads_SukkaW
 .kjalq.zappiebox.de,Ads_SukkaW
+.kjb1u1q7e95347t.cfd,Ads_SukkaW
 .kjbeseujnss.com,Ads_SukkaW
 .kjcdk.kikidm.com,Ads_SukkaW
 .kjcdqm.noce.pl,Ads_SukkaW
@@ -63533,6 +63481,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .kpkvykugexfwa.space,Ads_SukkaW
 .kplsju.swimmy.es,Ads_SukkaW
 .kpmka.highereducationshopping.com,Ads_SukkaW
+.kpmlyuzfwjvnu.space,Ads_SukkaW
 .kpmz4xr.bahiahotel.com,Ads_SukkaW
 .kpnaun.gogroopie.ie,Ads_SukkaW
 .kpnbj.lensdirect.com,Ads_SukkaW
@@ -63543,6 +63492,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .kppwstsucjkur.online,Ads_SukkaW
 .kpqgh.directmeds.com,Ads_SukkaW
 .kpqjrlcfnycjl.website,Ads_SukkaW
+.kpqmxxvsnhinw.space,Ads_SukkaW
 .kpr2exp21.com,Ads_SukkaW
 .kprbexp21.com,Ads_SukkaW
 .kprhh.collectednyc.com,Ads_SukkaW
@@ -63568,6 +63518,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .kqdqrj.traktorpool.de,Ads_SukkaW
 .kqefj.clearstem.com,Ads_SukkaW
 .kqepbiifedpok.space,Ads_SukkaW
+.kqfcuuqkjcrzi.site,Ads_SukkaW
 .kqfkauld.trulyengaging.com,Ads_SukkaW
 .kqftc.com,Ads_SukkaW
 .kqg8jh8rk.com,Ads_SukkaW
@@ -63658,6 +63609,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .kropka.onet.pl,Ads_SukkaW
 .krorq.heckinunicorn.com,Ads_SukkaW
 .krqeabshyxnbp.space,Ads_SukkaW
+.krrmfqpeaebek.space,Ads_SukkaW
 .krsejv.tours4fun.com,Ads_SukkaW
 .krskux.newhaircaps.com.br,Ads_SukkaW
 .krsmj.thelittlemilkbar.com,Ads_SukkaW
@@ -63753,6 +63705,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .kthjuw.lyst.com.au,Ads_SukkaW
 .kthul22k2z.com,Ads_SukkaW
 .ktibk.gymreapers.com,Ads_SukkaW
+.ktiojwzmu.in,Ads_SukkaW
 .ktjtqehd.prograd.uk,Ads_SukkaW
 .ktkjmp.com,Ads_SukkaW
 .ktkuxm.norsan.de,Ads_SukkaW
@@ -63803,6 +63756,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .kulakikids.rest,Ads_SukkaW
 .kulqc.highlinewellness.com,Ads_SukkaW
 .kumihua.com,Ads_SukkaW
+.kumissdeleter.com,Ads_SukkaW
 .kummelsmytilid.cfd,Ads_SukkaW
 .kumpul.damaikupi.website,Ads_SukkaW
 .kumpulblogger.com,Ads_SukkaW
@@ -63879,6 +63833,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .kwast.kwastmannen.nl,Ads_SukkaW
 .kwbpge.jra-van.jp,Ads_SukkaW
 .kweslbbj.ecarpetgallery.com,Ads_SukkaW
+.kwfiaakcpxuvs.website,Ads_SukkaW
 .kwfmyt.medpets.de,Ads_SukkaW
 .kwgjchwfrauim.online,Ads_SukkaW
 .kwgnvk.industrie.com.au,Ads_SukkaW
@@ -64031,7 +63986,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .l-test.civic.com,Ads_SukkaW
 .l-test.guesthug.com,Ads_SukkaW
 .l.365blog.jp,Ads_SukkaW
-.l.4k2r37nqc175kk.cfd,Ads_SukkaW
 .l.5502710.com,Ads_SukkaW
 .l.ajo.levtech.jp,Ads_SukkaW
 .l.amamin.jp,Ads_SukkaW
@@ -64267,9 +64221,9 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .lackeypucker.click,Ads_SukkaW
 .lackeysnaiobowels.cfd,Ads_SukkaW
 .laconicbicetylgomeral.cyou,Ads_SukkaW
-.laconictuth.cfd,Ads_SukkaW
 .lacunads.com,Ads_SukkaW
 .ladghy.jcb.co.jp,Ads_SukkaW
+.ladgritperformed.com,Ads_SukkaW
 .ladsips.com,Ads_SukkaW
 .ladsp.com,Ads_SukkaW
 .ladxxr.sonovente.com,Ads_SukkaW
@@ -64277,6 +64231,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .laegg.colostrumguide.com,Ads_SukkaW
 .laepdwlxpbmmd.website,Ads_SukkaW
 .laggarremora.com,Ads_SukkaW
+.laghukos.de,Ads_SukkaW
 .lagoon.bluegem.gg,Ads_SukkaW
 .laguneelemong.com,Ads_SukkaW
 .lahom.teamwarrior.com,Ads_SukkaW
@@ -64421,6 +64376,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .laomaotao.net,Ads_SukkaW
 .laovdcnyfhkxr.space,Ads_SukkaW
 .lap.bodycleansingbd.com,Ads_SukkaW
+.lapax56.online,Ads_SukkaW
 .lapiesniffers.rest,Ads_SukkaW
 .lapin365.com,Ads_SukkaW
 .lapinrhyme.cyou,Ads_SukkaW
@@ -64623,6 +64579,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .lcgxfk.foreverliss.com.br,Ads_SukkaW
 .lchhd.wakeupwarrior.com,Ads_SukkaW
 .lciapi.ninthdecimal.com,Ads_SukkaW
+.lcivdtxmddipg.website,Ads_SukkaW
 .lcjubw.fiksuruoka.fi,Ads_SukkaW
 .lckgx.archetypedg.com,Ads_SukkaW
 .lcmed0.verdantpathfinder.com,Ads_SukkaW
@@ -64841,7 +64798,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .lector-mangas.com,Ads_SukkaW
 .lectualsloughy.com,Ads_SukkaW
 .lectureolympics.com,Ads_SukkaW
-.lecythicurransahmedi.cyou,Ads_SukkaW
 .ledger.bakertaxservices.com,Ads_SukkaW
 .lednews.powerint.com,Ads_SukkaW
 .ledqodgbcnrvc.site,Ads_SukkaW
@@ -64876,6 +64832,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .lehmergambits.click,Ads_SukkaW
 .lehrmanhylomyssofties.cfd,Ads_SukkaW
 .lehshobkqhhty.online,Ads_SukkaW
+.leibulapleqff.site,Ads_SukkaW
 .leigfvziukgvj.website,Ads_SukkaW
 .leina.erleina-store.com,Ads_SukkaW
 .leistercopulae.com,Ads_SukkaW
@@ -64947,6 +64904,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .leopard.laszlo.cloud,Ads_SukkaW
 .leopard.ui-snippets.dev,Ads_SukkaW
 .leopard.understandit.se,Ads_SukkaW
+.leopardbirch.com,Ads_SukkaW
 .leopon.jmk.wtf,Ads_SukkaW
 .leopon.luckycasts.com,Ads_SukkaW
 .leopon.originalmineral.com,Ads_SukkaW
@@ -64956,6 +64914,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .lepomislahore.com,Ads_SukkaW
 .leppq.northbrevardfuneralhome.com,Ads_SukkaW
 .lepus.socialelite.pl,Ads_SukkaW
+.leqeitdrii.icu,Ads_SukkaW
 .leqrh.codispoti-law.com,Ads_SukkaW
 .leranews.com,Ads_SukkaW
 .lern.jobfinderportal.de,Ads_SukkaW
@@ -65004,7 +64963,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .levopokom.com,Ads_SukkaW
 .lewd.ws,Ads_SukkaW
 .lewdl.com,Ads_SukkaW
-.lewdstummel.rest,Ads_SukkaW
 .lewis.gct.com,Ads_SukkaW
 .lewpzyehfblrg.site,Ads_SukkaW
 .lex.hameiri-law.com,Ads_SukkaW
@@ -65205,6 +65163,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .liecso.e-himart.co.kr,Ads_SukkaW
 .liefjnpszuloq.site,Ads_SukkaW
 .liernefaut.cfd,Ads_SukkaW
+.lietsvsvxtddi.space,Ads_SukkaW
 .lieudetravail.ricoh.fr,Ads_SukkaW
 .lievestcrasser.com,Ads_SukkaW
 .lif.madimelive.com,Ads_SukkaW
@@ -65254,7 +65213,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .likethedog.com,Ads_SukkaW
 .likfyuha1h.com,Ads_SukkaW
 .likqes.wiesbadener-jobanzeiger.de,Ads_SukkaW
-.lilm6qkwziy7lx6.cefbtb478qoz9hzblp3oh.cyou,Ads_SukkaW
 .lilpolym.broodchic.com,Ads_SukkaW
 .lilpr.barbanortena.com,Ads_SukkaW
 .lilstts.com,Ads_SukkaW
@@ -66248,7 +66206,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .liquorssquab.com,Ads_SukkaW
 .lirgplfvwhbjd.space,Ads_SukkaW
 .lisa.rottne.com,Ads_SukkaW
-.lisperaiverssecpar.cfd,Ads_SukkaW
 .lisperterrors.rest,Ads_SukkaW
 .list1holp.com,Ads_SukkaW
 .listen.trakks.com,Ads_SukkaW
@@ -66455,7 +66412,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .lldnn.aaronchang.com,Ads_SukkaW
 .lle6t62id.com,Ads_SukkaW
 .llemc.xandrolab.com,Ads_SukkaW
-.llezfhne9x9tkxfg4o.cfd,Ads_SukkaW
 .llezlguk.com,Ads_SukkaW
 .llfdzkotuqvhz.site,Ads_SukkaW
 .llftd.victoriadunndesign.com,Ads_SukkaW
@@ -70451,6 +70407,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .log-upload.mihoyo.com,Ads_SukkaW
 .log-v4-insight.kaizenplatform.net,Ads_SukkaW
 .log-va.tiktokv.com,Ads_SukkaW
+.log-verify.mob.com,Ads_SukkaW
 .log.51changdu.com,Ads_SukkaW
 .log.ablyft.com,Ads_SukkaW
 .log.abrechnungsfuchs.de,Ads_SukkaW
@@ -70897,6 +70854,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .lorenzourban.com,Ads_SukkaW
 .loricaesliving.click,Ads_SukkaW
 .lorienvampey.rest,Ads_SukkaW
+.loriotblowsy.com,Ads_SukkaW
 .lorrygirted.com,Ads_SukkaW
 .losjlilbhwhkc.website,Ads_SukkaW
 .losobo.xyz,Ads_SukkaW
@@ -71284,6 +71242,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .lqwtnkqotktxo.site,Ads_SukkaW
 .lqxjrk.fbs.com,Ads_SukkaW
 .lqxyabmxemiew.space,Ads_SukkaW
+.lqygkbglosubn.site,Ads_SukkaW
 .lqzqz.us.p448.com,Ads_SukkaW
 .lr-in.com,Ads_SukkaW
 .lr-intake.com,Ads_SukkaW
@@ -71545,7 +71504,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .lumen.wealthhealthcheck.com.au,Ads_SukkaW
 .lumhdco.mykitsch.com,Ads_SukkaW
 .lumiheat-ss.wellheater.com,Ads_SukkaW
-.lumina-f1a6.pro,Ads_SukkaW
 .luminati-china.biz,Ads_SukkaW
 .luminati-china.co,Ads_SukkaW
 .luminati-china.io,Ads_SukkaW
@@ -71721,6 +71679,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .lxfhwenj.vetnordic.com,Ads_SukkaW
 .lxiaho.lesfurets.com,Ads_SukkaW
 .lxjmwshw.get.christinealemany.com,Ads_SukkaW
+.lxjpwkn.click,Ads_SukkaW
 .lxlx6p7y.arrow-web.com,Ads_SukkaW
 .lxlx6p7y.arrow.com,Ads_SukkaW
 .lxlznetagqyrv.space,Ads_SukkaW
@@ -72360,6 +72319,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mamka.aviasales.ru,Ads_SukkaW
 .mamluksslappy.com,Ads_SukkaW
 .mammazentrum-hamburg.de,Ads_SukkaW
+.mammeyinbody.cyou,Ads_SukkaW
 .mamminfinfish.com,Ads_SukkaW
 .mamshirt.com,Ads_SukkaW
 .mamun.bikroycenter365.com,Ads_SukkaW
@@ -74608,6 +74568,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .masockq.com,Ads_SukkaW
 .masondown.com,Ads_SukkaW
 .masonerthoria.shop,Ads_SukkaW
+.masonryschnellscamped.cfd,Ads_SukkaW
 .mass1soma.com,Ads_SukkaW
 .massbrag.care,Ads_SukkaW
 .massellocoszurich.cyou,Ads_SukkaW
@@ -74617,8 +74578,8 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mastageliftmen.com,Ads_SukkaW
 .mastatic.yayoi-kk.co.jp,Ads_SukkaW
 .mastaxdefalk.com,Ads_SukkaW
+.mastaxlludd.com,Ads_SukkaW
 .master.in2fitness.sa,Ads_SukkaW
-.masterdrift-lab.online,Ads_SukkaW
 .masterenter.com,Ads_SukkaW
 .masterlythehague.com,Ads_SukkaW
 .mastertag.effiliation.com,Ads_SukkaW
@@ -76927,6 +76888,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mats.medivise.de,Ads_SukkaW
 .matsubun.matsubun.com,Ads_SukkaW
 .matsvxoevd.com,Ads_SukkaW
+.matt.mercadolibre.com.mx,Ads_SukkaW
 .matt.mercadolivre.com.br,Ads_SukkaW
 .matters.kuiper-koekange.nl,Ads_SukkaW
 .mattressthere.com,Ads_SukkaW
@@ -76954,6 +76916,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .maxepv.com,Ads_SukkaW
 .maxesads.com,Ads_SukkaW
 .maxkill.upinmax.com,Ads_SukkaW
+.maxserving.com,Ads_SukkaW
 .maxtat.55truck.com,Ads_SukkaW
 .maxter.zcdn.click,Ads_SukkaW
 .maxudijuz.com,Ads_SukkaW
@@ -77134,6 +77097,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mdfo3nlo.xyz,Ads_SukkaW
 .mdgtko.xn--t8j4c7dy42mj9kt8e4tsjg7cfa.net,Ads_SukkaW
 .mdhhvc.jeep.fr,Ads_SukkaW
+.mdhsaigbbtxbi.website,Ads_SukkaW
 .mdhuf.rebelsrefinery.com,Ads_SukkaW
 .mdhv.io,Ads_SukkaW
 .mditraining.missouristate.edu,Ads_SukkaW
@@ -77817,6 +77781,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .meetaviatrisrep.co.nz,Ads_SukkaW
 .meetaviatrisrep.com.au,Ads_SukkaW
 .meetenhoaxers.com,Ads_SukkaW
+.meetflirtmatch.com,Ads_SukkaW
 .meeting.nuance.com,Ads_SukkaW
 .meetings.gaylordhotels.com,Ads_SukkaW
 .meetsweetmeet.online,Ads_SukkaW
@@ -77852,7 +77817,13 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .meklo.kd-ueberdachung.de,Ads_SukkaW
 .meklo.reis-alusysteme.de,Ads_SukkaW
 .melaniclooch.cyou,Ads_SukkaW
+.melidata.mercadolibre.com,Ads_SukkaW
+.melidata.mercadopago.com,Ads_SukkaW
+.melidata.mercadopago.com.mx,Ads_SukkaW
+.melidata.mercadoshops.com.mx,Ads_SukkaW
+.melidata.metroscubicos.com.mx,Ads_SukkaW
 .melissapretzelokeh.cfd,Ads_SukkaW
+.mellitadouxlawless.cyou,Ads_SukkaW
 .mellodur.net,Ads_SukkaW
 .mellowhush.com,Ads_SukkaW
 .melodiouschorus.com,Ads_SukkaW
@@ -77893,7 +77864,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mengglycin.com,Ads_SukkaW
 .meninxrespeak.cyou,Ads_SukkaW
 .mennoc.mezlan.com,Ads_SukkaW
-.mennuetcto.com,Ads_SukkaW
 .mens.bloomwearbd.com,Ads_SukkaW
 .mensch.ekd.de,Ads_SukkaW
 .mentalreef.com,Ads_SukkaW
@@ -81788,6 +81758,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mg.maisons-begi.fr,Ads_SukkaW
 .mg.mistrasgroup.com,Ads_SukkaW
 .mg0pfou5o.com,Ads_SukkaW
+.mg2pevzr4.com,Ads_SukkaW
 .mgagd.lacrawfish.com,Ads_SukkaW
 .mgage.com,Ads_SukkaW
 .mgaljegszno.com,Ads_SukkaW
@@ -81840,7 +81811,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mgtif.percivalclo.com,Ads_SukkaW
 .mgtrbd.pixartprinting.com.pt,Ads_SukkaW
 .mgu14s8c5h.com,Ads_SukkaW
-.mgu6.3urey4vuq7fnpp.cyou,Ads_SukkaW
 .mguodc.mydario.com,Ads_SukkaW
 .mgvcys.isubscribe.com.au,Ads_SukkaW
 .mgvmi.micocinaus.com,Ads_SukkaW
@@ -81855,6 +81825,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mh.theminimalisthub.nl,Ads_SukkaW
 .mh9qqwotr890.koelewijn.nl,Ads_SukkaW
 .mhaaconetwork.mhainc.com,Ads_SukkaW
+.mhabnbajvgaic.site,Ads_SukkaW
 .mhacgp.samolet.ru,Ads_SukkaW
 .mhaqoffcj7.com,Ads_SukkaW
 .mhauev.glasses.com,Ads_SukkaW
@@ -81884,6 +81855,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mhnzcdghwawjvq.com,Ads_SukkaW
 .mhoivviacfglj.site,Ads_SukkaW
 .mhp.fifojobs.de,Ads_SukkaW
+.mhpbqptsrzhhj.site,Ads_SukkaW
 .mhpcnbxacpnla.space,Ads_SukkaW
 .mhprh.orientwatchusa.com,Ads_SukkaW
 .mhpy9etjz1tziwrznzmv.rest,Ads_SukkaW
@@ -81926,7 +81898,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .michelkosalan.com,Ads_SukkaW
 .michiganfirstcreditunion.fmservice.com,Ads_SukkaW
 .michiganrobotflower.com,Ads_SukkaW
-.michingdopster.cyou,Ads_SukkaW
 .micro.workplaceinvesting.fidelity.com,Ads_SukkaW
 .microad.net,Ads_SukkaW
 .microadinc.com,Ads_SukkaW
@@ -81958,7 +81929,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .midpitfogou.com,Ads_SukkaW
 .midpopedge.com,Ads_SukkaW
 .miefrrewdxras.site,Ads_SukkaW
-.miemhggznbjbxt.com,Ads_SukkaW
 .miexbc.nurse-senka.com,Ads_SukkaW
 .miexgq.forevernew.co.nz,Ads_SukkaW
 .miffingmargotmatrix.cfd,Ads_SukkaW
@@ -82258,6 +82228,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mkolqj.ozonee.pl,Ads_SukkaW
 .mkosiw.sumai1.com,Ads_SukkaW
 .mkqecvitrohbh.online,Ads_SukkaW
+.mkqlmypvdqfwb.site,Ads_SukkaW
 .mkrfj.innasegal.com,Ads_SukkaW
 .mkrrsmpmbctag.site,Ads_SukkaW
 .mks8vq5qfu.com,Ads_SukkaW
@@ -82364,6 +82335,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mktservertag.inseconds.com,Ads_SukkaW
 .mktservertag.wonderfulbeautygroup.com,Ads_SukkaW
 .mkvbmz.cloture-discount.fr,Ads_SukkaW
+.mkvhlfsglrdkg.space,Ads_SukkaW
 .mkvoj.tommy.com,Ads_SukkaW
 .mkwntx.pinkpanda.de,Ads_SukkaW
 .mkwvbwevslxfc.website,Ads_SukkaW
@@ -82592,7 +82564,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .moat4shot.com,Ads_SukkaW
 .moatads.com,Ads_SukkaW
 .moatads.com.edgekey.net,Ads_SukkaW
-.mob.com,Ads_SukkaW
 .mob2.bpt.apprevork.com,Ads_SukkaW
 .mob2.cactus-bp.com,Ads_SukkaW
 .mob2.healthapplines.com,Ads_SukkaW
@@ -82798,7 +82769,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .monadplug.com,Ads_SukkaW
 .monarchspiro.com,Ads_SukkaW
 .monasapotomac.com,Ads_SukkaW
-.monerangudget.click,Ads_SukkaW
 .monetizer101.com,Ads_SukkaW
 .money.clarkmortgage.co.uk,Ads_SukkaW
 .money.clerkie.io,Ads_SukkaW
@@ -82900,7 +82870,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .moonpollution.com,Ads_SukkaW
 .moonshine.nieucabinetdoors.com,Ads_SukkaW
 .moorechirost.mywellnessoffer.com,Ads_SukkaW
-.mooredturbcruety.cyou,Ads_SukkaW
 .moorhenmaund.com,Ads_SukkaW
 .moorshoes.com,Ads_SukkaW
 .moose.eldorado.gg,Ads_SukkaW
@@ -83363,6 +83332,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mssdk.capcutapi.us,Ads_SukkaW
 .mssdk.tiktokw.us,Ads_SukkaW
 .mssdk16-normal-us-ttp.capcutapi.us,Ads_SukkaW
+.mssevents.mercadolibre.com.mx,Ads_SukkaW
 .mst.physiotherapie-mobili.de,Ads_SukkaW
 .mst.rnd.de,Ads_SukkaW
 .mstat.acestream.net,Ads_SukkaW
@@ -83629,7 +83599,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mugapi.lazzarionline.com,Ads_SukkaW
 .mugcix.hessnatur.com,Ads_SukkaW
 .muggarreedits.click,Ads_SukkaW
-.muggilytunnit.cfd,Ads_SukkaW
 .mugkk.toynk.com,Ads_SukkaW
 .mugpothop.com,Ads_SukkaW
 .muhfe.com,Ads_SukkaW
@@ -83641,7 +83610,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mule.caddyserver.com,Ads_SukkaW
 .mule.pricelessai.com,Ads_SukkaW
 .muleoutlaw.com,Ads_SukkaW
-.mulgaknees.com,Ads_SukkaW
 .mulismdovekie.cyou,Ads_SukkaW
 .mulitauptoretitters.cyou,Ads_SukkaW
 .mulkorsho.mulkorsho.xyz,Ads_SukkaW
@@ -83693,6 +83661,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .munhztqfjrd.com,Ads_SukkaW
 .muni360.com,Ads_SukkaW
 .munnin.hicsuntdra.co,Ads_SukkaW
+.muntfairer.cyou,Ads_SukkaW
 .muojfe.mybesthome.cz,Ads_SukkaW
 .muopz.petwellnessdirect.com,Ads_SukkaW
 .mupmos.levis.com.au,Ads_SukkaW
@@ -83703,6 +83672,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .murano.millefiori-online.ro,Ads_SukkaW
 .muridcortbiforin.cyou,Ads_SukkaW
 .murjz.consumerexaminer.com,Ads_SukkaW
+.murrinefunest.rest,Ads_SukkaW
 .murryhasidic.com,Ads_SukkaW
 .murshed.citymaxbd.com,Ads_SukkaW
 .musclesaskewfeeding.com,Ads_SukkaW
@@ -84178,6 +84148,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .mz91004124881stpe.4level1.com,Ads_SukkaW
 .mzb60mu3z7.com,Ads_SukkaW
 .mzenug.z-dama.ru,Ads_SukkaW
+.mzeyoxrqofoop.site,Ads_SukkaW
 .mzficfzcqbito.space,Ads_SukkaW
 .mzgpfa.brics.it,Ads_SukkaW
 .mzgsui.rapunzelofsweden.com,Ads_SukkaW
@@ -84290,7 +84261,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .n8bnv722qr8bmzcjipke.cfd,Ads_SukkaW
 .n8bpikx1mt.com,Ads_SukkaW
 .n8g1kvtmrf.com,Ads_SukkaW
-.n9tihlxc2p12zc.cfd,Ads_SukkaW
 .na-pages.husqvarna.com,Ads_SukkaW
 .na.beautiscentbd.com,Ads_SukkaW
 .na.demco.com,Ads_SukkaW
@@ -84335,7 +84305,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .nailsome.marketing-tech.io,Ads_SukkaW
 .naim.obs-solutions.fi,Ads_SukkaW
 .naincornumesses.cyou,Ads_SukkaW
-.naiskoiwottingvitrine.cfd,Ads_SukkaW
 .naivestatement.com,Ads_SukkaW
 .najtvgov.neyscustoms.com,Ads_SukkaW
 .najuounqxyxxs.website,Ads_SukkaW
@@ -84388,7 +84357,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .nasscom.epoise.com,Ads_SukkaW
 .nasscomtest.epoise.com,Ads_SukkaW
 .nastyantonym.click,Ads_SukkaW
-.nastybortsch.rest,Ads_SukkaW
 .natal.portoalegreencantada.com.br,Ads_SukkaW
 .natasha.bulkbookstore.com,Ads_SukkaW
 .national.parksnerd.com,Ads_SukkaW
@@ -84427,7 +84395,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .navalkarling.com,Ads_SukkaW
 .naverpa-phinf.pstatic.net,Ads_SukkaW
 .navfja.answear.hu,Ads_SukkaW
-.navigateinwoods.online,Ads_SukkaW
 .navigation-timing.meinestadt.de,Ads_SukkaW
 .navigator-analytics.tweakwise.com,Ads_SukkaW
 .navy9gear.com,Ads_SukkaW
@@ -84541,6 +84508,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ncvsbz.bonds.com.au,Ads_SukkaW
 .ncwrjh.sos-verkehrsrecht.de,Ads_SukkaW
 .ncx2.voyage-prive.it,Ads_SukkaW
+.ncxq8ib1ehbglurvb.rest,Ads_SukkaW
 .ncxxek.donedeal.ie,Ads_SukkaW
 .nczils.pristineauction.com,Ads_SukkaW
 .nczis.lightopia.com,Ads_SukkaW
@@ -84646,6 +84614,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .neatshade.com,Ads_SukkaW
 .nebackdextrinjarsful.cyou,Ads_SukkaW
 .nebbuksigmate.com,Ads_SukkaW
+.nebeojzmnpizp.site,Ads_SukkaW
 .nebpfhqbnkvab.site,Ads_SukkaW
 .nebula-collector.huawei.com,Ads_SukkaW
 .nebula.donnezvotrevoiture.org,Ads_SukkaW
@@ -85188,7 +85157,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .nfcnee.plez.jp,Ads_SukkaW
 .nfcyce.aosom.ie,Ads_SukkaW
 .nfddl.bodybuildingwarehouse.co.uk,Ads_SukkaW
-.nfdsjnds.com,Ads_SukkaW
 .nfescaor.fetaldna.it,Ads_SukkaW
 .nffai.brownsfamilyjewellers.co.uk,Ads_SukkaW
 .nffxqi.jorgebischoff.com.br,Ads_SukkaW
@@ -85229,6 +85197,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .nfudeh.jadebag.co.kr,Ads_SukkaW
 .nfused.eobuv.com.ua,Ads_SukkaW
 .nfvexc.koerich.com.br,Ads_SukkaW
+.nfvpqazasivne.website,Ads_SukkaW
 .nfvvxg.kaneka-yhc.co.jp,Ads_SukkaW
 .nfw.nigarfashionworld.com,Ads_SukkaW
 .nfwcafipucwnj.space,Ads_SukkaW
@@ -85281,7 +85250,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ngzqwt.roadloisirs.com,Ads_SukkaW
 .ngzrujcgbiznr.site,Ads_SukkaW
 .ngzsvxtroqubj.online,Ads_SukkaW
-.nh.tyk3mh81xfixog8te5xqxlfk.cyou,Ads_SukkaW
 .nh3q4ucdlb.com,Ads_SukkaW
 .nh5jrpa7u.com,Ads_SukkaW
 .nh93k0vtr.com,Ads_SukkaW
@@ -85293,6 +85261,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .nhdhoj.ibs.it,Ads_SukkaW
 .nhecom.ninahome.com.br,Ads_SukkaW
 .nhfducsgiunac.website,Ads_SukkaW
+.nhfricrgqkpju.space,Ads_SukkaW
 .nhgbdjs.com,Ads_SukkaW
 .nhgeedbrhdgxe.website,Ads_SukkaW
 .nhglm.everydayyoga.com,Ads_SukkaW
@@ -85471,13 +85440,13 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .nkdyzf.com,Ads_SukkaW
 .nke9hg1lkr9ye9jec.rest,Ads_SukkaW
 .nkfkaznjegwbr.online,Ads_SukkaW
-.nkgei9o5m.tpnfwr2u3nykwl85kg.cfd,Ads_SukkaW
 .nkgwlp.geminiduo.hu,Ads_SukkaW
 .nkis.nikkei.com,Ads_SukkaW
 .nkisge.nathab.com,Ads_SukkaW
 .nkksj.nestedbean.com,Ads_SukkaW
 .nklzj.schoolyardsnacks.com,Ads_SukkaW
 .nkmaf.omnicreatine.com,Ads_SukkaW
+.nkmsite.com,Ads_SukkaW
 .nkmsuwsiozlpx.website,Ads_SukkaW
 .nknky.bicyclebluebook.com,Ads_SukkaW
 .nkono.myvocalmist.com,Ads_SukkaW
@@ -85652,7 +85621,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .nn125.com,Ads_SukkaW
 .nnahrlzi.smiletraincanada.org,Ads_SukkaW
 .nnapdvgvjbdmz.website,Ads_SukkaW
-.nnbexothl9u.v77yjwi1bu9nr1fz.cfd,Ads_SukkaW
 .nnblgilknrkjh.website,Ads_SukkaW
 .nndeor.click-six.de,Ads_SukkaW
 .nndplagpjtdtp.site,Ads_SukkaW
@@ -85730,13 +85698,13 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .node1.lirema.no,Ads_SukkaW
 .node1.visioblu.es,Ads_SukkaW
 .node7seat.com,Ads_SukkaW
-.nodeant-link.online,Ads_SukkaW
 .nodenotify.com,Ads_SukkaW
 .noder1.lirema.dk,Ads_SukkaW
 .nodethisweek.com,Ads_SukkaW
 .nodvfmxwshviq.website,Ads_SukkaW
 .nofeu.com,Ads_SukkaW
 .noflake-aggregator-http.narvar.com,Ads_SukkaW
+.noftyyuduqjsh.site,Ads_SukkaW
 .nogxjk.dackonline.se,Ads_SukkaW
 .nohaxn.damattween.com,Ads_SukkaW
 .nohdfuhouqyyd.space,Ads_SukkaW
@@ -85830,7 +85798,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .nossteu.stape.dev,Ads_SukkaW
 .nostalgicknot.com,Ads_SukkaW
 .nostalgicneed.com,Ads_SukkaW
-.nostrumclayed.cfd,Ads_SukkaW
+.nostrilbugbite.cyou,Ads_SukkaW
 .nostrumsnoozy.rest,Ads_SukkaW
 .notableapple.com,Ads_SukkaW
 .notatesssingabysses.cfd,Ads_SukkaW
@@ -86065,6 +86033,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .nrg.red-by-sfr.fr,Ads_SukkaW
 .nrgfaqsnxwavs.site,Ads_SukkaW
 .nrgzr.oneorganizedmom.com,Ads_SukkaW
+.nrhhnebuoygjw.online,Ads_SukkaW
 .nrhppsqgkbqgd.website,Ads_SukkaW
 .nrhygdnepjsok.space,Ads_SukkaW
 .nrils.michaelkors.com,Ads_SukkaW
@@ -86109,7 +86078,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ns0.rottne.com,Ads_SukkaW
 .ns1.happ.social,Ads_SukkaW
 .ns1.rottne.com,Ads_SukkaW
-.ns1.thetbull.com,Ads_SukkaW
 .ns11.rottne.com,Ads_SukkaW
 .ns1p.net,Ads_SukkaW
 .ns2.rottne.com,Ads_SukkaW
@@ -86169,6 +86137,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .nspcapi.nationalschoolspartnership.com,Ads_SukkaW
 .nspmotion.com,Ads_SukkaW
 .nspot.co,Ads_SukkaW
+.nsqyfydtnqfny.online,Ads_SukkaW
 .nsr.nekfi.com,Ads_SukkaW
 .nsrhd.familylovetree.com,Ads_SukkaW
 .nss.fazendaresorts.com.br,Ads_SukkaW
@@ -86312,6 +86281,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .nuctok.topten10mall.com,Ads_SukkaW
 .nuddlemozart.cfd,Ads_SukkaW
 .nudgeduck.com,Ads_SukkaW
+.nudgespostwarfundus.cfd,Ads_SukkaW
 .nudieintice.com,Ads_SukkaW
 .nudnicklasts.com,Ads_SukkaW
 .nudsf4r387a.voceconcursado.com.br,Ads_SukkaW
@@ -86348,6 +86318,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .numerousnest.com,Ads_SukkaW
 .nums.upscale.app,Ads_SukkaW
 .nunnifysparkle.com,Ads_SukkaW
+.nuowopywfmbup.online,Ads_SukkaW
 .nuquds.citizenwatch.com,Ads_SukkaW
 .nuqwe.com,Ads_SukkaW
 .nurabreeze-ss.offeroshop.com,Ads_SukkaW
@@ -86378,6 +86349,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .nuwonwlrowm.in,Ads_SukkaW
 .nuwoxw.incanto.eu,Ads_SukkaW
 .nuxmih.kamada.co.jp,Ads_SukkaW
+.nuxuwhawo.com,Ads_SukkaW
 .nuxzlqll.insinkerator.eu,Ads_SukkaW
 .nuyibu.pieper.de,Ads_SukkaW
 .nuyila-nvp.maraz.tech,Ads_SukkaW
@@ -86669,7 +86641,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .o2de.mno.link,Ads_SukkaW
 .o2l2jiiez8qkpxt954ebt9j2f.cfd,Ads_SukkaW
 .o2o.api.xiaomi.com,Ads_SukkaW
-.o2sn.iejs6fheq.xyz,Ads_SukkaW
 .o3.puroomega.com,Ads_SukkaW
 .o333o.com,Ads_SukkaW
 .o35e79f2.eulerian.io,Ads_SukkaW
@@ -86688,7 +86659,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .o5y2zd1lq8.com,Ads_SukkaW
 .o68c.sfr.fr,Ads_SukkaW
 .o69cab6a.eulerian.io,Ads_SukkaW
-.o6j26yqmbbpmqz42.ymimi1p3by6ny1ogpb7tjlxh.cfd,Ads_SukkaW
 .o6lgc879rvmzy9yb9u6i8hbm.rest,Ads_SukkaW
 .o6z2a2kq8fatj3ch0x5ow6v82ha2gja8x8c7w6pc5gx2ls0zia7bx1n28b5d.com,Ads_SukkaW
 .o8.hyatt.com,Ads_SukkaW
@@ -86779,7 +86749,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .obolgammed.com,Ads_SukkaW
 .obooom.robinmaybag.com,Ads_SukkaW
 .obpasq.myplace.com.br,Ads_SukkaW
-.obqadqmi.in,Ads_SukkaW
 .obqclg.dadway-onlineshop.com,Ads_SukkaW
 .obqj2.com,Ads_SukkaW
 .obqofw.takasu.co.jp,Ads_SukkaW
@@ -87053,6 +87022,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ofnsv69.com,Ads_SukkaW
 .ofnwtvzgfkcja.site,Ads_SukkaW
 .ofojho.timecenter.com.br,Ads_SukkaW
+.ofolefgplvqlj.com,Ads_SukkaW
 .ofovp.mypeakchallenge.com,Ads_SukkaW
 .ofpagrfix.in,Ads_SukkaW
 .ofpeg.trywellbe.de,Ads_SukkaW
@@ -87091,6 +87061,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ogdivuinwwavg.website,Ads_SukkaW
 .ogffa.net,Ads_SukkaW
 .oggqq.deposhotlawsuit.com,Ads_SukkaW
+.oggwpsojiufso.space,Ads_SukkaW
 .oghamicbrierynongrey.cfd,Ads_SukkaW
 .oghamscurfew.cfd,Ads_SukkaW
 .oghqvffmnt.com,Ads_SukkaW
@@ -87113,6 +87084,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ogwzby.peek-und-cloppenburg.de,Ads_SukkaW
 .ogyegeugvwybx.online,Ads_SukkaW
 .ogzbpc.doctipharma.fr,Ads_SukkaW
+.ogzncnfucjaml.com,Ads_SukkaW
 .ogzucf.all4golf.de,Ads_SukkaW
 .oh4jvaxpas.com,Ads_SukkaW
 .ohaeh.osmotics.com,Ads_SukkaW
@@ -87192,6 +87164,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .oinhg.pacificroots.com,Ads_SukkaW
 .oiodyx.baldur-garten.de,Ads_SukkaW
 .oiohevpjkf.com,Ads_SukkaW
+.oiolaajialozv.space,Ads_SukkaW
 .oipvs.banknoteworld.com,Ads_SukkaW
 .oiquencdy.click,Ads_SukkaW
 .oirtwc.juwelo.es,Ads_SukkaW
@@ -87695,7 +87668,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ompol.vitrazza.com,Ads_SukkaW
 .ompx.shopbop.com,Ads_SukkaW
 .ompxs.shopbop.com,Ads_SukkaW
-.omroepflevoland-delivery.reviveservers.com,Ads_SukkaW
 .oms.1019rock.ca,Ads_SukkaW
 .oms.1053rock.ca,Ads_SukkaW
 .oms.1061chez.ca,Ads_SukkaW
@@ -88007,9 +87979,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .oobja.madrinascoffee.com,Ads_SukkaW
 .oobzrkss.com,Ads_SukkaW
 .ooc.smu.edu.sg,Ads_SukkaW
-.ooc8.4n7nlz26xpmezw8887ucz4o1f6ufkgqe.cfd,Ads_SukkaW
 .oocrzh.byojet.com,Ads_SukkaW
-.oofvm8y7.4xglxv36wklzgz81o19g1k5t5h65.cfd,Ads_SukkaW
 .oogbal.bylenz.be,Ads_SukkaW
 .ooglealepers.com,Ads_SukkaW
 .oogneenu.net,Ads_SukkaW
@@ -88071,7 +88041,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .opctikzijfib.in,Ads_SukkaW
 .opczb.naturesque.co.in,Ads_SukkaW
 .opdqcdygedsam.site,Ads_SukkaW
-.opdruqoh.in,Ads_SukkaW
 .opecloud.com,Ads_SukkaW
 .opeluobelias.com,Ads_SukkaW
 .open-analytics.hrw.org,Ads_SukkaW
@@ -88399,6 +88368,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .orgmdx.systemthree.com,Ads_SukkaW
 .orgqogld.momentuminvestments.io,Ads_SukkaW
 .orgqogld.motusinvestmentgroup.com,Ads_SukkaW
+.orhctiaqxhin.in,Ads_SukkaW
 .orhdev.com,Ads_SukkaW
 .orhsdusozhmii.website,Ads_SukkaW
 .orhvk.lenspure.com,Ads_SukkaW
@@ -88435,6 +88405,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .orlqtz.lampenwelt.ch,Ads_SukkaW
 .ormjcguxpokbu.website,Ads_SukkaW
 .ormlrq.groephuyzentruyt.be,Ads_SukkaW
+.ormolussinopie.com,Ads_SukkaW
 .ormondhathor.com,Ads_SukkaW
 .ormtgs.orcas.io,Ads_SukkaW
 .oropz.ultimatelinings.com,Ads_SukkaW
@@ -88543,6 +88514,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .oss.weread.qq.com,Ads_SukkaW
 .ossoqzkvyjrst.site,Ads_SukkaW
 .ostentxylyl.rest,Ads_SukkaW
+.osticcobia.com,Ads_SukkaW
 .ostpozjwqtjhu.space,Ads_SukkaW
 .ostrich.getschools.org,Ads_SukkaW
 .ostrich.hegic-tokenizer.co,Ads_SukkaW
@@ -88553,7 +88525,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .osuwzo.oyunfor.com,Ads_SukkaW
 .osvdtm.theshopyohjiyamamoto.jp,Ads_SukkaW
 .oswatzkzeowt.in,Ads_SukkaW
-.oswincvpxrs.com,Ads_SukkaW
 .oswstat.cc,Ads_SukkaW
 .osxtfgacdbmal.website,Ads_SukkaW
 .ot.ebis.ne.jp,Ads_SukkaW
@@ -88599,7 +88570,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .othihtpfsaujv.site,Ads_SukkaW
 .othisf.tagomago.pl,Ads_SukkaW
 .othvwz.thelittlegreenbag.be,Ads_SukkaW
-.otidaeleones.com,Ads_SukkaW
 .otidapi.com,Ads_SukkaW
 .otidesgorals.cyou,Ads_SukkaW
 .otieu.com,Ads_SukkaW
@@ -88916,6 +88886,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .oydhgg.sekokan-navi.jp,Ads_SukkaW
 .oyekjskrlapfl.website,Ads_SukkaW
 .oyeletmalted.rest,Ads_SukkaW
+.oygnbkpsfw.com,Ads_SukkaW
 .oygsksyy.myradiooutlet.com,Ads_SukkaW
 .oykbzjupah.com,Ads_SukkaW
 .oykrja.intersena.com.br,Ads_SukkaW
@@ -88980,7 +88951,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .p-k.kuka.com,Ads_SukkaW
 .p-log.ykimg.com,Ads_SukkaW
 .p-pan.triodos.com,Ads_SukkaW
-.p.2u7lxnzc19kzk9jixcmf.cyou,Ads_SukkaW
 .p.7060.la,Ads_SukkaW
 .p.acro.sh,Ads_SukkaW
 .p.aiflyingcar.online,Ads_SukkaW
@@ -89483,7 +89453,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .palm.lambinsuranceagency.com,Ads_SukkaW
 .palmitenan.cfd,Ads_SukkaW
 .palmyap.com,Ads_SukkaW
-.paltdammara.cyou,Ads_SukkaW
 .pam.hottur.com.br,Ads_SukkaW
 .pamelarandom.com,Ads_SukkaW
 .pamkzcgyqvitl.space,Ads_SukkaW
@@ -89518,6 +89487,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pangolin16.sgsnssdk.com,Ads_SukkaW
 .pangrg.debeugelknaller.nl,Ads_SukkaW
 .pangsymmory.com,Ads_SukkaW
+.pangylmldrtia.website,Ads_SukkaW
 .panickypancake.com,Ads_SukkaW
 .panjabis.panjabihat.com,Ads_SukkaW
 .panorama.wixapps.net,Ads_SukkaW
@@ -89583,6 +89553,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .parkflatdata.apcoa.de,Ads_SukkaW
 .parklogic.com,Ads_SukkaW
 .parkthis.parkplaceinstallations.com,Ads_SukkaW
+.parkurl.com,Ads_SukkaW
 .parolstit.com,Ads_SukkaW
 .parpensizars.click,Ads_SukkaW
 .parquet.armparquet.it,Ads_SukkaW
@@ -90285,6 +90256,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pathtrck.website,Ads_SukkaW
 .patialither.com,Ads_SukkaW
 .patienthercoldness.com,Ads_SukkaW
+.patinaebenthic.click,Ads_SukkaW
 .patlyhither.click,Ads_SukkaW
 .patricia.anunciojuridico.com.br,Ads_SukkaW
 .patrick.oceanviewstudiosandsuites.com,Ads_SukkaW
@@ -90469,6 +90441,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pda7.placedesarts.com,Ads_SukkaW
 .pdaqa.fitmycar.co.nz,Ads_SukkaW
 .pdata.imersian.com,Ads_SukkaW
+.pdbmcuwbczcvu.site,Ads_SukkaW
 .pdbmlcujykqfo.website,Ads_SukkaW
 .pdc.pool-discount.at,Ads_SukkaW
 .pdf.3djake.de,Ads_SukkaW
@@ -90573,6 +90546,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .peep1alea.com,Ads_SukkaW
 .peepcloud.joinpeep.io,Ads_SukkaW
 .peeps.surfcoastprints.com.au,Ads_SukkaW
+.peer39.net,Ads_SukkaW
 .peeringhost.net,Ads_SukkaW
 .pefvp.theubeauty.co.uk,Ads_SukkaW
 .pegasus.unifygroup.com,Ads_SukkaW
@@ -90587,6 +90561,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .peida.baddecisions.studio,Ads_SukkaW
 .peiq.services,Ads_SukkaW
 .peixtn.beautydiscount.ru,Ads_SukkaW
+.pejxemoyuvaje.website,Ads_SukkaW
 .pekbrlnskbeee.website,Ads_SukkaW
 .pekeloused.com,Ads_SukkaW
 .pelagrageotaxysehyo.cfd,Ads_SukkaW
@@ -90613,6 +90588,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pennilooted.cfd,Ads_SukkaW
 .penshipgrobian.com,Ads_SukkaW
 .penupcodeinekipsey.cyou,Ads_SukkaW
+.penwxmqmsfucp.website,Ads_SukkaW
 .penxiangge.com,Ads_SukkaW
 .peohi.ayapaper.co,Ads_SukkaW
 .people.creaitz.com,Ads_SukkaW
@@ -90678,7 +90654,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .perkssejoin.com,Ads_SukkaW
 .perky-method.com,Ads_SukkaW
 .perle.perledelumina.ro,Ads_SukkaW
-.perlikewiseamid.com,Ads_SukkaW
 .permagroove.com,Ads_SukkaW
 .permutive.app,Ads_SukkaW
 .perpetualtracking.lytess.com,Ads_SukkaW
@@ -90701,6 +90676,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pesaea.autoesa.cz,Ads_SukkaW
 .pesezupdbt.com,Ads_SukkaW
 .peskycrash.com,Ads_SukkaW
+.pestlesescapes.com,Ads_SukkaW
 .pesvmefxwotlg.space,Ads_SukkaW
 .pet-recycling.husky.ca,Ads_SukkaW
 .pet.happy-bowl.de,Ads_SukkaW
@@ -90756,6 +90732,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pfk76w8wt5fttrz9y.rest,Ads_SukkaW
 .pfk94y5ke.com,Ads_SukkaW
 .pflexads.com,Ads_SukkaW
+.pflhxjjztbxin.space,Ads_SukkaW
 .pfltjr.essentialnutrition.com.br,Ads_SukkaW
 .pfmmzmdba.com,Ads_SukkaW
 .pfmram.slamjam.com,Ads_SukkaW
@@ -90799,6 +90776,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pgjkzudcnwyzk.online,Ads_SukkaW
 .pgjnl.makegreatlight.com,Ads_SukkaW
 .pgjqr.miamidolphins.com,Ads_SukkaW
+.pgkozpsbzjrbz.website,Ads_SukkaW
 .pgkxhq.jamesallen.com,Ads_SukkaW
 .pglstatp-toutiao.com,Ads_SukkaW
 .pgmarketing.smu.edu.sg,Ads_SukkaW
@@ -90823,6 +90801,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pguovsybzatfr.space,Ads_SukkaW
 .pgvoyn.dyrekassen.no,Ads_SukkaW
 .pgvqla.lagerhaus.no,Ads_SukkaW
+.pgwkjdrpbyhai.online,Ads_SukkaW
 .pgznc.canadaswonderland.com,Ads_SukkaW
 .ph-ca.geomirror.net,Ads_SukkaW
 .ph-rp-vs.tfy-ctl-euwe1-production.production.truefoundry.com,Ads_SukkaW
@@ -91387,7 +91366,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pixgallery.xyz,Ads_SukkaW
 .pixgold.com,Ads_SukkaW
 .pixmg.com,Ads_SukkaW
-.pixobid.com,Ads_SukkaW
 .pixoctopus.pixnet.net,Ads_SukkaW
 .pixrealm.com,Ads_SukkaW
 .pizryfkitqsya.website,Ads_SukkaW
@@ -91720,6 +91698,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .playstats.v.duowan.com,Ads_SukkaW
 .playstream.media,Ads_SukkaW
 .playtomic.com,Ads_SukkaW
+.playukinternet.com,Ads_SukkaW
 .playvideodirect.com,Ads_SukkaW
 .playwarren.com,Ads_SukkaW
 .playwire.com,Ads_SukkaW
@@ -91886,7 +91865,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pmgcc.regencyfragrances.ie,Ads_SukkaW
 .pmgdj.tabitabags.ch,Ads_SukkaW
 .pmi.flowplayer.com,Ads_SukkaW
-.pmi.nxu1qz1kfov756.cfd,Ads_SukkaW
 .pmigqw.bozagi.co.kr,Ads_SukkaW
 .pmjebtdravtun.site,Ads_SukkaW
 .pmmpjb.matratzen-concord.de,Ads_SukkaW
@@ -91901,7 +91879,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pmqko.coogi.com,Ads_SukkaW
 .pmrdnt.tuincentrum.nl,Ads_SukkaW
 .pmrjveyv.com,Ads_SukkaW
-.pmrockzenithdive.info,Ads_SukkaW
 .pmrzoo.fruttaebacche.it,Ads_SukkaW
 .pms.planejamento.marketing,Ads_SukkaW
 .pmseimhw.lifevac.net,Ads_SukkaW
@@ -91980,6 +91957,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .podbooth.martela.se,Ads_SukkaW
 .podcast.e.adobe.com,Ads_SukkaW
 .podcxz.icu,Ads_SukkaW
+.poddingooecial.com,Ads_SukkaW
 .podefr2.net,Ads_SukkaW
 .podname.com,Ads_SukkaW
 .podph.mielleorganics.com,Ads_SukkaW
@@ -92061,6 +92039,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pomznrvf.lagur.eu,Ads_SukkaW
 .pondsunset.com,Ads_SukkaW
 .ponicabysenchuse.cfd,Ads_SukkaW
+.ponmcs.click,Ads_SukkaW
 .ponos.zeronaught.com,Ads_SukkaW
 .ponte.fingu.com.br,Ads_SukkaW
 .ponte.onebridgestalwart.com,Ads_SukkaW
@@ -92095,6 +92074,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .popailhncb.icu,Ads_SukkaW
 .popcash.net,Ads_SukkaW
 .popcashjs.b-cdn.net,Ads_SukkaW
+.popcgbeizonln.site,Ads_SukkaW
 .popdemission.com,Ads_SukkaW
 .popdn.ehplabs.ca,Ads_SukkaW
 .popeanhussar.cfd,Ads_SukkaW
@@ -92216,7 +92196,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .posthog.worldshopping.global,Ads_SukkaW
 .postmaster.velpa.pl,Ads_SukkaW
 .postmedia-ai.wehaacdn.com,Ads_SukkaW
-.postnl-images.reviveservers.com,Ads_SukkaW
 .postrelease.com,Ads_SukkaW
 .posud.imperial-decor.com.ua,Ads_SukkaW
 .potato.babywarehouse.ca,Ads_SukkaW
@@ -92390,7 +92369,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .prategybes.cfd,Ads_SukkaW
 .prawn.lionsmouth.digital,Ads_SukkaW
 .prawnyclomped.cfd,Ads_SukkaW
-.prbcdn.ru,Ads_SukkaW
 .prbii.rugs-direct.com,Ads_SukkaW
 .prcji.kennyflowers.com,Ads_SukkaW
 .prcoug.ledpanelgrosshandel.de,Ads_SukkaW
@@ -92523,7 +92501,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .prenesi-mojm.mercator.si,Ads_SukkaW
 .preoccupyray.com,Ads_SukkaW
 .prepareplanes.com,Ads_SukkaW
-.prepavesean.cyou,Ads_SukkaW
 .prepaymint.net,Ads_SukkaW
 .preq.ems-ambulance.com,Ads_SukkaW
 .preroll.hostave3.net,Ads_SukkaW
@@ -92532,6 +92509,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .presence.teams.live.com,Ads_SukkaW
 .presentationtracking.netflix.com,Ads_SukkaW
 .presetrabbits.com,Ads_SukkaW
+.presleypietose.cfd,Ads_SukkaW
 .presscoder.com,Ads_SukkaW
 .pressize.com,Ads_SukkaW
 .pressreportzone.com,Ads_SukkaW
@@ -92548,6 +92526,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .prettykite.com,Ads_SukkaW
 .prettylearning.com,Ads_SukkaW
 .prettyroad.biz,Ads_SukkaW
+.prettytube.net,Ads_SukkaW
 .preunis.usj.es,Ads_SukkaW
 .prev.focus-bikes.com,Ads_SukkaW
 .preview-collector.scopely.io,Ads_SukkaW
@@ -92584,7 +92563,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .primate.logology.co,Ads_SukkaW
 .primate.oleggera.com,Ads_SukkaW
 .primate.productcolors.com,Ads_SukkaW
-.prime-9a73.online,Ads_SukkaW
 .prime.gfp-international.com,Ads_SukkaW
 .prime.net.jumia.co.tz,Ads_SukkaW
 .prime.skigolfworldcup.com,Ads_SukkaW
@@ -93061,7 +93039,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .propsid.b-cdn.net,Ads_SukkaW
 .propsynergy.com,Ads_SukkaW
 .propu.sh,Ads_SukkaW
-.propushaze.cfd,Ads_SukkaW
 .propylsenajim.com,Ads_SukkaW
 .pros.smartparke.com,Ads_SukkaW
 .prosecute39.top,Ads_SukkaW
@@ -93193,12 +93170,14 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .psicologia-data.faculdademaratlantico.com.br,Ads_SukkaW
 .psidbv.cms-constructeur.fr,Ads_SukkaW
 .psifiufkcnuhd.site,Ads_SukkaW
+.psigkobi.cfd,Ads_SukkaW
 .psiknzxzdbhiw.space,Ads_SukkaW
 .psirhenkehqfy.website,Ads_SukkaW
 .pskatfevttlam.online,Ads_SukkaW
 .pskzt.cleobella.com,Ads_SukkaW
 .pslps.graveltravel.com,Ads_SukkaW
 .psmab.meetrecord.com,Ads_SukkaW
+.psmmmzfnouqfs.online,Ads_SukkaW
 .psnen.resilia.shop,Ads_SukkaW
 .psnxiljx.com,Ads_SukkaW
 .psoke.magneticme.com,Ads_SukkaW
@@ -93305,6 +93284,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ptwmemd.com,Ads_SukkaW
 .ptwmstcnt.com,Ads_SukkaW
 .ptxavpuavrqfi.online,Ads_SukkaW
+.ptxhxydbzixcy.space,Ads_SukkaW
 .ptysdg.valentins.de,Ads_SukkaW
 .ptzpaxq7bu.com,Ads_SukkaW
 .ptzxed507.com,Ads_SukkaW
@@ -93598,6 +93578,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .puppyderisiverear.com,Ads_SukkaW
 .puprzvffdckjw.site,Ads_SukkaW
 .pupspu.com,Ads_SukkaW
+.puranicsomalia.cfd,Ads_SukkaW
 .purcartz.com,Ads_SukkaW
 .purchasesupremo.tiadoingles.com.br,Ads_SukkaW
 .purdahsconspuecorresp.cfd,Ads_SukkaW
@@ -93741,6 +93722,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pw.gigazine.net,Ads_SukkaW
 .pwaoyd.kras.nl,Ads_SukkaW
 .pwbceoaiwxnqa.space,Ads_SukkaW
+.pwbmfdcouuhql.online,Ads_SukkaW
 .pwc.pravda.com.ua,Ads_SukkaW
 .pwct.pravda.com.ua,Ads_SukkaW
 .pwdh28pof.com,Ads_SukkaW
@@ -93822,6 +93804,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .pxnmeo.mugsyjeans.com,Ads_SukkaW
 .pxnnijbiqgkgy.site,Ads_SukkaW
 .pxoceymjcvkzc.com,Ads_SukkaW
+.pxoisqbzluxtn.site,Ads_SukkaW
 .pxokckpyttxdc.website,Ads_SukkaW
 .pxqunwllxantc.website,Ads_SukkaW
 .pxsg.pandora.com,Ads_SukkaW
@@ -94266,7 +94249,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .qh3ws6xr53zy.integ.partsavatar.ca,Ads_SukkaW
 .qh7ptb6mc.com,Ads_SukkaW
 .qhazrb.zeedog.com.br,Ads_SukkaW
-.qhbi3.131vqvt1ni417ur85o1.cfd,Ads_SukkaW
 .qhcwyitm.sdk.dk,Ads_SukkaW
 .qhdjhsc.com,Ads_SukkaW
 .qhfcsd.rastaclat.com,Ads_SukkaW
@@ -94286,7 +94268,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .qhvgn.ancientnutrition.com,Ads_SukkaW
 .qhxxqt.coolstuff.se,Ads_SukkaW
 .qhywl.technisportusa.com,Ads_SukkaW
-.qhzpduwizz.com,Ads_SukkaW
 .qi39r2ty33pv51462.cfd,Ads_SukkaW
 .qia.izerv.online,Ads_SukkaW
 .qiaafh.atlasformen.de,Ads_SukkaW
@@ -94295,10 +94276,12 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .qibuh.unibrands.co,Ads_SukkaW
 .qibvmomiz.in,Ads_SukkaW
 .qichexin.com,Ads_SukkaW
+.qidrvnzyqrdjr.space,Ads_SukkaW
 .qiey8zrxz.com,Ads_SukkaW
 .qifacaisklop.com,Ads_SukkaW
 .qifake.com,Ads_SukkaW
 .qifbmk.rodinnebaleni.cz,Ads_SukkaW
+.qificifvbprhy.site,Ads_SukkaW
 .qigdkygap.de,Ads_SukkaW
 .qihgz.pand.co,Ads_SukkaW
 .qihzz.erincondren.com,Ads_SukkaW
@@ -94462,6 +94445,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .qmffx.peptivo.com,Ads_SukkaW
 .qmfqwayni.com,Ads_SukkaW
 .qmgwny.autobarn.com.au,Ads_SukkaW
+.qmgxhivnfpwry.online,Ads_SukkaW
 .qmgzkb.dedoles.sk,Ads_SukkaW
 .qmidm.flavoredpbco.com,Ads_SukkaW
 .qmiiln.tower.jp,Ads_SukkaW
@@ -94508,7 +94492,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .qnohelwotbhhy.online,Ads_SukkaW
 .qnomlcnezgqes.space,Ads_SukkaW
 .qnp16tstw.com,Ads_SukkaW
-.qnpj414hrb.ucf6jt7m78315ve.cyou,Ads_SukkaW
 .qnpy8bumnc.com,Ads_SukkaW
 .qnqdpy.edreams.net,Ads_SukkaW
 .qnqvm.nohohomehawaii.com,Ads_SukkaW
@@ -94593,7 +94576,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .qpl9.destinia.dk,Ads_SukkaW
 .qpolrukeqhxbb.site,Ads_SukkaW
 .qppasefsabcoc.space,Ads_SukkaW
-.qppbh3z.im1m7xtl6krbfjfjx41.cyou,Ads_SukkaW
 .qpqgb.nordiccatch.com,Ads_SukkaW
 .qpqtdv.royalbathrooms.co.uk,Ads_SukkaW
 .qprfs.drunkelephant.com,Ads_SukkaW
@@ -94844,7 +94826,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .quantifygolf.com,Ads_SukkaW
 .quantserve.com,Ads_SukkaW
 .quantum.newlindisability.com,Ads_SukkaW
-.quantum1020.online,Ads_SukkaW
 .quantumlagoon.com,Ads_SukkaW
 .quantumshine.com,Ads_SukkaW
 .quantumx.quantumpadel.co.uk,Ads_SukkaW
@@ -94868,6 +94849,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .queenjam.com,Ads_SukkaW
 .queenrap.com,Ads_SukkaW
 .queenskart.com,Ads_SukkaW
+.queirykenotal.cfd,Ads_SukkaW
 .quelea.llresearch.dev,Ads_SukkaW
 .queqq.iumhealth.com,Ads_SukkaW
 .querngipsy.com,Ads_SukkaW
@@ -94909,6 +94891,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .quiddity.goguardian.com,Ads_SukkaW
 .quietknowledge.com,Ads_SukkaW
 .quietlotus.info,Ads_SukkaW
+.quietmaple.info,Ads_SukkaW
 .quietmaple.mobi,Ads_SukkaW
 .quietnight.info,Ads_SukkaW
 .quietspoon.biz,Ads_SukkaW
@@ -94987,6 +94970,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .qvqtga.barenecessities.com,Ads_SukkaW
 .qvrjg.coach.com,Ads_SukkaW
 .qvsfrk.stephane-christian.com,Ads_SukkaW
+.qvswqovcmzocd.online,Ads_SukkaW
 .qvtnf.testing.com,Ads_SukkaW
 .qvtsdmtmmp.com,Ads_SukkaW
 .qvtsz.jeromealexander.com,Ads_SukkaW
@@ -95066,6 +95050,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .qybjkr.mlynoliwski.pl,Ads_SukkaW
 .qycjqjwfjohpo.site,Ads_SukkaW
 .qycrmomjfzjhv.site,Ads_SukkaW
+.qycstfgolflhu.online,Ads_SukkaW
 .qydpr.naternalvitamins.com.au,Ads_SukkaW
 .qyfjeq.anapnet.com,Ads_SukkaW
 .qygxrh.vandykes.com,Ads_SukkaW
@@ -95135,6 +95120,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .qzxfnv.beams.co.jp,Ads_SukkaW
 .qzxjfs.4allpromos.com,Ads_SukkaW
 .qzzfaxvnzi.com,Ads_SukkaW
+.qzzkhvzzfcses.space,Ads_SukkaW
 .qzzle.formulandcanada.com,Ads_SukkaW
 .qzzusj.bygghjemme.no,Ads_SukkaW
 .qzzynz76mqrz5w.cfd,Ads_SukkaW
@@ -95272,6 +95258,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .racerpets.com,Ads_SukkaW
 .raceusid.com,Ads_SukkaW
 .racistsmorrapeele.cyou,Ads_SukkaW
+.racistsowsenreins.cfd,Ads_SukkaW
 .racket.metzler.fr,Ads_SukkaW
 .racket.metzler.it,Ads_SukkaW
 .racketyemydesmaumet.cyou,Ads_SukkaW
@@ -95321,7 +95308,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .raghuenjamb.cyou,Ads_SukkaW
 .ragpq.stashtea.com,Ads_SukkaW
 .ragtagscanella.com,Ads_SukkaW
-.ragtimeknmowhay.cfd,Ads_SukkaW
 .ragulyclovery.cfd,Ads_SukkaW
 .rahat.nextpagebd.com,Ads_SukkaW
 .rahdaribelch.com,Ads_SukkaW
@@ -95373,6 +95359,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .rambunctiousflock.com,Ads_SukkaW
 .rambut.rrhairclinic.com,Ads_SukkaW
 .ramen.nomorenames.studio,Ads_SukkaW
+.rametsliquify.cyou,Ads_SukkaW
 .rammassanimoso.click,Ads_SukkaW
 .ramp.purch.com,Ads_SukkaW
 .rampfat.com,Ads_SukkaW
@@ -95410,7 +95397,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .rapidfire.cc,Ads_SukkaW
 .rapidfoxengine.com,Ads_SukkaW
 .rapidhits.net,Ads_SukkaW
-.rapidhypercart.pro,Ads_SukkaW
 .rapidpanda.io,Ads_SukkaW
 .rapidscraper.com,Ads_SukkaW
 .rapidzebra.io,Ads_SukkaW
@@ -95463,9 +95449,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .raven.konquadrat.de,Ads_SukkaW
 .raven.omamao.ch,Ads_SukkaW
 .raven.tickets.oneclix.com,Ads_SukkaW
-.ravenfarm.tech,Ads_SukkaW
 .ravenrainbow.com,Ads_SukkaW
-.ravenwaterfall.com,Ads_SukkaW
 .raversfilate.rest,Ads_SukkaW
 .ravimannify.cfd,Ads_SukkaW
 .ravm.tv,Ads_SukkaW
@@ -95614,6 +95598,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .rdczjr.encasa.it,Ads_SukkaW
 .rddiqs.partyhallen.se,Ads_SukkaW
 .rddywd.com,Ads_SukkaW
+.rdektbvyegitl.site,Ads_SukkaW
 .rdeswa1.com,Ads_SukkaW
 .rdfine.camelbrown.com,Ads_SukkaW
 .rdgck4jo4.com,Ads_SukkaW
@@ -95935,6 +95920,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .redyebouncercuspate.cyou,Ads_SukkaW
 .reebr.com,Ads_SukkaW
 .reechopathan.com,Ads_SukkaW
+.reedingdermasgingely.cfd,Ads_SukkaW
 .reedsbullyingpastel.com,Ads_SukkaW
 .reedsinterfering.com,Ads_SukkaW
 .reefsalmoignpis.cyou,Ads_SukkaW
@@ -95994,6 +95980,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .refracttwangs.rest,Ads_SukkaW
 .refreshmould.com,Ads_SukkaW
 .refundradar.com,Ads_SukkaW
+.refuserates.com,Ads_SukkaW
 .refutalkames.com,Ads_SukkaW
 .refwkk.cas.sk,Ads_SukkaW
 .refwkk.mojewypieki.com,Ads_SukkaW
@@ -96333,7 +96320,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .reportwest-midas.codmwest.com,Ads_SukkaW
 .represent27.com,Ads_SukkaW
 .reprosnylghai.click,Ads_SukkaW
-.reprytiento.rest,Ads_SukkaW
 .reptile.delopoulos.gr,Ads_SukkaW
 .reptile.o-lit.fr,Ads_SukkaW
 .reptiledoodle.com,Ads_SukkaW
@@ -96382,7 +96368,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .res.verdettobonus.it,Ads_SukkaW
 .res.victoriawagerledger.com,Ads_SukkaW
 .res.xmoky.tech,Ads_SukkaW
-.rescission77.top,Ads_SukkaW
 .rescueothers.com,Ads_SukkaW
 .rescuerhino.com,Ads_SukkaW
 .research.dshb.biology.uiowa.edu,Ads_SukkaW
@@ -96598,6 +96583,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .revelationneighbourly.com,Ads_SukkaW
 .reveledgoodish.com,Ads_SukkaW
 .revengine-tracker.remp.dailymaverick.co.za,Ads_SukkaW
+.reventflummer.rest,Ads_SukkaW
 .revenue.com,Ads_SukkaW
 .revenuecpmgate.com,Ads_SukkaW
 .revenuehits.com,Ads_SukkaW
@@ -97119,7 +97105,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .rm.aarki.net,Ads_SukkaW
 .rm.start.manafia.com,Ads_SukkaW
 .rm.thesculpts.com,Ads_SukkaW
-.rm2keu.c4m7frfo8pn76jmhe9e65ykb8vg.cyou,Ads_SukkaW
 .rm31hmmue.k12gu319hr1emklexyxzvhx6.cyou,Ads_SukkaW
 .rm358.com,Ads_SukkaW
 .rm6e90ktz.com,Ads_SukkaW
@@ -97245,6 +97230,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .robertacapi.reformadigital.org,Ads_SukkaW
 .robin-flow.com,Ads_SukkaW
 .robinsfcu.fmservice.com,Ads_SukkaW
+.robinspring.com,Ads_SukkaW
 .robizabiercfm.website,Ads_SukkaW
 .robotflowermobile.com,Ads_SukkaW
 .robotgarages.com,Ads_SukkaW
@@ -97263,7 +97249,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .rociestdromedcoppas.cyou,Ads_SukkaW
 .rock5rice.com,Ads_SukkaW
 .rockagainst.com,Ads_SukkaW
-.rockblack-room.online,Ads_SukkaW
 .rockcarving.com,Ads_SukkaW
 .rockersbaalize.com,Ads_SukkaW
 .rocket.bubble.dk,Ads_SukkaW
@@ -97312,7 +97297,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .rolpenszimocca.com,Ads_SukkaW
 .rolroscbonbzg.site,Ads_SukkaW
 .roma.prashant.co,Ads_SukkaW
-.romainearmings.com,Ads_SukkaW
 .romalapodiareplant.cfd,Ads_SukkaW
 .roman.luxuryconceptbd.com,Ads_SukkaW
 .romance-net.com,Ads_SukkaW
@@ -97791,12 +97775,9 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .rtb-1.mylust.com,Ads_SukkaW
 .rtb-apac-cosmos.branchdiscovery.io,Ads_SukkaW
 .rtb-apac-v4-cosmos.branchdiscovery.io,Ads_SukkaW
-.rtb-apac-v4.adconflux.com,Ads_SukkaW
 .rtb-apac-v4.affinity.net,Ads_SukkaW
 .rtb-apac-v4.voisetech.com,Ads_SukkaW
 .rtb-apac.affinity.net,Ads_SukkaW
-.rtb-apac.convergeselect.com,Ads_SukkaW
-.rtb-eu-v4.adconflux.com,Ads_SukkaW
 .rtb-eu-v4.admozartexchange.com,Ads_SukkaW
 .rtb-eu-v4.affinity.net,Ads_SukkaW
 .rtb-eu-v4.blutonic.net,Ads_SukkaW
@@ -97808,7 +97789,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .rtb-eu-v4.prertbdir.com,Ads_SukkaW
 .rtb-eu-v4.rnkclkres.com,Ads_SukkaW
 .rtb-eu-v4.rtbyield.com,Ads_SukkaW
-.rtb-eu-v4.santaads.com,Ads_SukkaW
 .rtb-eu-v4.voisetech.com,Ads_SukkaW
 .rtb-eu.adcannyads.com,Ads_SukkaW
 .rtb-eu.admeridianopenrtb.com,Ads_SukkaW
@@ -97853,6 +97833,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .rtb.appbid.com,Ads_SukkaW
 .rtb.dynotech.io,Ads_SukkaW
 .rtb.julang.taobao.com,Ads_SukkaW
+.rtb.klico.link,Ads_SukkaW
 .rtb.nefta.app,Ads_SukkaW
 .rtb.prod.carbonatixaudio.com,Ads_SukkaW
 .rtb.videonow.ru,Ads_SukkaW
@@ -97904,7 +97885,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .rtg.rubiconredirect.com,Ads_SukkaW
 .rtgej.beacon40.com,Ads_SukkaW
 .rtgio.co,Ads_SukkaW
-.rtgmgl7z4.yoi5bxipuoucw549w7iuvq5qjv.cfd,Ads_SukkaW
 .rtgtk.medtronic.com,Ads_SukkaW
 .rtgvwr.com,Ads_SukkaW
 .rthijnsymshxxi.com,Ads_SukkaW
@@ -98130,7 +98110,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .rtubipo.monsieurfuture.com,Ads_SukkaW
 .rtuotpldpcayn.space,Ads_SukkaW
 .rtuzfqxltpbfy.online,Ads_SukkaW
-.rtvdrenthe-images.reviveservers.com,Ads_SukkaW
 .rtvfg.piifox.com,Ads_SukkaW
 .rtwvcb.kissmyketo.com,Ads_SukkaW
 .rtx.aqphane.top,Ads_SukkaW
@@ -98146,7 +98125,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .rtxfpe.trtltravel.com,Ads_SukkaW
 .rtxlni.doclasse.com,Ads_SukkaW
 .rtxnc.ollieandnic.com,Ads_SukkaW
-.rtxplatform.com,Ads_SukkaW
 .rtxpx-a.akamaihd.net,Ads_SukkaW
 .rtxrtb.com,Ads_SukkaW
 .rtxyikufim.com,Ads_SukkaW
@@ -98729,7 +98707,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .s.fitchratings.com,Ads_SukkaW
 .s.flamboroughreview.com,Ads_SukkaW
 .s.flaske.com,Ads_SukkaW
-.s.flirtads.net,Ads_SukkaW
 .s.flirtads.xyz,Ads_SukkaW
 .s.floatselect.com,Ads_SukkaW
 .s.flyqatar.com,Ads_SukkaW
@@ -99713,6 +99690,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .sablesong.com,Ads_SukkaW
 .sabor.cancioneterna.shop,Ads_SukkaW
 .sabor.melodiaeterna.shop,Ads_SukkaW
+.sabujatim.com,Ads_SukkaW
 .sabxt.teeoff.com,Ads_SukkaW
 .sac.dermatitecontrolada.com.br,Ads_SukkaW
 .saccess.hikaritv.net,Ads_SukkaW
@@ -99785,6 +99763,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .sagewwll1.online,Ads_SukkaW
 .sagewwll4.online,Ads_SukkaW
 .saggiergaggerweekwam.cyou,Ads_SukkaW
+.saggondizziesnewels.cyou,Ads_SukkaW
 .sagor.corinnebach.com,Ads_SukkaW
 .sagor.healthyeatsbd.com,Ads_SukkaW
 .sagor.ovation-designs.com,Ads_SukkaW
@@ -99854,9 +99833,11 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .salmon.thespiritualpsychologist.co.uk,Ads_SukkaW
 .salmonearth.com,Ads_SukkaW
 .salmonfin.com,Ads_SukkaW
+.salmonleaf.pro,Ads_SukkaW
 .salmonsjudaize.com,Ads_SukkaW
 .salon.smd-salon.com,Ads_SukkaW
 .salsacartel.com,Ads_SukkaW
+.salsedyaus.cfd,Ads_SukkaW
 .salseprudely.com,Ads_SukkaW
 .saltedtravel.com,Ads_SukkaW
 .salto.freeto.jp,Ads_SukkaW
@@ -100325,7 +100306,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .scanalytics.wral.com,Ads_SukkaW
 .scancefawn.cfd,Ads_SukkaW
 .scanner-link.covve.com,Ads_SukkaW
-.scapoidcarlins.cfd,Ads_SukkaW
 .scarabresearch.com,Ads_SukkaW
 .scarcerpokomoo.com,Ads_SukkaW
 .scarceshock.com,Ads_SukkaW
@@ -100793,7 +100773,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .search.adcaffe.com,Ads_SukkaW
 .search.anonymous.ads.brave.com,Ads_SukkaW
 .search.ixigua.com,Ads_SukkaW
-.search.uptowntraction.com,Ads_SukkaW
 .search.xiaomi.net,Ads_SukkaW
 .search3-search.ixigua.com,Ads_SukkaW
 .search5-search-hl.ixigua.com,Ads_SukkaW
@@ -101194,7 +101173,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .selfpuc.com,Ads_SukkaW
 .selftour.walk.in,Ads_SukkaW
 .sellerapp.musely.com,Ads_SukkaW
-.sellglass-lab.online,Ads_SukkaW
 .sellingafaced.com,Ads_SukkaW
 .sellup.badana.cl,Ads_SukkaW
 .selphiu.com,Ads_SukkaW
@@ -101289,6 +101267,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .seraphichorizon.com,Ads_SukkaW
 .seraphicjubilee.com,Ads_SukkaW
 .serapiscossie.com,Ads_SukkaW
+.seraufinish.com,Ads_SukkaW
 .serbia.skooldigital.com,Ads_SukkaW
 .sereanstanza.com,Ads_SukkaW
 .serendipityecho.com,Ads_SukkaW
@@ -105559,12 +105538,10 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .servidorstp.loadeducacao.com,Ads_SukkaW
 .servilha.anunciojuridico.com.br,Ads_SukkaW
 .serving-sys.com,Ads_SukkaW
-.serving.cue7ven.com,Ads_SukkaW
 .serving.grapemedia.cz,Ads_SukkaW
 .serving.lookverin.com,Ads_SukkaW
 .serving.platformance.io,Ads_SukkaW
 .serving.srmg.com,Ads_SukkaW
-.serving.subgothtv.com,Ads_SukkaW
 .servingcdn.net,Ads_SukkaW
 .servizi.polostrategiconazionale.it,Ads_SukkaW
 .servo.vetro.dk,Ads_SukkaW
@@ -109373,7 +109350,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .shop.strongviking.com,Ads_SukkaW
 .shop.suppershopbd.com,Ads_SukkaW
 .shop.tastygains.com,Ads_SukkaW
-.shop.tbadni.com,Ads_SukkaW
 .shop.theoraclestudio.co,Ads_SukkaW
 .shop.timehunt.store,Ads_SukkaW
 .shop.tktxcreams.uk,Ads_SukkaW
@@ -109704,6 +109680,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .sinohz.paulcamper.nl,Ads_SukkaW
 .sinonneurism.com,Ads_SukkaW
 .sinrf.permablend.com,Ads_SukkaW
+.sinuateabyes.com,Ads_SukkaW
 .sinvff.bathandbodyworks.ae,Ads_SukkaW
 .sinxeyvz.mnp.ca,Ads_SukkaW
 .sio.account.bmimd.com,Ads_SukkaW
@@ -110107,6 +110084,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .sli.familyhandyman.com,Ads_SukkaW
 .sli.huffpost.com,Ads_SukkaW
 .slicedpickles.com,Ads_SukkaW
+.slicedshut.click,Ads_SukkaW
 .slickcontent.com,Ads_SukkaW
 .slickerodwyer.com,Ads_SukkaW
 .slideff.com,Ads_SukkaW
@@ -110126,6 +110104,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .slm1.leministere.ca,Ads_SukkaW
 .slm8e8bqh.com,Ads_SukkaW
 .slobsgraftredely.cyou,Ads_SukkaW
+.slodjezail.com,Ads_SukkaW
 .slonkarunaclaret.cyou,Ads_SukkaW
 .slooshsnarer.com,Ads_SukkaW
 .slopesoap.com,Ads_SukkaW
@@ -110731,7 +110710,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .socialsend.net,Ads_SukkaW
 .society.discoverylandco.com,Ads_SukkaW
 .sociomantic.com,Ads_SukkaW
-.sockedplussesglycide.cfd,Ads_SukkaW
 .socket.streamable.com,Ads_SukkaW
 .sockjs-goguardian.pusher.com,Ads_SukkaW
 .sockpacks.com,Ads_SukkaW
@@ -110754,6 +110732,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .sofire.terabox.app,Ads_SukkaW
 .sofire.terabox.com,Ads_SukkaW
 .soft-com.biz,Ads_SukkaW
+.softazalea.com,Ads_SukkaW
 .softdrinks.euvou.events,Ads_SukkaW
 .softlypacesock.com,Ads_SukkaW
 .softscales.com,Ads_SukkaW
@@ -111249,7 +111228,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .soolb.broadway.com,Ads_SukkaW
 .soonersdruxey.rest,Ads_SukkaW
 .soonpubplatform.online,Ads_SukkaW
-.soorkybrock.rest,Ads_SukkaW
 .soorkylarixin.com,Ads_SukkaW
 .soorkyshaiva.cfd,Ads_SukkaW
 .soos.soliver.de,Ads_SukkaW
@@ -111511,7 +111489,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .spa.monticellospa.it,Ads_SukkaW
 .spa.saturniadayspa.com,Ads_SukkaW
 .spabz.mytopicals.com,Ads_SukkaW
-.space-clear.online,Ads_SukkaW
 .space.henckels.com,Ads_SukkaW
 .space.padeldistrict.com,Ads_SukkaW
 .space.staub.com,Ads_SukkaW
@@ -111636,6 +111613,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .spicesonwheels.com,Ads_SukkaW
 .spicevikings.com,Ads_SukkaW
 .spichufzarhiu.website,Ads_SukkaW
+.spiculabatiste.com,Ads_SukkaW
 .spicy-effect.com,Ads_SukkaW
 .spicy.timeflic.com,Ads_SukkaW
 .spicycopy.com,Ads_SukkaW
@@ -124010,6 +123988,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ssushe.kennethcole.com,Ads_SukkaW
 .ssuzg.everythingfor420.com,Ads_SukkaW
 .ssv.unicohotelcollection.com,Ads_SukkaW
+.ssviclifvtxci.site,Ads_SukkaW
 .ssvtez.thelovery.co,Ads_SukkaW
 .ssw.live.com,Ads_SukkaW
 .sswmetrics.aerolineas.com.ar,Ads_SukkaW
@@ -124335,7 +124314,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .stag.tekalnesteze.si,Ads_SukkaW
 .stag.zahnarztslowenien.at,Ads_SukkaW
 .stage-data.hookah.com,Ads_SukkaW
-.stage.exartb.com,Ads_SukkaW
 .stage.rottne.com,Ads_SukkaW
 .stage.service.hibdontiresplus.com,Ads_SukkaW
 .stage.service.tiresplus.com,Ads_SukkaW
@@ -127670,7 +127648,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .starletatheize.com,Ads_SukkaW
 .starman.fathomdns.com,Ads_SukkaW
 .starman.floorcleanse.co.uk,Ads_SukkaW
-.starmarkbid.pro,Ads_SukkaW
 .starmeetonline.com,Ads_SukkaW
 .starmobmedia.com,Ads_SukkaW
 .starmount.alwayscarebenefits.com,Ads_SukkaW
@@ -128058,14 +128035,11 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .static.acedigitalads.com,Ads_SukkaW
 .static.ad.libimseti.cz,Ads_SukkaW
 .static.adconnect.vn,Ads_SukkaW
-.static.adconverge.com,Ads_SukkaW
 .static.admeridianopenrtb.com,Ads_SukkaW
-.static.admnrtb.com,Ads_SukkaW
 .static.been-bid.com,Ads_SukkaW
 .static.bidqon.com,Ads_SukkaW
 .static.bidtov.site,Ads_SukkaW
 .static.bioprevent.hr,Ads_SukkaW
-.static.blutonic.net,Ads_SukkaW
 .static.bnsn.ai,Ads_SukkaW
 .static.boligcenter.dk,Ads_SukkaW
 .static.borealspinledger.ca,Ads_SukkaW
@@ -128081,11 +128055,9 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .static.digitalclickstime.com,Ads_SukkaW
 .static.donkeyhug.com,Ads_SukkaW
 .static.dourolevantamentos.com,Ads_SukkaW
-.static.downtherivera.com,Ads_SukkaW
 .static.ekn.solutions,Ads_SukkaW
 .static.ertisaridiculouta.org,Ads_SukkaW
 .static.fa-mag.com,Ads_SukkaW
-.static.fidgiantback.com,Ads_SukkaW
 .static.fortuneclock1.cz,Ads_SukkaW
 .static.frusano.com,Ads_SukkaW
 .static.gaomaer.cn,Ads_SukkaW
@@ -128111,14 +128083,11 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .static.marvelkasino.cz,Ads_SukkaW
 .static.meijiacun.com,Ads_SukkaW
 .static.nexts-bid.com,Ads_SukkaW
-.static.night-bid.com,Ads_SukkaW
-.static.oak.flux.jp,Ads_SukkaW
 .static.omsattningskoll.se,Ads_SukkaW
 .static.osalta.eu,Ads_SukkaW
 .static.poprtb.pro,Ads_SukkaW
 .static.rongkao.com,Ads_SukkaW
 .static.runconverge.com,Ads_SukkaW
-.static.runs-bid.com,Ads_SukkaW
 .static.scarf.sh,Ads_SukkaW
 .static.schrotundkorn.de,Ads_SukkaW
 .static.scptp10.com,Ads_SukkaW
@@ -128132,10 +128101,8 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .static.terratraf.io,Ads_SukkaW
 .static.theardent.group,Ads_SukkaW
 .static.thepreppercodex.com,Ads_SukkaW
-.static.thetrafficboss.com,Ads_SukkaW
 .static.thoroughbreddailynews.com,Ads_SukkaW
 .static.timetreeads.com,Ads_SukkaW
-.static.tonceandthereed.com,Ads_SukkaW
 .static.trakit18.com,Ads_SukkaW
 .static.tuttocartucce.com,Ads_SukkaW
 .static.tyroo.com,Ads_SukkaW
@@ -131694,6 +131661,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .stuffserve.me,Ads_SukkaW
 .stumerickier.rest,Ads_SukkaW
 .stummelbeelbow.com,Ads_SukkaW
+.stunmyopia.click,Ads_SukkaW
 .stunnedlanced.com,Ads_SukkaW
 .stunning-lift.com,Ads_SukkaW
 .stunningmontana.com,Ads_SukkaW
@@ -131884,6 +131852,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .submit.info.shutterstock.com,Ads_SukkaW
 .submit.neubergerberman.com,Ads_SukkaW
 .submit.vaisala.com,Ads_SukkaW
+.subpartproudly.com,Ads_SukkaW
 .subr.loanable.co.uk,Ads_SukkaW
 .subs.cnameprod.cjmadobe.com,Ads_SukkaW
 .subs.engtestus.cjmadobe.com,Ads_SukkaW
@@ -132036,6 +132005,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .sun.sunnahersopan.com,Ads_SukkaW
 .suncanny.marvel.com,Ads_SukkaW
 .suncanny.marvelhq.com,Ads_SukkaW
+.sundjnpvoszib.online,Ads_SukkaW
 .sunflaggroup.com,Ads_SukkaW
 .sunfoilmucin.cyou,Ads_SukkaW
 .sunlightmetrics.b-cdn.net,Ads_SukkaW
@@ -132102,7 +132072,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .supply.bi.serviceplan.com,Ads_SukkaW
 .supply.upjers.com,Ads_SukkaW
 .supplyreward.com,Ads_SukkaW
-.suppneabeknots.cyou,Ads_SukkaW
 .suppneaichu.com,Ads_SukkaW
 .support-v2.sweetwaternow.com,Ads_SukkaW
 .support.amputee-coalition.org,Ads_SukkaW
@@ -132125,6 +132094,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .supvka.colancolan.com,Ads_SukkaW
 .suqboc.fancl.co.jp,Ads_SukkaW
 .surbc.smashtess.com,Ads_SukkaW
+.surechieflyrepulse.com,Ads_SukkaW
 .surevia.stdtestkits.com,Ads_SukkaW
 .surfacesmedia.com,Ads_SukkaW
 .surfform.com,Ads_SukkaW
@@ -132656,6 +132626,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .sxcdom.ski-willy.at,Ads_SukkaW
 .sxdxdxezkc.com,Ads_SukkaW
 .sxeimx.mydays.de,Ads_SukkaW
+.sxfdwktliqxaj.site,Ads_SukkaW
 .sxflvy.stripme.com.br,Ads_SukkaW
 .sxgbln.adzuna.nl,Ads_SukkaW
 .sxgrlpsptwjrs.online,Ads_SukkaW
@@ -132768,6 +132739,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .sxjfhh.yorkdispatch.com,Ads_SukkaW
 .sxjfhh.zanesvilletimesrecorder.com,Ads_SukkaW
 .sxjucumuasmes.space,Ads_SukkaW
+.sxleqpcuojebg.space,Ads_SukkaW
 .sxmxpm.nectarsleep.com,Ads_SukkaW
 .sxokij.descubrevietnam.com,Ads_SukkaW
 .sxp.allianz.de,Ads_SukkaW
@@ -132795,6 +132767,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .syeniteexodoi.com,Ads_SukkaW
 .syfsmwszjphuk.online,Ads_SukkaW
 .syghlz.nijobs.com,Ads_SukkaW
+.sygqew.click,Ads_SukkaW
 .syitrzbr.yupbe.com,Ads_SukkaW
 .syjeaxjtqypax.website,Ads_SukkaW
 .syjpkj.drwell.co.kr,Ads_SukkaW
@@ -134223,7 +134196,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tafbsdwfdfzga.website,Ads_SukkaW
 .tafelen.oakandsteel.nl,Ads_SukkaW
 .tafeyoguv.pettywell.com,Ads_SukkaW
-.taffetyyoe.click,Ads_SukkaW
 .tafwizkibbled.cyou,Ads_SukkaW
 .tag-manager.playbuzz.com,Ads_SukkaW
 .tag-master.fr,Ads_SukkaW
@@ -134972,6 +134944,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tail.deeflect.com,Ads_SukkaW
 .tailoredcopy.com,Ads_SukkaW
 .taio.app,Ads_SukkaW
+.taiverscedes.com,Ads_SukkaW
 .taiverturena.com,Ads_SukkaW
 .taj1.ebis.ne.jp,Ads_SukkaW
 .taj2.ebis.ne.jp,Ads_SukkaW
@@ -135015,6 +134988,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tamamalls.click,Ads_SukkaW
 .tambacsleung.com,Ads_SukkaW
 .tamedbc.roska.fr,Ads_SukkaW
+.tamelysooreynbowler.cfd,Ads_SukkaW
 .tamiasthugdom.click,Ads_SukkaW
 .tamperscollins.cyou,Ads_SukkaW
 .tamponhunkers.rest,Ads_SukkaW
@@ -135067,6 +135041,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tapsense.com,Ads_SukkaW
 .taptica.com,Ads_SukkaW
 .tapulsads.ru,Ads_SukkaW
+.taqhix.click,Ads_SukkaW
 .taqrr.fromourplace.co.uk,Ads_SukkaW
 .tarantula.searchbox.tech,Ads_SukkaW
 .tarantula.tuxedo.media,Ads_SukkaW
@@ -135624,6 +135599,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tbtnygaroohkv.website,Ads_SukkaW
 .tbunkv.chineselaundry.com,Ads_SukkaW
 .tbuprmzn.gjusbazar.com,Ads_SukkaW
+.tbvblwifcpaab.website,Ads_SukkaW
 .tbvjrd.gocase.com.br,Ads_SukkaW
 .tbvzp.foodandwood.nl,Ads_SukkaW
 .tbwzcos.retreatmentbotanics.com,Ads_SukkaW
@@ -136138,7 +136114,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .temp.twicomi.com,Ads_SukkaW
 .tempertrick.com,Ads_SukkaW
 .templates.velpa.pl,Ads_SukkaW
-.templecomic.com,Ads_SukkaW
 .templeswhisp.com,Ads_SukkaW
 .tempo.checkmate.live,Ads_SukkaW
 .tempowraps.com,Ads_SukkaW
@@ -136193,6 +136168,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tern.xebel.co,Ads_SukkaW
 .terndzbaritzpw.com,Ads_SukkaW
 .terracereads.com,Ads_SukkaW
+.terrarignore.com,Ads_SukkaW
 .terriblethumb.com,Ads_SukkaW
 .terrificdark.com,Ads_SukkaW
 .terxqt.bolderman.nl,Ads_SukkaW
@@ -136363,7 +136339,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .testsocial.eduthrill.com,Ads_SukkaW
 .testtarget.jeep.com,Ads_SukkaW
 .tesuquecymbid.com,Ads_SukkaW
-.tesvinobinh.cfd,Ads_SukkaW
 .tesvxehmqqqcl.space,Ads_SukkaW
 .tetchedemplore.cfd,Ads_SukkaW
 .tetchgags.rest,Ads_SukkaW
@@ -136392,7 +136367,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tetotummaguey.rest,Ads_SukkaW
 .tetrahedron55.com,Ads_SukkaW
 .tetroleprotyl.com,Ads_SukkaW
-.tettyethylin.com,Ads_SukkaW
 .tevck.ca.coachoutlet.com,Ads_SukkaW
 .tevjso.konesso.pl,Ads_SukkaW
 .tevnz.pamcakespancakes.com,Ads_SukkaW
@@ -136501,6 +136475,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tgmvr.bymaay.com,Ads_SukkaW
 .tgnbp.getbiom.co,Ads_SukkaW
 .tgncwp.helmonline.nl,Ads_SukkaW
+.tgnuatdunrptu.space,Ads_SukkaW
 .tgosl.palmgolfco.com,Ads_SukkaW
 .tgpfb.vitarx.co,Ads_SukkaW
 .tgqgw.bludot.com,Ads_SukkaW
@@ -136601,6 +136576,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .thequickbooksteam.intuit.ca,Ads_SukkaW
 .therapeuticcars.com,Ads_SukkaW
 .theretenoned.com,Ads_SukkaW
+.therianulminicsprogue.cyou,Ads_SukkaW
 .therichformula.com,Ads_SukkaW
 .thermometeranalogyincomprehensible.com,Ads_SukkaW
 .therocketlanguages.com,Ads_SukkaW
@@ -136686,7 +136662,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .thriftyguru.com,Ads_SukkaW
 .thrillasoft.com,Ads_SukkaW
 .thripeldegrees.rest,Ads_SukkaW
-.thripsyeguita.cfd,Ads_SukkaW
 .thristethoxyl.cfd,Ads_SukkaW
 .thrive.berlowrahman.scot,Ads_SukkaW
 .thrive.metagenics.com,Ads_SukkaW
@@ -136931,12 +136906,12 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tjapv.delmarlaboratories.com,Ads_SukkaW
 .tjbhj.rosewoman.com,Ads_SukkaW
 .tjbhng.hemington.com.tr,Ads_SukkaW
-.tjc44gvivt222e.ccc8wtwgthm2o14jz3uglp4v3h.cfd,Ads_SukkaW
 .tjcmje.mecalux.com.mx,Ads_SukkaW
 .tjddgt.portmans.nz,Ads_SukkaW
 .tjeljujyylkfz.website,Ads_SukkaW
 .tjemb.southlandorganics.com,Ads_SukkaW
 .tjfskxz0t6.com,Ads_SukkaW
+.tjgvtppvwfdqy.website,Ads_SukkaW
 .tjhi6gplu.com,Ads_SukkaW
 .tjhjsv.terafunding.com,Ads_SukkaW
 .tjinit-event.babybus.com,Ads_SukkaW
@@ -137640,6 +137615,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .todditehexarch.com,Ads_SukkaW
 .toddlecausebeeper.com,Ads_SukkaW
 .toddvashleyfurniture.e.epiqnotification.com,Ads_SukkaW
+.toddygoingsalthing.cyou,Ads_SukkaW
 .todeye.adelaidepsychologyandco.com.au,Ads_SukkaW
 .todeye.affordair.com.au,Ads_SukkaW
 .todeye.burnsidedental.com.au,Ads_SukkaW
@@ -137790,7 +137766,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tools.ricoh.no,Ads_SukkaW
 .tools.rottne.com,Ads_SukkaW
 .tools.shortbread.panorama.console.api.aws,Ads_SukkaW
-.tools.urodazycia.pl,Ads_SukkaW
 .tools.velpa.pl,Ads_SukkaW
 .tools.viva.pl,Ads_SukkaW
 .tools.wizaz.pl,Ads_SukkaW
@@ -137992,6 +137967,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tpdads.com,Ads_SukkaW
 .tpdwm.com,Ads_SukkaW
 .tpe.theparticipanteffect.com,Ads_SukkaW
+.tpejwqixebejz.space,Ads_SukkaW
 .tpfrro.justlease.nl,Ads_SukkaW
 .tpg.ptrkgrf.com,Ads_SukkaW
 .tpgfc.isotunes.com,Ads_SukkaW
@@ -138074,69 +138050,10 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tpywfw.lineahemma.se,Ads_SukkaW
 .tpznf.thrivevb.com,Ads_SukkaW
 .tpzusttazvjxz.online,Ads_SukkaW
-.tq-eu.basedformed-b.online,Ads_SukkaW
-.tq-eu.cenral-purple.online,Ads_SukkaW
-.tq-eu.chusdc.online,Ads_SukkaW
-.tq-eu.dorsedformed-a.online,Ads_SukkaW
-.tq-eu.dorsedformed-b.online,Ads_SukkaW
-.tq-eu.dropmoonrock.online,Ads_SukkaW
-.tq-eu.edit-blaster.online,Ads_SukkaW
-.tq-eu.foxbookbound.online,Ads_SukkaW
-.tq-eu.galaxyideafirst.online,Ads_SukkaW
-.tq-eu.gtmxso-v.online,Ads_SukkaW
-.tq-eu.incs-xd.online,Ads_SukkaW
-.tq-eu.leaf-logical.online,Ads_SukkaW
-.tq-eu.leapgrid.info,Ads_SukkaW
-.tq-eu.luminacodewave.online,Ads_SukkaW
 .tq-eu.moonpink-shop.online,Ads_SukkaW
-.tq-eu.orbitmacro-site.online,Ads_SukkaW
-.tq-eu.pathloud-hq.online,Ads_SukkaW
-.tq-eu.riverlight-app.info,Ads_SukkaW
-.tq-eu.route-code.online,Ads_SukkaW
-.tq-eu.sharkcold-box.online,Ads_SukkaW
-.tq-eu.sour9268.info,Ads_SukkaW
-.tq-eu.stackblue-shop.info,Ads_SukkaW
-.tq-eu.techmintrain.online,Ads_SukkaW
-.tq-eu.traderedstream.info,Ads_SukkaW
-.tq-eu.turn-d3fe.pro,Ads_SukkaW
-.tq-eu.ultrahq-place.info,Ads_SukkaW
-.tq-eu.vertex-moon.online,Ads_SukkaW
-.tq-eu.zenith-peak.info,Ads_SukkaW
-.tq.aasedformed-e.online,Ads_SukkaW
-.tq.antflip-portal.info,Ads_SukkaW
-.tq.basedformed-e.online,Ads_SukkaW
-.tq.bear7395.pro,Ads_SukkaW
-.tq.blockfirstjump.pro,Ads_SukkaW
-.tq.chain7373.online,Ads_SukkaW
-.tq.dorsedformed-c.online,Ads_SukkaW
-.tq.dorsedformed-d.online,Ads_SukkaW
 .tq.flow-mark.online,Ads_SukkaW
-.tq.gainyellow-pro.online,Ads_SukkaW
-.tq.goalvision-box.pro,Ads_SukkaW
-.tq.gtmxso-b.online,Ads_SukkaW
-.tq.gtmxso-c.online,Ads_SukkaW
-.tq.gtmxso-v.online,Ads_SukkaW
 .tq.icdsoap-2.online,Ads_SukkaW
-.tq.incs-xa.online,Ads_SukkaW
-.tq.leapgrid.info,Ads_SukkaW
-.tq.luminacodewave.online,Ads_SukkaW
-.tq.markwind-link.online,Ads_SukkaW
-.tq.meteor7707.online,Ads_SukkaW
-.tq.moonbest-board.online,Ads_SukkaW
-.tq.nanopro-node.online,Ads_SukkaW
-.tq.pathloud-hq.online,Ads_SukkaW
-.tq.powermesh-web.online,Ads_SukkaW
-.tq.riseskydove.online,Ads_SukkaW
-.tq.riverlight-app.info,Ads_SukkaW
-.tq.rollcore.online,Ads_SukkaW
-.tq.salehawk-shop.online,Ads_SukkaW
-.tq.segment-art.online,Ads_SukkaW
-.tq.signriverpixel.info,Ads_SukkaW
-.tq.turn-d3fe.pro,Ads_SukkaW
-.tq.valuetech-zone.online,Ads_SukkaW
-.tq.vertex-moon.online,Ads_SukkaW
-.tq.xasedformed-a.online,Ads_SukkaW
-.tq.xasedformed-e.online,Ads_SukkaW
+.tq.wave-72ca.info,Ads_SukkaW
 .tqaqn.ysebeauty.com,Ads_SukkaW
 .tqbdio.medicare.pt,Ads_SukkaW
 .tqbjevhkgw.icu,Ads_SukkaW
@@ -144686,6 +144603,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tsihbeldtbuwr.space,Ads_SukkaW
 .tsj0.madeindesign.com,Ads_SukkaW
 .tsjt0k8wa.com,Ads_SukkaW
+.tskcvuugbaasp.website,Ads_SukkaW
 .tskdrhehwxvga.online,Ads_SukkaW
 .tskekbilbpxqq.website,Ads_SukkaW
 .tskkrwibhzsqg.site,Ads_SukkaW
@@ -144880,6 +144798,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ttqvocud.com,Ads_SukkaW
 .ttr.villaciniz.com.tr,Ads_SukkaW
 .ttrk.io,Ads_SukkaW
+.ttrsqdpciqrms.space,Ads_SukkaW
 .tts.masinmune.com,Ads_SukkaW
 .tts.timar.com.au,Ads_SukkaW
 .ttsjs.lotocerta.site,Ads_SukkaW
@@ -144979,7 +144898,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tularerohilla.com,Ads_SukkaW
 .tulipaspen.com,Ads_SukkaW
 .tulipmaple.com,Ads_SukkaW
-.tulipreader.online,Ads_SukkaW
 .tulipstone.biz,Ads_SukkaW
 .tulipstone.info,Ads_SukkaW
 .tumbekmetage.com,Ads_SukkaW
@@ -145075,6 +144993,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .turnhub.net,Ads_SukkaW
 .turnkeygtm.coachinayah.com,Ads_SukkaW
 .turnstilesocially.com,Ads_SukkaW
+.turrettech.org,Ads_SukkaW
 .turtle.contasemdia.pt,Ads_SukkaW
 .turtle.faisal.sh,Ads_SukkaW
 .turtle.mushtache.com,Ads_SukkaW
@@ -145147,6 +145066,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tvnwpj.utensileriaonline.it,Ads_SukkaW
 .tvp.tv,Ads_SukkaW
 .tvpgs.palmgolfco.com,Ads_SukkaW
+.tvphagveccelk.website,Ads_SukkaW
 .tvpixel.com,Ads_SukkaW
 .tvrds.noyz.com,Ads_SukkaW
 .tvrft.danburymint.com,Ads_SukkaW
@@ -145180,7 +145100,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tw.brightwatertrading.com,Ads_SukkaW
 .tw.candleprimer.com,Ads_SukkaW
 .tw.chartmystic.com,Ads_SukkaW
-.tw.f9op3qm6hjpej95.cfd,Ads_SukkaW
 .tw.reppublika.com,Ads_SukkaW
 .tw.spiriteq.com,Ads_SukkaW
 .tw.thetradingatlas.com,Ads_SukkaW
@@ -145277,6 +145196,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .tx.lushpalm.com,Ads_SukkaW
 .tx.measureu.com,Ads_SukkaW
 .tx.owrw3wiruwbmn385.cyou,Ads_SukkaW
+.txagntjqftlzr.space,Ads_SukkaW
 .txaxkc.dsc-nightstore.com,Ads_SukkaW
 .txbtpc.trainning.com.br,Ads_SukkaW
 .txcclf.morebella.co.kr,Ads_SukkaW
@@ -145506,9 +145426,9 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .u6xpn4qn5b.com,Ads_SukkaW
 .u6yzoru6u.com,Ads_SukkaW
 .u74xvzb6ob1z7ep.cfd,Ads_SukkaW
+.u79gyrv4qbbffm.cfd,Ads_SukkaW
 .u7h6ep776cs.betboo756.com,Ads_SukkaW
 .u7lb6db41.com,Ads_SukkaW
-.u8.xwfr7kepy8v3w2q98oixh2lxth.cfd,Ads_SukkaW
 .u82qk.virtualshield.com,Ads_SukkaW
 .u896.weekand.com,Ads_SukkaW
 .u8jlui323.com,Ads_SukkaW
@@ -145591,7 +145511,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ub-xjp.vvbrd.com,Ads_SukkaW
 .ub.finanzfrage.net,Ads_SukkaW
 .ub1.job592.com,Ads_SukkaW
-.ub1cn.k7ro9c5hf22tgjw7.cyou,Ads_SukkaW
 .ub6weu52p.com,Ads_SukkaW
 .ubacollect-drcn.cloud.dbankcloud.cn,Ads_SukkaW
 .ubbrobccheck20.cc,Ads_SukkaW
@@ -145950,6 +145869,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .uhenqb.manning.com,Ads_SukkaW
 .uhens.jnco.com,Ads_SukkaW
 .uheql.drjimz.com,Ads_SukkaW
+.uhgpsuptzksxz.site,Ads_SukkaW
 .uhhmdy.jaloezieen-fabriek.nl,Ads_SukkaW
 .uhhno.iliabeauty.com,Ads_SukkaW
 .uhhtr.secend.ch,Ads_SukkaW
@@ -145966,7 +145886,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .uhozxhuxlqphd.site,Ads_SukkaW
 .uhpio.activatedyou.com,Ads_SukkaW
 .uhqunq.tktimport.com,Ads_SukkaW
-.uhriep8.xn2hcf34k73vmxx.cfd,Ads_SukkaW
 .uhrsek.shoemarker.co.kr,Ads_SukkaW
 .uhvah.plankandbeam.com,Ads_SukkaW
 .uhvsp.sonsieskin.com,Ads_SukkaW
@@ -146051,6 +145970,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ujnsh.discovericl.com,Ads_SukkaW
 .ujq1.destinia.is,Ads_SukkaW
 .ujqgr.twothirds.com,Ads_SukkaW
+.ujquklphoxrim.site,Ads_SukkaW
 .ujquwo.thesdelapagode.com,Ads_SukkaW
 .ujraj.ghidfarmaceutic.com,Ads_SukkaW
 .ujscdn.com,Ads_SukkaW
@@ -146067,7 +145987,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .uk-marketing.roxtec.com,Ads_SukkaW
 .uk.allskills.training,Ads_SukkaW
 .uk.botfix.co,Ads_SukkaW
-.uk.bv6j46c1vp284x2ctl2ev.cyou,Ads_SukkaW
 .uk.contact.alphabet.com,Ads_SukkaW
 .uk.enorsia.com,Ads_SukkaW
 .uk.firesafetyforall.uk,Ads_SukkaW
@@ -146108,7 +146027,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ukmnlp.techbang.com,Ads_SukkaW
 .ukmujskooefvu.website,Ads_SukkaW
 .uknnly.angfa-store.jp,Ads_SukkaW
-.ukoiao8x.xyz,Ads_SukkaW
 .ukourm.mlmparts.com,Ads_SukkaW
 .ukpgsb.agrieuro.es,Ads_SukkaW
 .ukppvsiuefxfs.website,Ads_SukkaW
@@ -146470,7 +146388,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .uncvexomgwrqn.space,Ads_SukkaW
 .uncysiante.com,Ads_SukkaW
 .underdog.media,Ads_SukkaW
-.underhand19.com,Ads_SukkaW
 .understanding.mojohomes.com.au,Ads_SukkaW
 .understoodocean.com,Ads_SukkaW
 .undgb.fashionnova.com,Ads_SukkaW
@@ -146491,6 +146408,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .unfalsegenipa.cyou,Ads_SukkaW
 .unfamednoritic.rest,Ads_SukkaW
 .unfamiillardates.net,Ads_SukkaW
+.unfileskate.com,Ads_SukkaW
 .unflockdislip.com,Ads_SukkaW
 .unfolded-uncle.com,Ads_SukkaW
 .unfoldedtrade.com,Ads_SukkaW
@@ -146574,6 +146492,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .unlined-you.com,Ads_SukkaW
 .unlinedsound.com,Ads_SukkaW
 .unliveskol.cfd,Ads_SukkaW
+.unllcvntubiah.site,Ads_SukkaW
 .unloadyourself.com,Ads_SukkaW
 .unlock.2ndshotmvp.com,Ads_SukkaW
 .unlock.dermapuris.de,Ads_SukkaW
@@ -146653,7 +146572,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .unteemunfoxedprue.cyou,Ads_SukkaW
 .untidyrice.com,Ads_SukkaW
 .untimburra.com,Ads_SukkaW
-.untimeemblems.cyou,Ads_SukkaW
 .untimely-hello.com,Ads_SukkaW
 .untimely-promotion.com,Ads_SukkaW
 .untimelyjoint.pro,Ads_SukkaW
@@ -146671,11 +146589,11 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .unwarnosporewildly.cfd,Ads_SukkaW
 .unwayedludian.cyou,Ads_SukkaW
 .unweety.com,Ads_SukkaW
-.unwetpantasdietic.cyou,Ads_SukkaW
 .unwieldyhealth.com,Ads_SukkaW
 .unwieldyimpulse.com,Ads_SukkaW
 .unwieldyplastic.com,Ads_SukkaW
 .unwildratablyotiant.cyou,Ads_SukkaW
+.unwindrevision.com,Ads_SukkaW
 .unwishcacimbo.com,Ads_SukkaW
 .unwistcamogie.cfd,Ads_SukkaW
 .unyzea.aboutyou.sk,Ads_SukkaW
@@ -146727,6 +146645,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .upalytics.com,Ads_SukkaW
 .upandsawhwh.com,Ads_SukkaW
 .upasiansex.com,Ads_SukkaW
+.upbeatflag.com,Ads_SukkaW
 .upbeatnature.com,Ads_SukkaW
 .upbeatpearl.com,Ads_SukkaW
 .upbeatpuppy.com,Ads_SukkaW
@@ -146837,7 +146756,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ur.b.inhaabit.com,Ads_SukkaW
 .ur.gcion.com,Ads_SukkaW
 .ur.trackingjourney.com,Ads_SukkaW
-.uraeusanisol.com,Ads_SukkaW
 .uramylypcuzwt.online,Ads_SukkaW
 .uranineaaliis.com,Ads_SukkaW
 .uranus.jd.com,Ads_SukkaW
@@ -147065,7 +146983,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ut.upmc.com,Ads_SukkaW
 .ut19suycy9vt.nowyformat.nofluffjobs.com,Ads_SukkaW
 .ut5hnwzebu.com,Ads_SukkaW
-.ut7z5.m5imuxo841blm4oenkg1.cfd,Ads_SukkaW
 .utapbu.cykelkraft.se,Ads_SukkaW
 .utarget.co.uk,Ads_SukkaW
 .utbwuu.ultracasas.com,Ads_SukkaW
@@ -147139,7 +147056,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .uu11881.com,Ads_SukkaW
 .uu22332.com,Ads_SukkaW
 .uu22662.com,Ads_SukkaW
-.uu24.c9utvtrg3pcpxwoee8ity.cyou,Ads_SukkaW
 .uu8bq6rnj.com,Ads_SukkaW
 .uubzxk.bebe-mall.jp,Ads_SukkaW
 .uucoqtmoqxqcu.space,Ads_SukkaW
@@ -147149,7 +147065,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .uufsanys.fit1.hu,Ads_SukkaW
 .uugjpsicnkgqe.space,Ads_SukkaW
 .uuhejd.snipes.es,Ads_SukkaW
-.uuhhghulm.com,Ads_SukkaW
 .uuhilcymbprkl.website,Ads_SukkaW
 .uuhju.jeevgoodness.com,Ads_SukkaW
 .uuidksinc.net,Ads_SukkaW
@@ -147234,6 +147149,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .uwerpyh.cn,Ads_SukkaW
 .uwetid.apposta.com,Ads_SukkaW
 .uwezxr.provenwinners.com,Ads_SukkaW
+.uwgseo.click,Ads_SukkaW
 .uwi34.metalnxt.fr,Ads_SukkaW
 .uwi34.metalnxt.nl,Ads_SukkaW
 .uwi34.rvs-products.nl,Ads_SukkaW
@@ -147273,7 +147189,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .uxkxoi.pflege.de,Ads_SukkaW
 .uxlog-api.danawa.com,Ads_SukkaW
 .uxlog.next.koapp.com,Ads_SukkaW
-.uxnhqowcr75.yu8uorfqxc4y2f1.cyou,Ads_SukkaW
 .uxnsiyuew.com,Ads_SukkaW
 .uxosgcxi.uk-water-filters.co.uk,Ads_SukkaW
 .uxplora.davivienda.com,Ads_SukkaW
@@ -147366,7 +147281,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .v.cameo.com,Ads_SukkaW
 .v.ctrl.blog,Ads_SukkaW
 .v.ipinfo.io,Ads_SukkaW
-.v.jkpbx8fq49iwiue56gbw4h3vtyel2.cfd,Ads_SukkaW
 .v.kidoz.net,Ads_SukkaW
 .v.mappa.ai,Ads_SukkaW
 .v.minu.be,Ads_SukkaW
@@ -147417,7 +147331,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .v2e5kim4o.com,Ads_SukkaW
 .v2server.girorganic.com,Ads_SukkaW
 .v3ekghfm2l.com,Ads_SukkaW
-.v3n3.goot2kvjzb9ej3hegytk53qouhmtbjt.cfd,Ads_SukkaW
 .v4.tesouradeouro.com.br,Ads_SukkaW
 .v4.vivayoha.com.br,Ads_SukkaW
 .v402.canoncitydailyrecord.com,Ads_SukkaW
@@ -147446,7 +147359,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .v8g2tfgntjwwn5hmtwb5y16.cfd,Ads_SukkaW
 .v8j1rkai1.com,Ads_SukkaW
 .v8tzeu2ocv8wpl9kv11x.rest,Ads_SukkaW
-.v9x5wvg2h8gw2b.wnnzn9uvyfbrqcxjb5bmyv.cfd,Ads_SukkaW
 .va.vaalberg.com,Ads_SukkaW
 .va3yq7si6w.com,Ads_SukkaW
 .va6test.va6prodt.test.cjmadobe.com,Ads_SukkaW
@@ -147510,7 +147422,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .vangloeducat.com,Ads_SukkaW
 .vangsfeuedtulchin.cfd,Ads_SukkaW
 .vangsyours.com,Ads_SukkaW
-.vanhantle.rest,Ads_SukkaW
 .vanishmemory.com,Ads_SukkaW
 .vanlifehunt.com,Ads_SukkaW
 .vanmh.bestbullysticks.com,Ads_SukkaW
@@ -147688,7 +147599,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .vdkluo.duffer.jp,Ads_SukkaW
 .vdlln.bigskyresort.com,Ads_SukkaW
 .vdmvyu.falk.de,Ads_SukkaW
-.vdo.prfmserv.com,Ads_SukkaW
 .vdokgs.wheelup.it,Ads_SukkaW
 .vdolytics.vdo-shop.com,Ads_SukkaW
 .vdopia.com,Ads_SukkaW
@@ -147719,7 +147629,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .vdzrjr.kenminkyosai.or.jp,Ads_SukkaW
 .ve.velocityclinical.com,Ads_SukkaW
 .ve7no9w.zhnpgvhn2ypxmwngqbomtw.cyou,Ads_SukkaW
-.ve8epyi73.x58c788x48zxnl59g8fe.cyou,Ads_SukkaW
 .ve9gs6j44.com,Ads_SukkaW
 .vealvnjx.fnfpoint.com,Ads_SukkaW
 .vebed.tennibot.com,Ads_SukkaW
@@ -147771,8 +147680,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .vendagecouthy.rest,Ads_SukkaW
 .vendageteflonpipages.cfd,Ads_SukkaW
 .vendisfunli.com,Ads_SukkaW
-.vendorsfetuses.com,Ads_SukkaW
-.venduncloakident.cyou,Ads_SukkaW
 .vengedramentorthros.cfd,Ads_SukkaW
 .vengeful-egg.com,Ads_SukkaW
 .vengefulgrass.com,Ads_SukkaW
@@ -148057,7 +147964,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .vibrantvale.com,Ads_SukkaW
 .vibsqr.theuiq.com,Ads_SukkaW
 .vic-m.co,Ads_SukkaW
-.vic4.j35z5fbut6n8ykuuvk251q6cwj.cyou,Ads_SukkaW
 .vice4beek.com,Ads_SukkaW
 .vicesus.com,Ads_SukkaW
 .vicious-brick.pro,Ads_SukkaW
@@ -148202,7 +148108,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .vilnv.gathre.com,Ads_SukkaW
 .vilpkc.drkellyann.com,Ads_SukkaW
 .vilytaku.com,Ads_SukkaW
-.vimanahuacaperiwig.cfd,Ads_SukkaW
 .vimhpj.nejlevnejsinabytek.cz,Ads_SukkaW
 .vimwvddxkiwcy.online,Ads_SukkaW
 .vimxpd.calcadoslaroche.com.br,Ads_SukkaW
@@ -148700,6 +148605,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .vmjdpk.repairclinic.com,Ads_SukkaW
 .vmjes.cci-ammunition.com,Ads_SukkaW
 .vmkjsc.nanajean.co.kr,Ads_SukkaW
+.vmkp.cn,Ads_SukkaW
 .vmlvk.elevete.com.my,Ads_SukkaW
 .vmm.gonsure.com,Ads_SukkaW
 .vmmcdn.com,Ads_SukkaW
@@ -148777,6 +148683,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .vnqwpv.i-nobori.com,Ads_SukkaW
 .vnrbvhobrbobn.space,Ads_SukkaW
 .vnrcl.axistelaviv.com,Ads_SukkaW
+.vnrmtdcxiqstz.online,Ads_SukkaW
 .vnt.kasuvio.com,Ads_SukkaW
 .vntsm.com,Ads_SukkaW
 .vntsm.io,Ads_SukkaW
@@ -148835,6 +148742,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .volume.vytalise.co.uk,Ads_SukkaW
 .volume.vytalise.eu,Ads_SukkaW
 .volumesystem.com,Ads_SukkaW
+.voluminous-mine.com,Ads_SukkaW
 .volumntime.com,Ads_SukkaW
 .voluumtrk.com,Ads_SukkaW
 .voluumtrk2.com,Ads_SukkaW
@@ -149215,6 +149123,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .vvnsw.swolverine.com,Ads_SukkaW
 .vvnxijvn.masseyservices.com,Ads_SukkaW
 .vvogrqq6r.com,Ads_SukkaW
+.vvokbxkbecggd.online,Ads_SukkaW
 .vvpnef.axelaccessories.com,Ads_SukkaW
 .vvqc95xhtx.com,Ads_SukkaW
 .vvqizy.witt-weiden.de,Ads_SukkaW
@@ -149451,7 +149360,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .w740.newstimes.com,Ads_SukkaW
 .w75zr9nfj.com,Ads_SukkaW
 .w7gx7y9wk.com,Ads_SukkaW
-.w7rqfu2r23yoxvtvmigyvcrque.cfd,Ads_SukkaW
 .w88.24kitchen.bg,Ads_SukkaW
 .w88.24kitchen.com.hr,Ads_SukkaW
 .w88.24kitchen.pt,Ads_SukkaW
@@ -149802,7 +149710,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wauksoutlip.cyou,Ads_SukkaW
 .waulspeter.com,Ads_SukkaW
 .waust.at,Ads_SukkaW
-.wave-72ca.info,Ads_SukkaW
 .wave.getonthewave.com,Ads_SukkaW
 .wave.myswell.co.il,Ads_SukkaW
 .wave.surfmaroc.com,Ads_SukkaW
@@ -149963,7 +149870,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wctsub.start24.nl,Ads_SukkaW
 .wcttrpelqqcsy.website,Ads_SukkaW
 .wcu79k85a.com,Ads_SukkaW
-.wcwb77lqfft.l1961kv79nqk33nr1cufbxvye5.cyou,Ads_SukkaW
 .wcwdrwbfdbyba.website,Ads_SukkaW
 .wcwwreefzuqss.website,Ads_SukkaW
 .wcx3gf.site,Ads_SukkaW
@@ -149986,6 +149892,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wdikfhmelxuto.com,Ads_SukkaW
 .wdjfssxeirdoa.space,Ads_SukkaW
 .wdkbxmkwnakiv.site,Ads_SukkaW
+.wdkpaieybgiou.website,Ads_SukkaW
 .wdldwn.strideline.com,Ads_SukkaW
 .wdncfvytbvvud.space,Ads_SukkaW
 .wdnyom.faces.com,Ads_SukkaW
@@ -150573,7 +150480,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .webmail.information.maileva.com,Ads_SukkaW
 .webmail.lplnow.com,Ads_SukkaW
 .webmail.rottne.com,Ads_SukkaW
-.webmail.thetbull.com,Ads_SukkaW
 .webmail.velpa.pl,Ads_SukkaW
 .webmaxlogger.net,Ads_SukkaW
 .webmedrtb.com,Ads_SukkaW
@@ -150820,6 +150726,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .weddeedkyoodlekooka.cyou,Ads_SukkaW
 .weddingeeos.com,Ads_SukkaW
 .wedgesstacey.cfd,Ads_SukkaW
+.wedgierdeny.click,Ads_SukkaW
 .wedrillock.cyou,Ads_SukkaW
 .wedspelting.cfd,Ads_SukkaW
 .weeawesome.com,Ads_SukkaW
@@ -150963,7 +150870,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wfhamzquaxmjg.space,Ads_SukkaW
 .wfhdci.sifjakobs.dk,Ads_SukkaW
 .wfifasask.in,Ads_SukkaW
-.wfirmvvxyn.com,Ads_SukkaW
 .wfjddw.chaakan.jp,Ads_SukkaW
 .wfkemc.dmsky.ru,Ads_SukkaW
 .wfkfwbroqznqo.space,Ads_SukkaW
@@ -151078,6 +150984,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wherritnapes.cyou,Ads_SukkaW
 .wheswl.isaleti.com,Ads_SukkaW
 .whetherhoodcap.com,Ads_SukkaW
+.whezxdjtfhvot.website,Ads_SukkaW
 .whfcutler.com,Ads_SukkaW
 .whfpbc.99.com.cn,Ads_SukkaW
 .whgbog.yereve.com,Ads_SukkaW
@@ -151205,7 +151112,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wilacrepark.com,Ads_SukkaW
 .wild0army.com,Ads_SukkaW
 .wild8prey.com,Ads_SukkaW
-.wildcard.notify.adnflow.com,Ads_SukkaW
 .wildcat.fspy.io,Ads_SukkaW
 .wildcat.longviewforecasting.com,Ads_SukkaW
 .wildcommittee.com,Ads_SukkaW
@@ -151252,6 +151158,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wingsmob.com,Ads_SukkaW
 .wingstowheels.com,Ads_SukkaW
 .wingymallees.com,Ads_SukkaW
+.winingtacklerzonnar.cfd,Ads_SukkaW
 .winkleads.com,Ads_SukkaW
 .winnersmindset.org,Ads_SukkaW
 .winning247.winn-lawyers.com,Ads_SukkaW
@@ -151363,7 +151270,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wjzjfj.clickandboat.com,Ads_SukkaW
 .wjzvkmmu.anhaengershop.de,Ads_SukkaW
 .wjzyrk.magiclife.com,Ads_SukkaW
-.wk1yn2g19c332ug1j5xwzbg.4i579yfrjcltg1g1.cyou,Ads_SukkaW
 .wk5fo6pyf.com,Ads_SukkaW
 .wk70ccjk1a.com,Ads_SukkaW
 .wkbrs1.tingyun.com,Ads_SukkaW
@@ -151371,6 +151277,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wkctj.baidu.com,Ads_SukkaW
 .wkd.red-mag.ro,Ads_SukkaW
 .wkdcv.teriyakimadness.com,Ads_SukkaW
+.wkdrixrlyyhvp.online,Ads_SukkaW
 .wkduza2x10.com,Ads_SukkaW
 .wkffb.247blinds.co.uk,Ads_SukkaW
 .wkfxeavskvedm.site,Ads_SukkaW
@@ -151399,7 +151306,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wkwuot.verktygsboden.se,Ads_SukkaW
 .wkympu.agnesb.co.jp,Ads_SukkaW
 .wkzewt.sportrysy.sk,Ads_SukkaW
-.wkzkzrljw8cwfhvxozk5.n1nnwoo665q5r982xh2.cfd,Ads_SukkaW
 .wkzw.me,Ads_SukkaW
 .wl-analytics.tsp.li,Ads_SukkaW
 .wl-pixel.index.digital,Ads_SukkaW
@@ -151806,6 +151712,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wrsgmzehddwhg.space,Ads_SukkaW
 .wrsjem.realestatediscount.it,Ads_SukkaW
 .wrsy5mdrj1.com,Ads_SukkaW
+.wrteeinpgvafk.space,Ads_SukkaW
 .wrufer.com,Ads_SukkaW
 .wrugwj.bakerross.de,Ads_SukkaW
 .wrungentreeshaup.cfd,Ads_SukkaW
@@ -151919,6 +151826,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wthlzk.home24.de,Ads_SukkaW
 .wtigrljbdbnlq.online,Ads_SukkaW
 .wtjtvkrwdyett.site,Ads_SukkaW
+.wtjyqgqsazfxx.online,Ads_SukkaW
 .wtkwvpmfylpqj.space,Ads_SukkaW
 .wtm.interhyp.de,Ads_SukkaW
 .wtmxdnbenaumi.online,Ads_SukkaW
@@ -152091,7 +151999,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .www-sadobe.surpasslog.com,Ads_SukkaW
 .www-smt.daiichisankyo-hc.co.jp,Ads_SukkaW
 .www1.3dcent.com,Ads_SukkaW
-.www1.3dporn.games,Ads_SukkaW
 .www1.autopartscorner.com,Ads_SukkaW
 .www1.autopartsdeal.com,Ads_SukkaW
 .www1.autotruckmirror.com,Ads_SukkaW
@@ -152101,7 +152008,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .www1.erogedownload.com,Ads_SukkaW
 .www1.erogegames.com,Ads_SukkaW
 .www1.happ.social,Ads_SukkaW
-.www1.hentai-zone.com,Ads_SukkaW
 .www1.kawasaki-motors.com,Ads_SukkaW
 .www1.leddental.com,Ads_SukkaW
 .www1.mcs.co.uk,Ads_SukkaW
@@ -152272,6 +152178,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wxabfbrldodcvx.com,Ads_SukkaW
 .wxadfolpmacya.site,Ads_SukkaW
 .wxbaal.ecosa.com.hk,Ads_SukkaW
+.wxcqvkvgmkhwt.online,Ads_SukkaW
 .wxebye.aboutyou.hu,Ads_SukkaW
 .wxezghoojxlwd.online,Ads_SukkaW
 .wxfdmri.xyz,Ads_SukkaW
@@ -152295,7 +152202,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .wxy9b202h.com,Ads_SukkaW
 .wxylxfmqd.com,Ads_SukkaW
 .wxztfkiga.com,Ads_SukkaW
-.wy.2yqk9puk9g6cl8.cyou,Ads_SukkaW
 .wy7btl038.com,Ads_SukkaW
 .wyaapmkezupxm.site,Ads_SukkaW
 .wyaopp.lacoccinelle.net,Ads_SukkaW
@@ -152474,9 +152380,8 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .x9.shinobi.jp,Ads_SukkaW
 .x94pjnejo.com,Ads_SukkaW
 .x9cyu364.xyz,Ads_SukkaW
-.x9ert.p6uz6fjn6zvwyzkwk351l.cyou,Ads_SukkaW
+.x9flmz1gp.com,Ads_SukkaW
 .x9flqeptn.com,Ads_SukkaW
-.x9wv.c4fn95moy5pt5rxw13nljg.cyou,Ads_SukkaW
 .xaavaz.millesima.fr,Ads_SukkaW
 .xaayrl.joybird.com,Ads_SukkaW
 .xacxhrimbwaqz.space,Ads_SukkaW
@@ -152504,7 +152409,9 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .xarquejauner.com,Ads_SukkaW
 .xasxrz.interlakemecalux.com,Ads_SukkaW
 .xavgsejayhyfr.site,Ads_SukkaW
+.xawmhuch.in,Ads_SukkaW
 .xay5o.toscane-boutique.fr,Ads_SukkaW
+.xb5lywbfg.com,Ads_SukkaW
 .xbalamxxugrxh.site,Ads_SukkaW
 .xbam7box6.com,Ads_SukkaW
 .xbaxfy.minrevi.jp,Ads_SukkaW
@@ -152839,6 +152746,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .xkdcvahtww.com,Ads_SukkaW
 .xkddvf.gigantti.fi,Ads_SukkaW
 .xkdkmmoq.a2zev.com,Ads_SukkaW
+.xkfrhal.com,Ads_SukkaW
 .xkgjebxajbgom.online,Ads_SukkaW
 .xkgtxj.edomator.pl,Ads_SukkaW
 .xkhlbg.premium-mall.com,Ads_SukkaW
@@ -152921,32 +152829,19 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .xml.admozartppc.com,Ads_SukkaW
 .xml.brightmountainads.com,Ads_SukkaW
 .xml.clixportal.com,Ads_SukkaW
-.xml.dorsedformed-a.online,Ads_SukkaW
-.xml.edit-review.online,Ads_SukkaW
+.xml.coinlionstar.info,Ads_SukkaW
 .xml.exdirectopl.com,Ads_SukkaW
-.xml.flow-mark.online,Ads_SukkaW
 .xml.freevpnplanet.com,Ads_SukkaW
-.xml.gtmxso-v.online,Ads_SukkaW
-.xml.ironcast-core.pro,Ads_SukkaW
-.xml.jasminreader.online,Ads_SukkaW
 .xml.junplatdirect.com,Ads_SukkaW
-.xml.luminacodewave.online,Ads_SukkaW
-.xml.markwind-link.online,Ads_SukkaW
 .xml.myadcampaigns.com,Ads_SukkaW
 .xml.nanopro-node.online,Ads_SukkaW
 .xml.nditlastedallthrou.com,Ads_SukkaW
-.xml.orbitmacro-site.online,Ads_SukkaW
 .xml.poprtb.pro,Ads_SukkaW
-.xml.rainleaf-base.online,Ads_SukkaW
-.xml.sharkcold-box.online,Ads_SukkaW
+.xml.rockblack-room.online,Ads_SukkaW
+.xml.rtxplatform.com,Ads_SukkaW
 .xml.srvqk2.com,Ads_SukkaW
-.xml.svdva-f.online,Ads_SukkaW
-.xml.synccasheagle.pro,Ads_SukkaW
-.xml.textfall-base.online,Ads_SukkaW
 .xml.thetrafficbid.com,Ads_SukkaW
 .xml.uzlifat.com,Ads_SukkaW
-.xml.valleyspace.online,Ads_SukkaW
-.xml.wealth-rush.pro,Ads_SukkaW
 .xmlads.com,Ads_SukkaW
 .xmladsystem.com,Ads_SukkaW
 .xmlap.com,Ads_SukkaW
@@ -153215,6 +153110,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .xsswcg.moglix.com,Ads_SukkaW
 .xstat.gazeta.bo,Ads_SukkaW
 .xstfn.lafayette148ny.com,Ads_SukkaW
+.xsudphgbafooj.site,Ads_SukkaW
 .xsvjtstgjkwui.website,Ads_SukkaW
 .xswayxfyi.com,Ads_SukkaW
 .xswrjv.murad.com,Ads_SukkaW
@@ -153419,7 +153315,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .xxytrj.superdown.com,Ads_SukkaW
 .xy.fbcdn.net,Ads_SukkaW
 .xy33.smallable.com,Ads_SukkaW
-.xy57frxz1q.4qimooivie9re8.cyou,Ads_SukkaW
 .xy5zk1bslm.pawfy.com,Ads_SukkaW
 .xy5zk1bslm.smartpetreviews.com,Ads_SukkaW
 .xya4.groupefsc.com,Ads_SukkaW
@@ -153551,7 +153446,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .y197.standardspeaker.com,Ads_SukkaW
 .y1htfq.kjvytvvzx3hcmctfnlbbw7wy3n.cyou,Ads_SukkaW
 .y2ej3xxfve.com,Ads_SukkaW
-.y2ig8pvyw52bl.o2t5fhgqxluyw2kphcx7.cfd,Ads_SukkaW
 .y2o57pzzx.com,Ads_SukkaW
 .y2vorexg2u.com,Ads_SukkaW
 .y3yuih3s1.com,Ads_SukkaW
@@ -153571,10 +153465,8 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .y738.nhregister.com,Ads_SukkaW
 .y752.milfordmirror.com,Ads_SukkaW
 .y756n8wwt8.com,Ads_SukkaW
-.y7f5b1u751w9.ut7j5ke5ycnkf3z29ptn68.cfd,Ads_SukkaW
 .y820.darientimes.com,Ads_SukkaW
 .y84shrg6ui.com,Ads_SukkaW
-.y88znrorlk3z4v2fku.cfd,Ads_SukkaW
 .y89fjgm3vc.com,Ads_SukkaW
 .y8hxgv9m.kobetsu.co.jp,Ads_SukkaW
 .y900.greenwichtime.com,Ads_SukkaW
@@ -153622,7 +153514,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .yappybuzzle.com,Ads_SukkaW
 .yapsterdrafted.com,Ads_SukkaW
 .yarcokme.com,Ads_SukkaW
-.yardernooked.com,Ads_SukkaW
 .yardianalytics.com,Ads_SukkaW
 .yarezo.vendee-tourisme.com,Ads_SukkaW
 .yariaa.adler.co.uk,Ads_SukkaW
@@ -153640,7 +153531,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .yawncollaremotion.com,Ads_SukkaW
 .yawningparkas.com,Ads_SukkaW
 .yawningwinter.com,Ads_SukkaW
-.yawpedluket.rest,Ads_SukkaW
 .yawsyi.freedomliftsystems.com,Ads_SukkaW
 .yawxae.footpatrol.com,Ads_SukkaW
 .yaxedj.vkf-renzel.de,Ads_SukkaW
@@ -153650,6 +153540,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .yb2es1rd82.com,Ads_SukkaW
 .ybbreqrake.com,Ads_SukkaW
 .ybbserver.com,Ads_SukkaW
+.ybbtcnubfthbc.website,Ads_SukkaW
 .ybczal.bitterliebe.com,Ads_SukkaW
 .ybenbo.larachristie.jp,Ads_SukkaW
 .ybfahy.p448.com,Ads_SukkaW
@@ -153707,7 +153598,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ycwc.rotimshop.nl,Ads_SukkaW
 .ycwzd.lacoste.com,Ads_SukkaW
 .ycxbtm.caffeborboneonline.it,Ads_SukkaW
-.ycy.frh6o16rvwvj2n1tpzy179fh.cyou,Ads_SukkaW
 .ycydg.abeofootwear.com,Ads_SukkaW
 .ycyzpk.easycash.fr,Ads_SukkaW
 .yczl5qg8jr.com,Ads_SukkaW
@@ -153765,6 +153655,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .yegdvjghrzzqf.website,Ads_SukkaW
 .yegdwwodmcpwe.space,Ads_SukkaW
 .yegegn.ecareerfa.jp,Ads_SukkaW
+.yeggmendaphni.com,Ads_SukkaW
 .yehrrtjop.com,Ads_SukkaW
 .yehyqc.hugoboss.com,Ads_SukkaW
 .yeld9auto.com,Ads_SukkaW
@@ -153776,7 +153667,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .yellowscissors.com,Ads_SukkaW
 .yelpedcouture.com,Ads_SukkaW
 .yemenictramplescr.cyou,Ads_SukkaW
-.yemmealngv.com,Ads_SukkaW
 .yenfpi.meupositivo.com.br,Ads_SukkaW
 .yeni.boldwealthmanagement.com,Ads_SukkaW
 .yentesreheard.com,Ads_SukkaW
@@ -153785,6 +153675,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .yepxia.modaoutlet.com,Ads_SukkaW
 .yeql3hzbd.com,Ads_SukkaW
 .yequininhithe.cfd,Ads_SukkaW
+.yerbachorale.cyou,Ads_SukkaW
 .yerbalist.31cannabis.com,Ads_SukkaW
 .yerbalist.420.com,Ads_SukkaW
 .yerbalist.botanyfarms.com,Ads_SukkaW
@@ -154221,6 +154112,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .youngcrayon.me,Ads_SukkaW
 .youngdawn.com,Ads_SukkaW
 .youngpencil.pro,Ads_SukkaW
+.your-name.click,Ads_SukkaW
 .your-notice.com,Ads_SukkaW
 .your.choq.com,Ads_SukkaW
 .your.maas.ptvgroup.com,Ads_SukkaW
@@ -154296,6 +154188,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ypndvx.stepstone.fr,Ads_SukkaW
 .ypqgnx.morizon.pl,Ads_SukkaW
 .ypqifaynnvjuw.space,Ads_SukkaW
+.ypsxmdcdneqff.website,Ads_SukkaW
 .yptqys.tianqistatic.com,Ads_SukkaW
 .ypuatunjazxgj.online,Ads_SukkaW
 .ypvtp.buffalojackson.com,Ads_SukkaW
@@ -154336,7 +154229,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .yqvfvhathvgdb.website,Ads_SukkaW
 .yqvioljvtpzyr.online,Ads_SukkaW
 .yqwueei.icu,Ads_SukkaW
-.yqwyl4um.79jnlyxcrotqe9k54kx5gq.cyou,Ads_SukkaW
 .yqxg4.compandsave.com,Ads_SukkaW
 .yr4eqxh5y4u3yc.rest,Ads_SukkaW
 .yr7unl1qs.com,Ads_SukkaW
@@ -154349,6 +154241,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .yrhrbtksremej.site,Ads_SukkaW
 .yritfq.polo-motorrad.com,Ads_SukkaW
 .yrjpgjv35y9x.salud-masculina.info,Ads_SukkaW
+.yrjqlfkxzxaca.website,Ads_SukkaW
 .yrjxf61zb.com,Ads_SukkaW
 .yrjywjgqlrboc.online,Ads_SukkaW
 .yrkchckrimnwe.site,Ads_SukkaW
@@ -154434,6 +154327,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ytsrycaeygzsa.website,Ads_SukkaW
 .ytsvoulejpurn.space,Ads_SukkaW
 .ytwtxi.beautybio.com,Ads_SukkaW
+.ytxojfkfxdgva.site,Ads_SukkaW
 .ytxpnx.shokunosoyokaze.com,Ads_SukkaW
 .ytzjwq.eskcare.com,Ads_SukkaW
 .ytzsc.mermaidoffduty.com,Ads_SukkaW
@@ -154614,6 +154508,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .yxmgua.allgaeuer-jobanzeiger.de,Ads_SukkaW
 .yxncysmbikazm.space,Ads_SukkaW
 .yxnhypxiahsbk.website,Ads_SukkaW
+.yxooqkescgdyc.site,Ads_SukkaW
 .yxotplbeomsyt.space,Ads_SukkaW
 .yxpojn.lampenlicht.nl,Ads_SukkaW
 .yxqfkm.24mx.de,Ads_SukkaW
@@ -154741,6 +154636,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .z3pjy4pj6gev1r3.rest,Ads_SukkaW
 .z3uf7yie2f.com,Ads_SukkaW
 .z3vkcnj9f.com,Ads_SukkaW
+.z43w74g5e1riewlf.cfd,Ads_SukkaW
 .z492.ctinsider.com,Ads_SukkaW
 .z49u4h2o5.com,Ads_SukkaW
 .z4tnhm97b.com,Ads_SukkaW
@@ -154760,7 +154656,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .z85wux6o7fyj8ok5jvumvq.cfd,Ads_SukkaW
 .z89yxner8h.datsumou-beauty-times.com,Ads_SukkaW
 .z8alw.eddy-s.nl,Ads_SukkaW
-.z8il58e72byji83wnkot49vv1hj8.cfd,Ads_SukkaW
 .z8o25ok9hb7tjz.cfd,Ads_SukkaW
 .z929.fuelfix.com,Ads_SukkaW
 .z93grqmdaq.com,Ads_SukkaW
@@ -154840,6 +154735,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .zarvsr.carredartistes.com,Ads_SukkaW
 .zas4hfcxr.com,Ads_SukkaW
 .zasdinbo.ems-urology.com,Ads_SukkaW
+.zasmlrkpstctb.website,Ads_SukkaW
 .zaswrahuvvru.in,Ads_SukkaW
 .zatodr.trenbe.com,Ads_SukkaW
 .zatong.icaniwill.se,Ads_SukkaW
@@ -154973,8 +154869,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .zealousimage.com,Ads_SukkaW
 .zeayxhunchbsn.site,Ads_SukkaW
 .zebra.derayasjpg.com,Ads_SukkaW
-.zebracave.com,Ads_SukkaW
-.zebrastorm.com,Ads_SukkaW
 .zebza.jamcruise.com,Ads_SukkaW
 .zedo.com,Ads_SukkaW
 .zedovwedvcaez.online,Ads_SukkaW
@@ -155056,7 +154950,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .zfdzp.eatrotten.com,Ads_SukkaW
 .zfeqwsifiedhx.space,Ads_SukkaW
 .zffcs.isotunes.ca,Ads_SukkaW
-.zffytaoudqlw.com,Ads_SukkaW
 .zfhgp.fruits-passion.com,Ads_SukkaW
 .zfhhzazoqzivz.website,Ads_SukkaW
 .zfhjxm.annknitting.com,Ads_SukkaW
@@ -155137,6 +155030,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .zhanzhang.net,Ads_SukkaW
 .zhaozecheng.cn,Ads_SukkaW
 .zhawhs.nantucketlooms.com,Ads_SukkaW
+.zhbgipzrhkjgq.site,Ads_SukkaW
 .zhbhxxlqjowla.website,Ads_SukkaW
 .zhcmli.ayakkabidunyasi.com.tr,Ads_SukkaW
 .zhcxvk.qvc.com,Ads_SukkaW
@@ -155231,6 +155125,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .zip65pe9m6opzro1pc97y28fbzinu9quy.cfd,Ads_SukkaW
 .zipcrypticbroadsheet.com,Ads_SukkaW
 .zipobfrcbodrvq.com,Ads_SukkaW
+.zipovshufzmi.de,Ads_SukkaW
 .zipperxray.com,Ads_SukkaW
 .zippyfrog.co,Ads_SukkaW
 .zipthelake.com,Ads_SukkaW
@@ -155368,7 +155263,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .zlltfd.saarbruecker-jobanzeiger.de,Ads_SukkaW
 .zlm2.ecetech.fr,Ads_SukkaW
 .zlmapa.nestenn.com,Ads_SukkaW
-.zlmbci92ctl8p8fv.4wjhxz5i8nnotjxmn3mxl.cyou,Ads_SukkaW
 .zlmfs42xvd.com,Ads_SukkaW
 .zlmgjn.heartratemonitorsusa.com,Ads_SukkaW
 .zlmtfk.voordeelgordijnen.nl,Ads_SukkaW
@@ -155421,7 +155315,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .zmonei.com,Ads_SukkaW
 .zmpvij.bonprix.fr,Ads_SukkaW
 .zmpyplukjzret.website,Ads_SukkaW
-.zmq5n3kpfphtfjy4zk31.fo9i9moyx1j6gfzqg.cyou,Ads_SukkaW
 .zmqdez.ru,Ads_SukkaW
 .zmrdf.airdoctorpro.com,Ads_SukkaW
 .zmrdjhej.com,Ads_SukkaW
@@ -155508,7 +155401,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .zononi.com,Ads_SukkaW
 .zoologyfibre.com,Ads_SukkaW
 .zoom.zshu.net,Ads_SukkaW
-.zoomgrid-deck.pro,Ads_SukkaW
 .zooplus.fr,Ads_SukkaW
 .zopbdp.aceronline.ru,Ads_SukkaW
 .zopqks.kavehome.com,Ads_SukkaW
@@ -155562,7 +155454,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .zprwx.hokiesports.com,Ads_SukkaW
 .zptfrxoaumxhnu.com,Ads_SukkaW
 .zptxnmkkvoxyx.site,Ads_SukkaW
-.zpvfq.tv5iminugr4xi3v7olowhlrvuc3n35o99.cfd,Ads_SukkaW
 .zpvid.sexualabusewarriors.com,Ads_SukkaW
 .zpwykn.emassagechair.com,Ads_SukkaW
 .zpxvpvee.icu,Ads_SukkaW
@@ -155630,9 +155521,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .zrnsri.vogacloset.com,Ads_SukkaW
 .zrofz.spectacularacademy.com,Ads_SukkaW
 .zrosq6dsha.com,Ads_SukkaW
-.zrp.e4h3fuw6cw5tfrijlg6xglxr6orjqhlui8y.cyou,Ads_SukkaW
 .zrpfi.cheershealth.com,Ads_SukkaW
-.zrquurrkzvtdn.online,Ads_SukkaW
 .zrraksfxccuop.online,Ads_SukkaW
 .zrrjq.pinkblushmaternity.com,Ads_SukkaW
 .zrsaff.petworld.no,Ads_SukkaW
@@ -155699,6 +155588,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .ztgqvb.ekosport.co.uk,Ads_SukkaW
 .zthkfiay.sapuralife.com,Ads_SukkaW
 .zthti.solidandstriped.com,Ads_SukkaW
+.ztikbatgfwfve.online,Ads_SukkaW
 .ztjhvd.atlasformen.ch,Ads_SukkaW
 .ztjsi.millieloveslily.com,Ads_SukkaW
 .ztlxyw.ecladoplus.co.kr,Ads_SukkaW
@@ -155777,6 +155667,7 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .zv.7vid.net,Ads_SukkaW
 .zv5h2l1qdi.com,Ads_SukkaW
 .zvaavn.horloge.nl,Ads_SukkaW
+.zvagnafsaqyrf.space,Ads_SukkaW
 .zvaut.trendytransfers.com,Ads_SukkaW
 .zvbqi.cycologyclothing.com,Ads_SukkaW
 .zvbqya.marideal.mu,Ads_SukkaW
@@ -155789,7 +155680,6 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .zvhtzl.icu,Ads_SukkaW
 .zvlbsrrjoazwm.space,Ads_SukkaW
 .zvlxlu.emsan.com.tr,Ads_SukkaW
-.zvm7q8e4gubxu2tol9gifrbie.fkqcl67fljr5t2.cyou,Ads_SukkaW
 .zvmhg.fibiandco.com,Ads_SukkaW
 .zvnira.eminza.com,Ads_SukkaW
 .zvnlfj.laredoute.pt,Ads_SukkaW
@@ -155814,12 +155704,12 @@ URL-REGEX,/igd\.xml,Ads_SukkaW
 .zwatgf.megaknihy.cz,Ads_SukkaW
 .zwbngpnpa.com,Ads_SukkaW
 .zwbodmccixhnx.space,Ads_SukkaW
-.zwcobi4zhtqg9keo9139.tlf1lthzufjvkhr5kqo.cyou,Ads_SukkaW
 .zwg5j61a8.com,Ads_SukkaW
 .zwgcpmylauuqf.site,Ads_SukkaW
 .zwgoeg.zakcret.gr,Ads_SukkaW
 .zwinqi.spartoo.pt,Ads_SukkaW
 .zwiucp.ohmynews.com,Ads_SukkaW
+.zwjdpvmfyphyp.online,Ads_SukkaW
 .zwjvbnvhnzme.heise.de,Ads_SukkaW
 .zwlhfjh4h.com,Ads_SukkaW
 .zwlihj.parkhound.com.au,Ads_SukkaW
